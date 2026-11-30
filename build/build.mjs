@@ -46,7 +46,29 @@ async function makeThumbs(image) {
     sizes.push({ w, rel });
   }
   sizes.push({ w: width, rel: image });
-  return { thumb: sizes[0].rel, srcset: sizes.map(s => `${s.rel} ${s.w}w`).join(', '), share: await makeShareImage(src, base) };
+  return { thumb: sizes[0].rel, srcset: sizes.map(s => `${s.rel} ${s.w}w`).join(', '), share: await makeShareImage(src, base), color: await packColor(src) };
+}
+
+// Главный цвет упаковки — фон витрины на главной меняется под каждый товар.
+// Пиксели раскладываются по оттенкам (12 секторов, вес — насыщенность); берётся самый
+// заметный оттенок. Белый, чёрный, серый и прозрачный фон не учитываются.
+async function packColor(src) {
+  try {
+    const { data, info } = await sharp(src).resize(24, 24, { fit: 'inside' }).ensureAlpha().raw().toBuffer({ resolveWithObject: true });
+    const bins = Array.from({ length: 12 }, () => ({ w: 0, r: 0, g: 0, b: 0 }));
+    for (let i = 0; i < data.length; i += info.channels) {
+      const [r, g, b, a] = [data[i], data[i + 1], data[i + 2], data[i + 3]];
+      if (a < 128) continue;
+      const max = Math.max(r, g, b), min = Math.min(r, g, b), l = (max + min) / 510, c = (max - min) / 255;
+      if (c < 0.18 || l > 0.93 || l < 0.1) continue;
+      let h = max === r ? ((g - b) / (max - min)) % 6 : max === g ? (b - r) / (max - min) + 2 : (r - g) / (max - min) + 4;
+      const bin = bins[Math.floor(((h * 60 + 360) % 360) / 30)], w = c * c;
+      bin.w += w; bin.r += r * w; bin.g += g * w; bin.b += b * w;
+    }
+    const top = bins.reduce((a, b) => (b.w > a.w ? b : a));
+    if (top.w < 2) return null;
+    return '#' + [top.r, top.g, top.b].map(v => Math.round(v / top.w).toString(16).padStart(2, '0')).join('');
+  } catch { return null; }
 }
 
 // Превью ссылки в Telegram/WhatsApp/Facebook: JPG 1200×630 (WebP показывают не все), упаковка по центру на белом.

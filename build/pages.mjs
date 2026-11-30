@@ -21,24 +21,49 @@ export const crumbs = (lang, items) => `<nav class="breadcrumb" aria-label="${L(
 const img800 = p => p && p.image ? '/' + esc(p.srcset && p.srcset.includes('-800.webp') ? p.image.replace(/\.[a-z0-9]+$/i, '-800.webp') : p.image) : '';
 const cat = (lang, c) => esc(dataText(lang, c.name, 'category'));
 
+// Летающие вокруг упаковок элементы витрины: капсулы, таблетки, листики, капли.
+// Цвет — от фона сцены (--c), часть размыта для глубины. Только украшение.
+const capsule = '<svg viewBox="0 0 60 24"><rect x="1" y="1" width="58" height="22" rx="11" fill="#fff"/><path d="M30 1h18a11 11 0 0 1 0 22H30z" fill="var(--ink-c)"/><rect x="6" y="5" width="16" height="4" rx="2" fill="#fff" opacity=".7"/></svg>';
+const tablet = '<svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="19" fill="#fff"/><circle cx="20" cy="20" r="14" fill="none" stroke="var(--ink-c)" stroke-opacity=".18" stroke-width="2"/><path d="M8 20h24" stroke="var(--ink-c)" stroke-opacity=".3" stroke-width="2.5" stroke-linecap="round"/></svg>';
+const leaf = '<svg viewBox="0 0 48 48"><path d="M8 40C8 18 22 6 42 6c0 22-12 34-34 34z" fill="var(--ink-c)" opacity=".75"/><path d="M10 38C20 28 28 20 36 12" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity=".7"/></svg>';
+const drop = '<svg viewBox="0 0 32 44"><path d="M16 2C9 14 3 21 3 29a13 13 0 0 0 26 0C29 21 23 14 16 2z" fill="#fff" opacity=".85"/><path d="M10 30a6 6 0 0 0 5 6" stroke="var(--ink-c)" stroke-opacity=".35" stroke-width="2.5" stroke-linecap="round" fill="none"/></svg>';
+const DECO = [['d1', capsule], ['d2', tablet], ['d3', leaf], ['d4', drop], ['d5', capsule], ['d6', leaf], ['d7', tablet], ['d8', drop]].map(([k, svg]) => `<span class="${k}">${svg}</span>`).join('');
+
 export function home(lang, d) {
   const t = L(lang);
   const { products, categories, byCat, planned } = d;
-  // Витрина на главной: по очереди товары из разных категорий (до 2 из каждой).
+  // Витрина на главной (в стиле «карусель упаковок»): товары из разных категорий по очереди
+  // (до 3 из каждой). Фон сцены — главный цвет упаковки (p.color из сборки), иначе цвет категории.
   const show = [];
-  for (let round = 0; round < 2; round++) for (const c of categories) { const p = byCat[c.name].filter(x => x.image)[round]; if (p) show.push(p); }
-  const pos = i => i === 0 ? 'pos-0' : i === 1 ? 'pos-1' : i === show.length - 1 ? 'pos--1' : 'pos-out';
+  for (let round = 0; round < 3; round++) for (const c of categories) { const p = byCat[c.name].filter(x => x.image)[round]; if (p) show.push(p); }
+  const TONE = { 1: '#ef3e4a', 2: '#0fb385', 3: '#d946ef', 4: '#2f8cff', 5: '#8b5cf6' };
+  const color = p => p.color || TONE[p.tone] || '#8b5cf6';
   const srcset = p => esc(p.srcset.replace(/(^|, )assets\//g, '$1/assets/'));
+  const offset = i => { let d = i; if (d > show.length / 2) d -= show.length; return Math.max(-4, Math.min(4, d)); };
+  const num = i => String(i + 1).padStart(2, '0');
+  const firstOf = Object.fromEntries(categories.map(c => [c.name, show.findIndex(p => p.category === c.name)]));
   const main = `
-<section class="hero"><div class="container hero-grid">
-<div>
-<span class="eyebrow">Akson Megavit pharmaceutical</span>
-<h1>${t('Саломатликка эътибор — <em>ҳар бир маҳсулотда</em>', 'Забота о здоровье — <em>в каждом продукте</em>')}</h1>
-<p class="lead">${t('Akson ва Megavit биологик фаол қўшимчалари: сироплар, спрейлар, таблетка ва капсулалар. Ҳар бир маҳсулотнинг сурати ва асл буклети — бир жойда.', 'Биологически активные добавки Akson и Megavit: сиропы, спреи, таблетки и капсулы. Фото и оригинальная инструкция каждого продукта — в одном месте.')}</p>
-<div class="hero-actions"><a class="btn btn-primary" href="${href(lang, '/catalog.html')}">${t('Каталогни очиш', 'Открыть каталог')} ${ICON.arrow}</a><a class="btn btn-outline" href="tel:${PHONES[0][0]}">${ICON.phone}${t('Қўнғироқ қилиш', 'Позвонить')}</a></div>
-<div class="stats"><div><strong>${products.length}</strong><span>${t('маҳсулот', 'продуктов')}</span></div><div><strong>${categories.length}</strong><span>${t('тоифа', 'категорий')}</span></div><div><strong>2017</strong><span>${t('йилдан буён', 'год основания')}</span></div></div>
+<section class="showcase" data-carousel style="--c:${color(show[0])}"><div class="container">
+<div class="show-stage" role="region" aria-roledescription="${t('карусель', 'карусель')}" aria-label="${t('Маҳсулотлар витринаси', 'Витрина продуктов')}">
+<div class="show-deco" aria-hidden="true">${DECO}</div>
+<div class="show-top">
+<h1 class="show-title"><b>Akson Megavit</b> ${t('биологик фаол қўшимчалар', 'биологически активные добавки')}</h1>
+<div class="show-cats" role="group" aria-label="${t('Тоифалар', 'Категории')}">${categories.filter(c => firstOf[c.name] >= 0).map(c => `<button type="button" data-jump="${firstOf[c.name]}" data-cat="${esc(c.name)}"${c.name === show[0].category ? ' aria-pressed="true"' : ' aria-pressed="false"'}>${cat(lang, c)}</button>`).join('')}</div>
+<a class="show-cta" href="${href(lang, '/catalog.html')}">${t('Каталог', 'Каталог')} ${ICON.arrow}</a>
 </div>
-<div class="hero-art" data-rotator><div class="hero-stage" aria-hidden="true"><span class="halo"></span><span class="orbit o1"></span><span class="orbit o2"></span><span class="podium"></span>${show.map((p, i) => `<div class="pack ${pos(i)}" data-tone="${p.tone}" data-name="${esc(productName(lang, p))}" data-cat="${esc(dataText(lang, p.category, 'category'))}" data-href="${productPath(lang, p.slug)}"><img src="/${esc(p.thumb || p.image)}"${p.srcset ? ` srcset="${srcset(p)}" sizes="(max-width:900px) 50vw, 320px"` : ''} alt="" width="400" height="400"${i === 0 ? ' fetchpriority="high"' : i > 2 ? ' loading="lazy"' : ''}></div>`).join('')}</div><a class="hero-now" data-tone="${show[0].tone}" href="${productPath(lang, show[0].slug)}" aria-live="polite"><i></i><strong>${esc(productName(lang, show[0]))}</strong><small>${esc(dataText(lang, show[0].category, 'category'))}</small></a><span class="sticker s1"><i></i>${products.length} ${t('маҳсулот', 'продуктов')}</span><span class="sticker s2"><i></i>${t('2017 йилдан', 'с 2017 года')}</span></div>
+<div class="show-track">${show.map((p, i) => { const d = offset(i); return `<div class="pack${d === 0 ? ' is-center' : ''}" style="--d:${d};--a:${Math.abs(d)}" data-color="${color(p)}" data-name="${esc(productName(lang, p))}" data-cat="${esc(p.category)}" data-cat-label="${esc(dataText(lang, p.category, 'category'))}" data-href="${productPath(lang, p.slug)}" aria-hidden="true"><img src="/${esc(p.thumb || p.image)}"${p.srcset ? ` srcset="${srcset(p)}" sizes="(max-width:640px) 46vw, 340px"` : ''} alt="" width="400" height="400" draggable="false"${i === 0 ? ' fetchpriority="high"' : Math.abs(d) > 2 ? ' loading="lazy"' : ''}></div>`; }).join('')}<span class="show-floor" aria-hidden="true"></span></div>
+<div class="show-bottom">
+<div class="show-now" aria-live="polite"><span class="show-cat">${esc(dataText(lang, show[0].category, 'category'))}</span><a class="show-name" href="${productPath(lang, show[0].slug)}">${esc(productName(lang, show[0]))}</a></div>
+<div class="show-num" aria-hidden="true"><span>${num(0)}</span><small>/ ${num(show.length)}</small></div>
+</div>
+<div class="show-ctrl"><button type="button" data-prev aria-label="${t('Олдинги маҳсулот', 'Предыдущий продукт')}">${ICON.arrow}</button><button type="button" data-next aria-label="${t('Кейинги маҳсулот', 'Следующий продукт')}">${ICON.arrow}</button><button type="button" class="show-play" data-play aria-pressed="true" aria-label="${t('Автоматик айлантириш', 'Автопрокрутка')}"><i></i>${t('Авто', 'Авто')}</button></div>
+</div>
+</div></section>
+
+<section class="section intro"><div class="container intro-grid">
+<div><span class="eyebrow">Akson Megavit pharmaceutical</span><p class="lead">${t('Akson ва Megavit биологик фаол қўшимчалари: сироплар, спрейлар, таблетка ва капсулалар. Ҳар бир маҳсулотнинг сурати ва асл буклети — бир жойда.', 'Биологически активные добавки Akson и Megavit: сиропы, спреи, таблетки и капсулы. Фото и оригинальная инструкция каждого продукта — в одном месте.')}</p>
+<div class="hero-actions"><a class="btn btn-primary" href="${href(lang, '/catalog.html')}">${t('Каталогни очиш', 'Открыть каталог')} ${ICON.arrow}</a><a class="btn btn-outline" href="tel:${PHONES[0][0]}">${ICON.phone}${t('Қўнғироқ қилиш', 'Позвонить')}</a></div></div>
+<div class="stats"><div><strong>${products.length}</strong><span>${t('маҳсулот', 'продуктов')}</span></div><div><strong>${categories.length}</strong><span>${t('тоифа', 'категорий')}</span></div><div><strong>2017</strong><span>${t('йилдан буён', 'год основания')}</span></div></div>
 </div></section>
 
 <section class="section" style="padding-top:0"><div class="container">
