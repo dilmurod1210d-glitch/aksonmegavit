@@ -40,7 +40,22 @@
     numBig.textContent = String(i + 1).padStart(2, '0');
     cats.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.cat === cur.dataset.cat)));
     replay(now); replay(num);
+    fitName();
   }
+
+  // Длинное название не рвём посреди слова: уменьшаем кегль, пока самое длинное слово не влезет.
+  const MIN_NAME_PX = 22;
+  function fitName() {
+    name.style.fontSize = '';
+    let size = parseFloat(getComputedStyle(name).fontSize);
+    while (name.scrollWidth > name.clientWidth + 1 && size > MIN_NAME_PX) {
+      size -= 2;
+      name.style.fontSize = size + 'px';
+    }
+  }
+  fitName();
+  let resizeTimer;
+  addEventListener('resize', () => { clearTimeout(resizeTimer); resizeTimer = setTimeout(fitName, 150); });
 
   const stop = () => { clearInterval(timer); timer = null; };
   const start = () => { stop(); if (playing) timer = setInterval(() => { if (!document.hidden) show(i + 1); }, 3800); };

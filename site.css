@@ -239,7 +239,7 @@ section{scroll-margin-top:calc(var(--header-h) + 16px)}
 .show-bottom>*{pointer-events:auto}
 .show-now{display:flex;flex-direction:column;align-items:flex-start;gap:6px;min-width:0}
 .show-cat{font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:6px 12px;border-radius:999px;background:color-mix(in oklab,var(--c) 14%,#fff)}
-.show-name{display:block;max-width:100%;font-size:clamp(40px,min(7.4vw,11svh),112px);line-height:.92;font-weight:800;letter-spacing:-.035em;text-transform:uppercase;color:#14152e;overflow-wrap:anywhere}
+.show-name{display:block;max-width:100%;font-size:clamp(40px,min(7.4vw,11svh),112px);line-height:.92;font-weight:800;letter-spacing:-.035em;text-transform:uppercase;color:#14152e;overflow-wrap:normal;word-break:keep-all;hyphens:none}
 .show-name:hover{color:#14152e;text-decoration:underline;text-decoration-thickness:4px;text-underline-offset:8px}
 .show-now.swap .show-name,.show-now.swap .show-cat{animation:rise .6s var(--ease)}
 @keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
