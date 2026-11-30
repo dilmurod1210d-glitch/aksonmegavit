@@ -23,6 +23,8 @@ const cat = (lang, c) => esc(dataText(lang, c.name, 'category'));
 
 // Летающие вокруг упаковок элементы витрины: капсулы, таблетки, листики, капли.
 // Цвет — от фона сцены (--c), часть размыта для глубины. Только украшение.
+// Фон витрины — один спокойный голубой, не меняется при смене упаковки (просьба заказчика).
+const SHOW_COLOR = '#3ba7f0';
 const capsule = '<svg viewBox="0 0 60 24"><rect x="1" y="1" width="58" height="22" rx="11" fill="#fff"/><path d="M30 1h18a11 11 0 0 1 0 22H30z" fill="var(--ink-c)"/><rect x="6" y="5" width="16" height="4" rx="2" fill="#fff" opacity=".7"/></svg>';
 const tablet = '<svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="19" fill="#fff"/><circle cx="20" cy="20" r="14" fill="none" stroke="var(--ink-c)" stroke-opacity=".18" stroke-width="2"/><path d="M8 20h24" stroke="var(--ink-c)" stroke-opacity=".3" stroke-width="2.5" stroke-linecap="round"/></svg>';
 const leaf = '<svg viewBox="0 0 48 48"><path d="M8 40C8 18 22 6 42 6c0 22-12 34-34 34z" fill="var(--ink-c)" opacity=".75"/><path d="M10 38C20 28 28 20 36 12" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity=".7"/></svg>';
@@ -43,7 +45,7 @@ export function home(lang, d) {
   const num = i => String(i + 1).padStart(2, '0');
   const firstOf = Object.fromEntries(categories.map(c => [c.name, show.findIndex(p => p.category === c.name)]));
   const main = `
-<section class="showcase" data-carousel style="--c:${color(show[0])}"><div class="container">
+<section class="showcase" data-carousel style="--c:${SHOW_COLOR}"><div class="container">
 <div class="show-stage" role="region" aria-roledescription="${t('карусель', 'карусель')}" aria-label="${t('Маҳсулотлар витринаси', 'Витрина продуктов')}">
 <div class="show-deco" aria-hidden="true">${DECO}</div>
 <div class="show-top">
@@ -56,7 +58,7 @@ export function home(lang, d) {
 <div class="show-now" aria-live="polite"><span class="show-cat">${esc(dataText(lang, show[0].category, 'category'))}</span><a class="show-name" href="${productPath(lang, show[0].slug)}">${esc(productName(lang, show[0]))}</a></div>
 <div class="show-num" aria-hidden="true"><span>${num(0)}</span><small>/ ${num(show.length)}</small></div>
 </div>
-<div class="show-ctrl"><button type="button" data-prev aria-label="${t('Олдинги маҳсулот', 'Предыдущий продукт')}">${ICON.arrow}</button><button type="button" data-next aria-label="${t('Кейинги маҳсулот', 'Следующий продукт')}">${ICON.arrow}</button><button type="button" class="show-play" data-play aria-pressed="true" aria-label="${t('Автоматик айлантириш', 'Автопрокрутка')}"><i></i>${t('Авто', 'Авто')}</button></div>
+<div class="show-ctrl"><button type="button" data-prev aria-label="${t('Олдинги маҳсулот', 'Предыдущий продукт')}">${ICON.arrow}</button><a class="show-more" data-more href="${productPath(lang, show[0].slug)}" aria-label="${t('Батафсил', 'Подробнее')}: ${esc(productName(lang, show[0]))}" data-label="${t('Батафсил', 'Подробнее')}">${t('Батафсил', 'Подробнее')}</a><button type="button" data-next aria-label="${t('Кейинги маҳсулот', 'Следующий продукт')}">${ICON.arrow}</button><button type="button" class="show-play" data-play aria-pressed="true" aria-label="${t('Автоматик айлантириш', 'Автопрокрутка')}"><i></i>${t('Авто', 'Авто')}</button></div>
 </div>
 </div></section>
 

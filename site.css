@@ -195,16 +195,17 @@ section{scroll-margin-top:calc(var(--header-h) + 16px)}
 .showcase{padding:clamp(14px,2.5vw,28px) 0 0}
 .show-stage{--ink-c:color-mix(in oklab,var(--c) 62%,#0d0e22);--spread:16%;position:relative;isolation:isolate;overflow:hidden;border-radius:clamp(24px,3vw,40px);
   height:clamp(560px,calc(100svh - var(--header-h) - 40px),780px);color:var(--ink-c);
-  background:radial-gradient(ellipse 60% 55% at 50% 48%,color-mix(in oklab,var(--c) 10%,#fff) 0,transparent 70%),color-mix(in oklab,var(--c) 26%,#fff);
+  background:#fff;  /* фон витрины белый (просьба заказчика); голубой остаётся в кругах и деталях */
+  
   transition:--c .9s ease}
 /* мягкие круги на фоне, как волны от центра */
 .show-stage::before{content:"";position:absolute;inset:-20%;z-index:-1;background:repeating-radial-gradient(circle at 50% 50%,transparent 0 70px,color-mix(in oklab,var(--c) 9%,transparent) 70px 72px);opacity:.8}
 .show-top{position:absolute;inset:clamp(16px,2.4vw,28px) clamp(16px,2.4vw,28px) auto;z-index:6;display:flex;align-items:center;justify-content:space-between;gap:16px}
 .show-title{margin:0;font-size:14px;line-height:1.25;font-weight:700;letter-spacing:.01em;max-width:240px;color:var(--ink-c)}
 .show-title b{display:block;font-size:15px;font-weight:800;text-transform:uppercase;letter-spacing:.08em}
-.show-cats{display:flex;gap:4px;padding:5px;border-radius:999px;background:rgba(255,255,255,.55);box-shadow:inset 0 0 0 1px rgba(255,255,255,.8);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.show-cats{display:flex;gap:4px;padding:5px;border-radius:999px;background:color-mix(in oklab,var(--c) 10%,#fff);box-shadow:inset 0 0 0 1px color-mix(in oklab,var(--c) 18%,#fff);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
 .show-cats button{border:0;background:none;color:var(--ink-c);font:inherit;font-size:14px;font-weight:700;padding:8px 16px;border-radius:999px;white-space:nowrap;cursor:pointer;transition:background .25s,color .25s}
-.show-cats button:hover{background:rgba(255,255,255,.7)}
+.show-cats button:hover{background:#fff}
 .show-cats button[aria-pressed="true"]{background:#fff;box-shadow:0 2px 8px -2px rgba(0,0,0,.15)}
 .show-cta{display:inline-flex;align-items:center;gap:8px;padding:11px 20px;border-radius:999px;background:#14152e;color:#fff;font-weight:800;font-size:14px;white-space:nowrap;transition:transform .25s var(--ease)}
 .show-cta:hover{color:#fff;transform:translateY(-2px)}
@@ -237,23 +238,28 @@ section{scroll-margin-top:calc(var(--header-h) + 16px)}
 .show-bottom{position:absolute;inset:auto clamp(16px,2.4vw,28px) clamp(16px,2.4vw,28px);z-index:6;display:flex;align-items:flex-end;justify-content:space-between;gap:24px;pointer-events:none}
 .show-bottom>*{pointer-events:auto}
 .show-now{display:flex;flex-direction:column;align-items:flex-start;gap:6px;min-width:0}
-.show-cat{font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.6)}
+.show-cat{font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:6px 12px;border-radius:999px;background:color-mix(in oklab,var(--c) 14%,#fff)}
 .show-name{display:block;max-width:100%;font-size:clamp(40px,7.4vw,112px);line-height:.92;font-weight:800;letter-spacing:-.035em;text-transform:uppercase;color:#14152e;overflow-wrap:anywhere}
 .show-name:hover{color:#14152e;text-decoration:underline;text-decoration-thickness:4px;text-underline-offset:8px}
 .show-now.swap .show-name,.show-now.swap .show-cat{animation:rise .6s var(--ease)}
 @keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
 .show-num{display:flex;align-items:baseline;gap:8px;line-height:.8}
-.show-num span{font-size:clamp(64px,9vw,140px);font-weight:800;letter-spacing:-.04em;color:transparent;-webkit-text-stroke:2px rgba(255,255,255,.95)}
+.show-num span{font-size:clamp(64px,9vw,140px);font-weight:800;letter-spacing:-.04em;color:transparent;-webkit-text-stroke:2px color-mix(in oklab,var(--c) 45%,#fff)}
 .show-num small{font-size:15px;font-weight:800;opacity:.7}
 .show-num.swap span{animation:rise .6s var(--ease)}
-.show-ctrl{position:absolute;left:50%;top:calc(44% + min(23vw,320px) * .667 + 22px);z-index:6;transform:translateX(-50%);display:flex;gap:8px}
-.show-ctrl button{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:52px;min-width:52px;padding:0 16px;border:0;border-radius:999px;background:#fff;color:#14152e;font:inherit;font-size:14px;font-weight:800;cursor:pointer;box-shadow:0 8px 20px -10px rgba(0,0,0,.35);transition:transform .25s var(--ease)}
+/* Кнопки — справа над номером: под центральной упаковкой им не хватает места рядом с крупным названием */
+.show-ctrl{position:absolute;right:clamp(16px,2.4vw,28px);bottom:calc(clamp(16px,2.4vw,28px) + clamp(64px,9vw,140px) * .8 + 24px);z-index:6;display:flex;gap:8px}
+.show-now{max-width:calc(100% - 360px)}
+.show-ctrl button{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:52px;min-width:52px;padding:0 16px;border:0;border-radius:999px;background:#fff;color:#14152e;font:inherit;font-size:14px;font-weight:800;cursor:pointer;box-shadow:inset 0 0 0 1px color-mix(in oklab,var(--c) 22%,#fff),0 8px 20px -10px rgba(0,0,0,.35);transition:transform .25s var(--ease)}
 .show-ctrl button:hover{transform:scale(1.07)}
 .show-ctrl button svg{width:20px;height:20px}
 .show-ctrl [data-prev] svg{transform:scaleX(-1)}
 .show-play i{width:16px;height:16px;border-radius:50%;border:2px solid currentColor;position:relative}
 .show-play[aria-pressed="true"] i::after{content:"";position:absolute;inset:3px 4px;border-left:2px solid;border-right:2px solid}
 .show-play[aria-pressed="false"] i::after{content:"";position:absolute;left:5px;top:3px;border:3.5px solid transparent;border-left:5px solid currentColor;border-right:0}
+/* «Батафсил» — главная кнопка под центральной упаковкой, ведёт на страницу товара */
+.show-ctrl .show-more{display:inline-flex;align-items:center;height:52px;padding:0 26px;border-radius:999px;background:#14152e;color:#fff;font-weight:800;font-size:15px;white-space:nowrap;box-shadow:0 10px 24px -10px rgba(20,21,46,.55);transition:transform .25s var(--ease)}
+.show-ctrl .show-more:hover{color:#fff;transform:scale(1.05)}
 .show-stage :focus-visible{outline:3px solid #14152e;outline-offset:3px}
 
 /* Под витриной — коротко о компании */
@@ -265,17 +271,19 @@ section{scroll-margin-top:calc(var(--header-h) + 16px)}
 
 @media (max-width:1100px){.show-cats{display:none}}
 @media (max-width:900px){
-  .show-stage{--spread:22%;height:clamp(540px,calc(100svh - var(--header-h) - 110px),680px)}
+  /* снизу фиксированная панель «Қўнғироқ / Каталог» (~86px) — витрина заканчивается над ней */
+  .show-stage{--spread:22%;height:clamp(460px,calc(100svh - var(--header-h) - 110px),680px)}
   .pack{width:min(40%,300px);top:calc(42% + var(--a) * var(--a) * 1.4%)}
-  .show-ctrl{top:auto;bottom:16px}
+  .show-ctrl{top:auto;bottom:16px;right:auto;left:50%;transform:translateX(-50%)}
   .show-bottom{bottom:84px}
+  .show-now{max-width:none}
   .pack[style*="--a:3"]{opacity:0;pointer-events:none}
   .show-floor{top:calc(42% + min(40vw,300px) * .62)}
   .intro-grid{grid-template-columns:1fr}
   .intro .stats{justify-content:flex-start}
 }
 @media (max-width:640px){
-  .show-stage{--spread:30%;height:clamp(520px,calc(100svh - var(--header-h) - 120px),620px)}
+  .show-stage{--spread:30%;height:clamp(440px,calc(100svh - var(--header-h) - 110px),620px)}
   .pack{width:52%;top:calc(41% + var(--a) * 3%)}
   .pack[style*="--a:2"]{opacity:.55}
   .show-floor{top:calc(41% + 52vw * .62)}
@@ -288,6 +296,9 @@ section{scroll-margin-top:calc(var(--header-h) + 16px)}
   .show-num span{font-size:48px;-webkit-text-stroke-width:1.5px}
   .show-num small{font-size:12px}
   .show-ctrl button{height:46px;min-width:46px}
+  .show-ctrl .show-more{height:46px;padding:0 20px;font-size:14px}
+  .show-play{padding:0;font-size:0!important;gap:0!important}
+  .show-ctrl{left:16px;transform:none}  /* справа остаётся место для кнопки чата */
   .show-deco .d2,.show-deco .d6,.show-deco .d8{display:none}
 }
 @media (prefers-reduced-motion:reduce){.pack.is-center img,.show-deco span{animation:none}}

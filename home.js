@@ -10,7 +10,7 @@
   const now = root.querySelector('.show-now'), name = now.querySelector('.show-name'), cat = now.querySelector('.show-cat');
   const num = root.querySelector('.show-num'), numBig = num.querySelector('span');
   const cats = [...root.querySelectorAll('[data-jump]')];
-  const playBtn = root.querySelector('[data-play]');
+  const playBtn = root.querySelector('[data-play]'), more = root.querySelector('[data-more]');
   const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const n = packs.length;
   if (n < 2) return;
@@ -31,9 +31,11 @@
       p.classList.toggle('is-center', d === 0);
     });
     const cur = packs[i];
-    root.style.setProperty('--c', cur.dataset.color);
+    // Фон витрины постоянный (голубой) — цвет при смене упаковки не меняем.
     name.textContent = cur.dataset.name;
     name.href = cur.dataset.href;
+    more.href = cur.dataset.href;
+    more.setAttribute('aria-label', more.dataset.label + ': ' + cur.dataset.name);
     cat.textContent = cur.dataset.catLabel;
     numBig.textContent = String(i + 1).padStart(2, '0');
     cats.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.cat === cur.dataset.cat)));
