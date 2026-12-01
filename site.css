@@ -192,15 +192,19 @@ section{scroll-margin-top:calc(var(--header-h) + 16px)}
    меняются под каждый товар. --c — главный цвет упаковки (ставит home.js), --d — место
    упаковки относительно центра (−4…4), --a — то же без знака. */
 @property --c{syntax:"<color>";inherits:true;initial-value:#8b5cf6}
-.showcase{padding:clamp(14px,2.5vw,28px) 0 0}
-.show-stage{--ink-c:color-mix(in oklab,var(--c) 62%,#0d0e22);--spread:16%;position:relative;isolation:isolate;overflow:hidden;border-radius:clamp(24px,3vw,40px);
-  height:clamp(520px,calc(100svh - var(--header-h) - 64px),760px);  /* целиком помещается в экран, с отступом снизу */color:var(--ink-c);
+/* Витрина во весь экран: от края до края и по высоте окна под шапкой. Текст и кнопки
+   выровнены по сетке сайта (--edge), упаковки — по центру экрана. */
+.showcase{padding:0}
+.showcase>.container{max-width:none;padding:0}
+.show-stage{--ink-c:color-mix(in oklab,var(--c) 62%,#0d0e22);--spread:16%;position:relative;isolation:isolate;overflow:hidden;
+  --edge:max(clamp(16px,2.4vw,28px),calc((100% - var(--container)) / 2 + var(--gutter)));
+  height:max(520px,calc(100svh - var(--header-h)));  /* ровно один экран под шапкой */color:var(--ink-c);
   background:#fff;  /* фон витрины белый (просьба заказчика); голубой остаётся в кругах и деталях */
   
   transition:--c .9s ease}
 /* мягкие круги на фоне, как волны от центра */
 .show-stage::before{content:"";position:absolute;inset:-20%;z-index:-1;background:repeating-radial-gradient(circle at 50% 50%,transparent 0 70px,color-mix(in oklab,var(--c) 9%,transparent) 70px 72px);opacity:.8}
-.show-top{position:absolute;inset:clamp(16px,2.4vw,28px) clamp(16px,2.4vw,28px) auto;z-index:6;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.show-top{position:absolute;inset:clamp(16px,2.4vw,28px) var(--edge) auto;z-index:6;display:flex;align-items:center;justify-content:space-between;gap:16px}
 .show-title{margin:0;font-size:14px;line-height:1.25;font-weight:700;letter-spacing:.01em;max-width:240px;color:var(--ink-c)}
 .show-title b{display:block;font-size:15px;font-weight:800;text-transform:uppercase;letter-spacing:.08em}
 .show-cats{display:flex;gap:4px;padding:5px;border-radius:999px;background:color-mix(in oklab,var(--c) 10%,#fff);box-shadow:inset 0 0 0 1px color-mix(in oklab,var(--c) 18%,#fff);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
@@ -235,7 +239,7 @@ section{scroll-margin-top:calc(var(--header-h) + 16px)}
 .show-deco .d8{width:26px;right:24%;bottom:30%;animation-delay:-7s}
 @keyframes drift{0%,100%{transform:translate(0,0)}50%{transform:translate(6px,-16px)}}
 
-.show-bottom{position:absolute;inset:auto clamp(16px,2.4vw,28px) clamp(16px,2.4vw,28px);z-index:6;display:flex;align-items:flex-end;justify-content:space-between;gap:24px;pointer-events:none}
+.show-bottom{position:absolute;inset:auto var(--edge) clamp(16px,2.4vw,28px);z-index:6;display:flex;align-items:flex-end;justify-content:space-between;gap:24px;pointer-events:none}
 .show-bottom>*{pointer-events:auto}
 .show-now{display:flex;flex-direction:column;align-items:flex-start;gap:6px;min-width:0}
 .show-cat{font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:6px 12px;border-radius:999px;background:color-mix(in oklab,var(--c) 14%,#fff)}
@@ -248,7 +252,7 @@ section{scroll-margin-top:calc(var(--header-h) + 16px)}
 .show-num small{font-size:15px;font-weight:800;opacity:.7}
 .show-num.swap span{animation:rise .6s var(--ease)}
 /* Кнопки — справа над номером: под центральной упаковкой им не хватает места рядом с крупным названием */
-.show-ctrl{position:absolute;right:clamp(16px,2.4vw,28px);bottom:calc(clamp(16px,2.4vw,28px) + clamp(64px,min(9vw,14svh),140px) * .8 + 24px);z-index:6;display:flex;gap:8px}
+.show-ctrl{position:absolute;right:var(--edge);bottom:calc(clamp(16px,2.4vw,28px) + clamp(64px,min(9vw,14svh),140px) * .8 + 24px);z-index:6;display:flex;gap:8px}
 .show-now{max-width:calc(100% - 360px)}
 .show-ctrl button{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:52px;min-width:52px;padding:0 16px;border:0;border-radius:999px;background:#fff;color:#14152e;font:inherit;font-size:14px;font-weight:800;cursor:pointer;box-shadow:inset 0 0 0 1px color-mix(in oklab,var(--c) 22%,#fff),0 8px 20px -10px rgba(0,0,0,.35);transition:transform .25s var(--ease)}
 .show-ctrl button:hover{transform:scale(1.07)}
@@ -272,7 +276,7 @@ section{scroll-margin-top:calc(var(--header-h) + 16px)}
 @media (max-width:1100px){.show-cats{display:none}}
 @media (max-width:900px){
   /* снизу фиксированная панель «Қўнғироқ / Каталог» (~86px) — витрина заканчивается над ней */
-  .show-stage{--spread:22%;height:clamp(460px,calc(100svh - var(--header-h) - 110px),680px)}
+  .show-stage{--spread:22%;height:max(460px,calc(100svh - var(--header-h) - 86px))}
   .pack{width:min(40%,300px);top:calc(42% + var(--a) * var(--a) * 1.4%)}
   .show-ctrl{top:auto;bottom:16px;right:auto;left:50%;transform:translateX(-50%)}
   .show-bottom{bottom:84px}
@@ -283,7 +287,7 @@ section{scroll-margin-top:calc(var(--header-h) + 16px)}
   .intro .stats{justify-content:flex-start}
 }
 @media (max-width:640px){
-  .show-stage{--spread:30%;height:clamp(440px,calc(100svh - var(--header-h) - 110px),620px)}
+  .show-stage{--spread:30%;height:max(440px,calc(100svh - var(--header-h) - 86px))}
   .pack{width:52%;top:calc(41% + var(--a) * 3%)}
   .pack[style*="--a:2"]{opacity:.55}
   .show-floor{top:calc(41% + 52vw * .62)}
