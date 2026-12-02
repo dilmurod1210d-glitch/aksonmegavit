@@ -396,7 +396,7 @@
     "name": "Лораген",
     "slug": "loragen",
     "category": "Спрейлар",
-    "image": "assets/products/product-5639.webp",
+    "image": "assets/products/loragen-set.webp",
     "leaflets": [
       "assets/booklets/booklet-7.webp",
       "assets/booklets/booklet-54.webp"
@@ -425,7 +425,7 @@
     "name": "Аксоден",
     "slug": "aksoden",
     "category": "Спрейлар",
-    "image": "assets/products/product-5594.webp",
+    "image": "assets/products/aksoden-set.webp",
     "leaflets": [
       "assets/leaflets/leaflet-16.webp"
     ]
@@ -434,7 +434,7 @@
     "name": "Экстра спрей",
     "slug": "ekstra-sprey",
     "category": "Спрейлар",
-    "image": "assets/products/product-5597.webp",
+    "image": "assets/products/ekstra-sprey-set.webp",
     "leaflets": [
       "assets/leaflets/leaflet-55.webp",
       "assets/leaflets/leaflet-56.webp"
@@ -444,7 +444,7 @@
     "name": "Абсолют спрей",
     "slug": "absolyut-sprey",
     "category": "Спрейлар",
-    "image": "assets/products/product-5595.webp",
+    "image": "assets/products/absolyut-sprey-set.webp",
     "leaflets": [
       "assets/leaflets/leaflet-1.webp"
     ]
@@ -453,7 +453,7 @@
     "name": "Аксалор спрей",
     "slug": "aksalor-sprey",
     "category": "Спрейлар",
-    "image": "assets/products/aksalor.webp",
+    "image": "assets/products/aksalor-sprey-set.webp",
     "leaflets": [
       "assets/booklets/booklet-32.webp",
       "assets/booklets/booklet-33.webp"
@@ -463,7 +463,7 @@
     "name": "Гелмаксон",
     "slug": "gelmakson",
     "category": "Таблетка ва капсулалар",
-    "image": "assets/products/product-5657.webp",
+    "image": "assets/products/gelmakson-set.webp",
     "leaflets": [
       "assets/leaflets/leaflet-26.webp"
     ]
@@ -472,7 +472,7 @@
     "name": "Аксон Энерджи",
     "slug": "akson-enerdji",
     "category": "Таблетка ва капсулалар",
-    "image": "assets/products/akson-energy.webp",
+    "image": "assets/products/akson-enerdji-set.webp",
     "leaflets": [
       "assets/booklets/booklet-25.webp"
     ]
@@ -490,7 +490,7 @@
     "name": "Магпарим",
     "slug": "magparim",
     "category": "Таблетка ва капсулалар",
-    "image": "assets/products/product-5637.webp",
+    "image": "assets/products/magparim-set.webp",
     "leaflets": [
       "assets/leaflets/leaflet-34.webp"
     ]
@@ -499,7 +499,7 @@
     "name": "Асмосед",
     "slug": "asmosed",
     "category": "Таблетка ва капсулалар",
-    "image": "assets/products/product-5652.webp",
+    "image": "assets/products/asmosed-set.webp",
     "leaflets": [
       "assets/leaflets/leaflet-19.webp"
     ]
@@ -508,7 +508,7 @@
     "name": "Асмофер",
     "slug": "asmofer",
     "category": "Таблетка ва капсулалар",
-    "image": "assets/products/product-5641.webp",
+    "image": "assets/products/asmofer-set.webp",
     "leaflets": [
       "assets/leaflets/leaflet-2.webp",
       "assets/leaflets/leaflet-20.webp"
@@ -518,7 +518,7 @@
     "name": "Нефростаб",
     "slug": "nefrostab",
     "category": "Таблетка ва капсулалар",
-    "image": "assets/products/nefrostab.webp",
+    "image": "assets/products/nefrostab-set.webp",
     "leaflets": [
       "assets/leaflets/leaflet-12.webp",
       "assets/leaflets/leaflet-38.webp"
@@ -528,7 +528,7 @@
     "name": "Гепастаб",
     "slug": "gepastab",
     "category": "Таблетка ва капсулалар",
-    "image": "assets/products/product-5653.webp",
+    "image": "assets/products/gepastab-set.webp",
     "leaflets": [
       "assets/leaflets/leaflet-9.webp",
       "assets/leaflets/leaflet-28.webp"
@@ -538,7 +538,7 @@
     "name": "Цинк-Актив",
     "slug": "tsink-aktiv",
     "category": "Таблетка ва капсулалар",
-    "image": "assets/products/product-5642.webp",
+    "image": "assets/products/tsink-aktiv-set.webp",
     "leaflets": [
       "assets/leaflets/leaflet-13.webp",
       "assets/leaflets/leaflet-60.webp"
@@ -548,7 +548,7 @@
     "name": "Андроксен",
     "slug": "androksen",
     "category": "Таблетка ва капсулалар",
-    "image": "assets/products/product-5612.webp",
+    "image": "assets/products/androksen-set.webp",
     "leaflets": [
       "assets/booklets/booklet-4.webp",
       "assets/booklets/booklet-21.webp"
@@ -558,7 +558,7 @@
     "name": "Дамиана",
     "slug": "damiana",
     "category": "Таблетка ва капсулалар",
-    "image": "assets/products/product-5621.webp",
+    "image": "assets/products/damiana-set.webp",
     "leaflets": [
       "assets/booklets/booklet-37.webp",
       "assets/booklets/booklet-48.webp"
@@ -568,7 +568,7 @@
     "name": "Седора",
     "slug": "sedora",
     "category": "Таблетка ва капсулалар",
-    "image": "assets/products/product-5638.webp",
+    "image": "assets/products/sedora-set.webp",
     "leaflets": [
       "assets/booklets/sedora.webp"
     ]
@@ -577,7 +577,7 @@
     "name": "Фераксон",
     "slug": "ferakson",
     "category": "Таблетка ва капсулалар",
-    "image": "assets/products/product-5650.webp",
+    "image": "assets/products/ferakson-set.webp",
     "leaflets": [
       "assets/leaflets/leaflet-53.webp"
     ]
@@ -586,7 +586,7 @@
     "name": "Седаксон",
     "slug": "sedakson",
     "category": "Таблетка ва капсулалар",
-    "image": "assets/products/product-5649.webp",
+    "image": "assets/products/sedakson-set.webp",
     "leaflets": [
       "assets/leaflets/leaflet-48.webp"
     ]
@@ -595,7 +595,7 @@
     "name": "Гепаксон",
     "slug": "gepakson",
     "category": "Таблетка ва капсулалар",
-    "image": "assets/products/product-5656.webp",
+    "image": "assets/products/gepakson-set.webp",
     "leaflets": [
       "assets/leaflets/leaflet-27.webp"
     ]
@@ -604,7 +604,7 @@
     "name": "Нефраксон",
     "slug": "nefrakson",
     "category": "Таблетка ва капсулалар",
-    "image": "assets/products/product-5654.webp",
+    "image": "assets/products/nefrakson-set.webp",
     "leaflets": [
       "assets/leaflets/leaflet-37.webp"
     ]
@@ -613,7 +613,7 @@
     "name": "Цинк-Аксон",
     "slug": "tsink-akson",
     "category": "Таблетка ва капсулалар",
-    "image": "assets/products/product-5640.webp",
+    "image": "assets/products/tsink-akson-set.webp",
     "leaflets": [
       "assets/leaflets/leaflet-54.webp"
     ]
@@ -622,7 +622,7 @@
     "name": "Кидолак",
     "slug": "kidolak",
     "category": "Томчилар",
-    "image": "assets/products/product-5593.webp",
+    "image": "assets/products/kidolak-set.webp",
     "leaflets": [
       "assets/booklets/booklet-1.webp",
       "assets/booklets/booklet-18.webp"
@@ -642,7 +642,7 @@
     "name": "Бейбифлор",
     "slug": "beybiflor",
     "category": "Томчилар",
-    "image": "assets/products/product-5611.webp",
+    "image": "assets/products/beybiflor-set.webp",
     "leaflets": [
       "assets/leaflets/leaflet-22.webp"
     ]
@@ -651,7 +651,7 @@
     "name": "Натуралергин",
     "slug": "naturalergin",
     "category": "Томчилар",
-    "image": "assets/products/product-5596.webp",
+    "image": "assets/products/naturalergin-set.webp",
     "leaflets": [
       "assets/booklets/booklet-35.webp",
       "assets/booklets/booklet-46.webp"
@@ -690,7 +690,7 @@
     "name_lat": "Ostevix",
     "slug": "ostevix",
     "category": "Таблетка ва капсулалар",
-    "image": "assets/products/ostevix.webp",
+    "image": "assets/products/ostevix-set.webp",
     "leaflets": [
       "assets/booklets/ostevix-1.webp",
       "assets/booklets/ostevix-2.webp"
@@ -701,7 +701,7 @@
     "name_lat": "Vitanova",
     "slug": "vitanova",
     "category": "Таблетка ва капсулалар",
-    "image": "assets/products/vitanova.webp",
+    "image": "assets/products/vitanova-set.webp",
     "leaflets": [
       "assets/booklets/vitanova-1.webp",
       "assets/booklets/vitanova-2.webp"
@@ -712,7 +712,7 @@
     "name_lat": "Inulin Forte",
     "slug": "inulin-forte",
     "category": "Таблетка ва капсулалар",
-    "image": "assets/products/inulin-forte.webp",
+    "image": "assets/products/inulin-forte-set.webp",
     "leaflets": [
       "assets/booklets/inulin-forte-1.webp",
       "assets/booklets/inulin-forte-2.webp"
