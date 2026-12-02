@@ -3,7 +3,7 @@
     "name": "Гемовит",
     "slug": "gemovit",
     "category": "Сироплар",
-    "image": "assets/products/product-5588.webp",
+    "image": "assets/products/gemovit-set.webp",
     "leaflets": [
       "assets/leaflets/leaflet-7.webp",
       "assets/leaflets/leaflet-8.webp"
@@ -13,7 +13,7 @@
     "name": "Уранефрит",
     "slug": "uranefrit",
     "category": "Сироплар",
-    "image": "assets/products/product-5584.webp",
+    "image": "assets/products/uranefrit-set.webp",
     "leaflets": [
       "assets/leaflets/leaflet-14.webp",
       "assets/leaflets/leaflet-15.webp"
@@ -23,7 +23,7 @@
     "name": "Серебрал",
     "slug": "serebral",
     "category": "Сироплар",
-    "image": "assets/products/product-5586.webp",
+    "image": "assets/products/serebral-set.webp",
     "leaflets": [
       "assets/leaflets/leaflet-5.webp",
       "assets/leaflets/leaflet-6.webp"
@@ -33,7 +33,7 @@
     "name": "Гептрахол",
     "slug": "geptraxol",
     "category": "Сироплар",
-    "image": "assets/products/product-5585.webp",
+    "image": "assets/products/geptraxol-set.webp",
     "leaflets": [
       "assets/leaflets/leaflet-10.webp",
       "assets/leaflets/leaflet-11.webp"
@@ -43,7 +43,7 @@
     "name": "Бронхопол",
     "slug": "bronxopol",
     "category": "Сироплар",
-    "image": "assets/products/product-5587.webp",
+    "image": "assets/products/bronxopol-set.webp",
     "leaflets": [
       "assets/leaflets/leaflet-3.webp",
       "assets/leaflets/leaflet-4.webp"
@@ -53,7 +53,7 @@
     "name": "Верта-Ф",
     "slug": "verta-f",
     "category": "Сироплар",
-    "image": "assets/products/verta-f.webp",
+    "image": "assets/products/verta-f-set.webp",
     "leaflets": [
       "assets/booklets/booklet-3.webp",
       "assets/booklets/booklet-20.webp"
@@ -63,7 +63,7 @@
     "name": "Лафия-П",
     "slug": "lafiya-p",
     "category": "Сироплар",
-    "image": "assets/products/product-5630.webp",
+    "image": "assets/products/lafiya-p-set.webp",
     "leaflets": [
       "assets/booklets/booklet-50.webp",
       "assets/booklets/booklet-51.webp"
@@ -73,7 +73,7 @@
     "name": "Седадокс",
     "slug": "sedadoks",
     "category": "Сироплар",
-    "image": "assets/products/product-5629.webp",
+    "image": "assets/products/sedadoks-set.webp",
     "leaflets": [
       "assets/booklets/booklet-10.webp",
       "assets/booklets/booklet-11.webp"
@@ -83,7 +83,7 @@
     "name": "Ливер-ЭС",
     "slug": "liver-es",
     "category": "Сироплар",
-    "image": "assets/products/product-5631.webp",
+    "image": "assets/products/liver-es-set.webp",
     "leaflets": [
       "assets/booklets/booklet-52.webp",
       "assets/booklets/booklet-53.webp"
@@ -93,7 +93,7 @@
     "name": "ПК-Форте",
     "slug": "pk-forte",
     "category": "Сироплар",
-    "image": "assets/products/product-5632.webp",
+    "image": "assets/products/pk-forte-set.webp",
     "leaflets": [
       "assets/booklets/booklet-8.webp",
       "assets/booklets/booklet-9.webp"
@@ -103,7 +103,7 @@
     "name": "Дероно",
     "slug": "derono",
     "category": "Сироплар",
-    "image": "assets/products/product-5592.webp",
+    "image": "assets/products/derono-set.webp",
     "leaflets": [
       "assets/booklets/booklet-36.webp",
       "assets/booklets/booklet-47.webp"
@@ -113,7 +113,7 @@
     "name": "МедикоВит",
     "slug": "medikovit",
     "category": "Сироплар",
-    "image": "assets/products/product-5602.webp",
+    "image": "assets/products/medikovit-set.webp",
     "leaflets": [
       "assets/booklets/booklet-5.webp",
       "assets/booklets/booklet-22.webp"
@@ -123,7 +123,7 @@
     "name": "Бондекс",
     "slug": "bondeks",
     "category": "Сироплар",
-    "image": "assets/products/product-5606.webp",
+    "image": "assets/products/bondeks-set.webp",
     "leaflets": [
       "assets/booklets/booklet-42.webp",
       "assets/booklets/booklet-43.webp"
@@ -133,7 +133,7 @@
     "name": "Орвинол",
     "slug": "orvinol",
     "category": "Сироплар",
-    "image": "assets/products/product-5644.webp",
+    "image": "assets/products/orvinol-set.webp",
     "leaflets": [
       "assets/leaflets/leaflet-42.webp",
       "assets/leaflets/leaflet-43.webp"
@@ -143,7 +143,7 @@
     "name": "Тотем сироп",
     "slug": "totem-sirop",
     "category": "Сироплар",
-    "image": "assets/products/product-5647.webp",
+    "image": "assets/products/totem-sirop-set.webp",
     "leaflets": [
       "assets/leaflets/leaflet-50.webp",
       "assets/leaflets/leaflet-51.webp"
@@ -153,7 +153,7 @@
     "name": "Бенок сироп",
     "slug": "benok-sirop",
     "category": "Сироплар",
-    "image": "assets/products/product-5635.webp",
+    "image": "assets/products/benok-sirop-set.webp",
     "leaflets": [
       "assets/booklets/booklet-38.webp",
       "assets/booklets/booklet-49.webp"
@@ -163,7 +163,7 @@
     "name": "Галора сироп",
     "slug": "galora-sirop",
     "category": "Сироплар",
-    "image": "assets/products/product-5643.webp",
+    "image": "assets/products/galora-sirop-set.webp",
     "leaflets": [
       "assets/leaflets/leaflet-24.webp",
       "assets/leaflets/leaflet-25.webp"
@@ -173,7 +173,7 @@
     "name": "Кардил сироп",
     "slug": "kardil-sirop",
     "category": "Сироплар",
-    "image": "assets/products/product-5645.webp",
+    "image": "assets/products/kardil-sirop-set.webp",
     "leaflets": [
       "assets/leaflets/leaflet-31.webp",
       "assets/leaflets/leaflet-32.webp"
@@ -183,7 +183,7 @@
     "name": "Аксокарнил",
     "slug": "aksokarnil",
     "category": "Сироплар",
-    "image": "assets/products/product-5583.webp",
+    "image": "assets/products/aksokarnil-set.webp",
     "leaflets": [
       "assets/leaflets/leaflet-17.webp",
       "assets/leaflets/leaflet-18.webp"
@@ -193,7 +193,7 @@
     "name": "Эларгин",
     "slug": "elargin",
     "category": "Сироплар",
-    "image": "assets/products/product-5598.webp",
+    "image": "assets/products/elargin-set.webp",
     "leaflets": [
       "assets/leaflets/leaflet-57.webp",
       "assets/leaflets/leaflet-58.webp"
@@ -203,7 +203,7 @@
     "name": "Оптизрения",
     "slug": "optizreniya",
     "category": "Сироплар",
-    "image": "assets/products/product-5589.webp",
+    "image": "assets/products/optizreniya-set.webp",
     "leaflets": [
       "assets/leaflets/leaflet-40.webp",
       "assets/leaflets/leaflet-41.webp"
@@ -213,7 +213,7 @@
     "name": "Полиферрум",
     "slug": "poliferrum",
     "category": "Сироплар",
-    "image": "assets/products/product-5604.webp",
+    "image": "assets/products/poliferrum-set.webp",
     "leaflets": [
       "assets/leaflets/leaflet-46.webp",
       "assets/leaflets/leaflet-47.webp"
@@ -223,7 +223,7 @@
     "name": "Герас Форте",
     "slug": "geras-forte",
     "category": "Сироплар",
-    "image": "assets/products/product-5590.webp",
+    "image": "assets/products/geras-forte-set.webp",
     "leaflets": [
       "assets/leaflets/leaflet-23.webp"
     ]
@@ -232,7 +232,7 @@
     "name": "Орвос Форте",
     "slug": "orvos-forte",
     "category": "Сироплар",
-    "image": "assets/products/product-5600.webp",
+    "image": "assets/products/orvos-forte-set.webp",
     "leaflets": [
       "assets/leaflets/leaflet-39.webp"
     ]
@@ -241,7 +241,7 @@
     "name": "Пента - Г",
     "slug": "penta-g",
     "category": "Сироплар",
-    "image": "assets/products/product-5648.webp",
+    "image": "assets/products/penta-g-set.webp",
     "leaflets": [
       "assets/leaflets/leaflet-44.webp",
       "assets/leaflets/leaflet-45.webp"
@@ -251,7 +251,7 @@
     "name": "ЦитроГен",
     "slug": "tsitrogen",
     "category": "Сироплар",
-    "image": "assets/products/product-5633.webp",
+    "image": "assets/products/tsitrogen-set.webp",
     "leaflets": [
       "assets/booklets/booklet-40.webp",
       "assets/booklets/booklet-41.webp"
@@ -261,7 +261,7 @@
     "name": "Витатен",
     "slug": "vitaten",
     "category": "Сироплар",
-    "image": "assets/products/product-5608.webp",
+    "image": "assets/products/vitaten-set.webp",
     "leaflets": [
       "assets/booklets/booklet-34.webp",
       "assets/booklets/booklet-39.webp"
@@ -271,7 +271,7 @@
     "name": "Эквамин",
     "slug": "ekvamin",
     "category": "Сироплар",
-    "image": "assets/products/product-5614.webp",
+    "image": "assets/products/ekvamin-set.webp",
     "leaflets": [
       "assets/booklets/booklet-30.webp",
       "assets/booklets/booklet-31.webp"
@@ -281,7 +281,7 @@
     "name": "Нейролекс",
     "slug": "neyroleks",
     "category": "Сироплар",
-    "image": "assets/products/product-5624.webp",
+    "image": "assets/products/neyroleks-set.webp",
     "leaflets": [
       "assets/booklets/booklet-14.webp",
       "assets/booklets/booklet-15.webp"
@@ -291,7 +291,7 @@
     "name": "Левистим",
     "slug": "levistim",
     "category": "Сироплар",
-    "image": "assets/products/product-5623.webp",
+    "image": "assets/products/levistim-set.webp",
     "leaflets": [
       "assets/booklets/booklet-12.webp",
       "assets/booklets/booklet-13.webp"
@@ -301,7 +301,7 @@
     "name": "Респифорс",
     "slug": "respifors",
     "category": "Сироплар",
-    "image": "assets/products/product-5617.webp",
+    "image": "assets/products/respifors-set.webp",
     "leaflets": [
       "assets/booklets/booklet-28.webp",
       "assets/booklets/booklet-29.webp"
@@ -311,7 +311,7 @@
     "name": "Офтолин",
     "slug": "oftolin",
     "category": "Сироплар",
-    "image": "assets/products/product-5620.webp",
+    "image": "assets/products/oftolin-set.webp",
     "leaflets": [
       "assets/booklets/booklet-26.webp",
       "assets/booklets/booklet-27.webp"
@@ -321,7 +321,7 @@
     "name": "Глистон",
     "slug": "gliston",
     "category": "Сироплар",
-    "image": "assets/products/gliston.webp",
+    "image": "assets/products/gliston-set.webp",
     "leaflets": [
       "assets/booklets/booklet-6.webp",
       "assets/booklets/booklet-23.webp"
@@ -331,7 +331,7 @@
     "name": "Нефросен",
     "slug": "nefrosen",
     "category": "Сироплар",
-    "image": "assets/products/product-5634.webp",
+    "image": "assets/products/nefrosen-set.webp",
     "leaflets": [
       "assets/booklets/booklet-16.webp",
       "assets/booklets/booklet-24.webp"
@@ -341,7 +341,7 @@
     "name": "Виродол",
     "slug": "virodol",
     "category": "Сироплар",
-    "image": "assets/products/virodol.webp",
+    "image": "assets/products/virodol-set.webp",
     "leaflets": [
       "assets/booklets/virodol-1.webp",
       "assets/booklets/virodol-2.webp"
@@ -352,7 +352,7 @@
     "name": "ОС-Д3",
     "slug": "os-d3",
     "category": "Сироплар",
-    "image": "assets/products/os-d3.webp",
+    "image": "assets/products/os-d3-set.webp",
     "leaflets": [
       "assets/booklets/os-d3-1.webp",
       "assets/booklets/os-d3-2.webp"
@@ -363,7 +363,7 @@
     "name": "Лакторич",
     "slug": "laktorich",
     "category": "Сироплар",
-    "image": "assets/products/laktorich.webp",
+    "image": "assets/products/laktorich-set.webp",
     "leaflets": [
       "assets/booklets/laktorich-1.webp",
       "assets/booklets/laktorich-2.webp"
@@ -374,7 +374,7 @@
     "name": "Тинодол",
     "slug": "tinodol",
     "category": "Сироплар",
-    "image": "assets/products/tinodol.webp",
+    "image": "assets/products/tinodol-set.webp",
     "leaflets": [
       "assets/booklets/tinodol-1.webp",
       "assets/booklets/tinodol-2.webp"
@@ -385,7 +385,7 @@
     "name": "Паразол-Ноль",
     "slug": "parazol-nol",
     "category": "Сироплар",
-    "image": "assets/products/parazol-nol.webp",
+    "image": "assets/products/parazol-nol-set.webp",
     "leaflets": [
       "assets/booklets/parazol-nol-1.webp",
       "assets/booklets/parazol-nol-2.webp"
@@ -416,7 +416,7 @@
     "name": "Синулор спрей",
     "slug": "sinulor-sprey",
     "category": "Спрейлар",
-    "image": "assets/products/product-5627.webp",
+    "image": "assets/products/sinulor-sprey-set.webp",
     "leaflets": [
       "assets/leaflets/leaflet-49.webp"
     ]
@@ -481,7 +481,7 @@
     "name": "Кальмакс",
     "slug": "kalmaks",
     "category": "Таблетка ва капсулалар",
-    "image": "assets/products/product-5636.webp",
+    "image": "assets/products/kalmaks-set.webp",
     "leaflets": [
       "assets/leaflets/leaflet-30.webp"
     ]
@@ -632,7 +632,7 @@
     "name": "Детрино",
     "slug": "detrino",
     "category": "Томчилар",
-    "image": "assets/products/product-5591.webp",
+    "image": "assets/products/detrino-set.webp",
     "leaflets": [
       "assets/booklets/booklet-2.webp",
       "assets/booklets/booklet-19.webp"
