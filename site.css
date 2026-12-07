@@ -631,7 +631,8 @@ body.modal-open{overflow:hidden}
 .hub-top h1{flex:1;margin:0;font-size:clamp(28px,3.4vw,44px);line-height:1.1;letter-spacing:-.02em}
 .hub-search{flex:1.2;display:flex;border:2px solid var(--t4,#2f8cff);border-radius:999px;overflow:hidden;background:#fff;transition:box-shadow .2s}
 .hub-search:focus-within{box-shadow:0 0 0 4px color-mix(in oklab,var(--t4,#2f8cff) 22%,transparent)}
-.hub-search input{flex:1;min-width:0;border:0;outline:0;padding:15px 22px;font:inherit;font-size:16px;background:none}
+.hub-search input{flex:1;min-width:0;border:0;outline:0;padding:15px 22px;font:inherit;font-size:16px;background:none;color:#14203d;color-scheme:light}
+.hub-search input::placeholder{color:#6b7280}
 .hub-search button{border:0;background:var(--t4,#2f8cff);color:#fff;font:inherit;font-weight:700;font-size:16px;padding:0 28px;cursor:pointer}
 .hub-search button:hover{filter:brightness(1.08)}
 .hub-grid{display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(2,minmax(210px,calc((100svh - var(--header-h) - 250px) / 2)));gap:16px}

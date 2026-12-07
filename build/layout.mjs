@@ -148,7 +148,7 @@ export function page({ lang, title, description, alternates, active = '', main, 
   return `<!doctype html>
 <html lang="${LANGS[lang].html}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(title)}</title><meta name="description" content="${esc(description)}">
-<script>try{document.documentElement.dataset.theme=localStorage.getItem("akson-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){}</script>
+<script>try{document.documentElement.dataset.theme=sessionStorage.getItem("akson-theme")||"light"}catch(e){document.documentElement.dataset.theme="light"}</script>
 <link rel="preload" href="/assets/fonts/${lang === 'uz' ? 'golos-latin' : 'golos-cyrillic'}.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/site.css">
 ${noindex ? '<meta name="robots" content="noindex">' : `<link rel="canonical" href="${url}"><meta name="robots" content="index,follow">${links}`}
