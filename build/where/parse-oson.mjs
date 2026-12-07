@@ -44,7 +44,7 @@ function regionOf(district, lat, lon) {
 }
 
 // Бот лотинча ёзадиган, сайтда эса кириллча номланган маҳсулотлар.
-const ALIASES = { pkforte: 'ПК-Форте', sinulor: 'Синулор спрей', naturalergin: 'Натуралергин', loragen: 'Лораген', dermisoft: 'Дермисофт', bonedeh: 'Бондекс', aksalor: 'Аксалор спрей', absolut: 'Абсолют спрей', bronhopol: 'Бронхопол', gerasforte: 'Герас Форте' };
+const ALIASES = { pkforte: 'ПК-Форте', sinulor: 'Синулор спрей', naturalergin: 'Натуралергин', loragen: 'Лораген', dermisoft: 'Дермисофт', bonedeh: 'Бондекс', aksalor: 'Аксалор спрей', absolut: 'Абсолют спрей', bronhopol: 'Бронхопол', gerasforte: 'Герас Форте', kidolak: 'Кидолак', beybiflor: 'Бейбифлор' };
 
 // Сайтдаги маҳсулот: номидан «сироп/спрей» сўзлари олиб ташланган калит бот номининг бошига мос келиши керак.
 function productMatcher(products) {

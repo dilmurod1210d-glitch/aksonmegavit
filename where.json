@@ -1,5 +1,133 @@
 [
   {
+    "region": "Жиззах",
+    "district": "Do‘stlik tumani",
+    "name": "MANGU KAPITAL MChJ № 1",
+    "address": "Gofur Gulom mahallasi, Shifokorlar ko`chasi 3 uy",
+    "landmark": "Do'stlik Markaziy shifoxonasi",
+    "phone": "+998904984942",
+    "lat": 40.520784,
+    "lon": 68.027807,
+    "updated": "2026-12-07",
+    "products": [
+      "Кидолак"
+    ]
+  },
+  {
+    "region": "Наманган",
+    "district": "Uchqo‘rg‘on tumani",
+    "name": "DARDGA DARMON SERVIS",
+    "address": "Chek MFY, Ibn Sino ko‘chasi, 69-uy",
+    "landmark": "Uchqo‘rgon ko‘p tarmoqli tuman shifoxonasi",
+    "phone": "+998972225544",
+    "lat": 41.1112,
+    "lon": 72.0692,
+    "updated": "2026-12-07",
+    "products": [
+      "Кидолак",
+      "Бейбифлор"
+    ]
+  },
+  {
+    "region": "Наманган",
+    "district": "Uchqo‘rg‘on tumani",
+    "name": "TIBET FARM",
+    "address": "Uchqo‘rg‘on shahri, Ibn Sino ko‘chasi, 69-uy",
+    "landmark": "Uchqo'rgon tuman DSENM",
+    "phone": "+998770501006",
+    "lat": 41.111459,
+    "lon": 72.069151,
+    "updated": "2026-12-07",
+    "products": [
+      "Кидолак",
+      "Бейбифлор"
+    ]
+  },
+  {
+    "region": "Қорақалпоғистон",
+    "district": "Kegeyli tumani",
+    "name": "Ажинияз Нокис 9",
+    "address": "Ulug‘bek ko‘chasi, 8-uy",
+    "landmark": "Tuman shifoxonasi",
+    "phone": "+998771552786",
+    "lat": 42.455443,
+    "lon": 59.591316,
+    "updated": "2026-12-07",
+    "products": [
+      "Кидолак"
+    ]
+  },
+  {
+    "region": "Андижон",
+    "district": "Izboskan tumani",
+    "name": "POYTUG' AZIZ FARM",
+    "address": "M.Ulug‘bek MFY, Shifokorlar ko‘chasi, 232-uy",
+    "landmark": "Uy 37B",
+    "phone": "+998943881008",
+    "lat": 40.89552,
+    "lon": 72.256046,
+    "updated": "2026-12-07",
+    "products": [
+      "Кидолак"
+    ]
+  },
+  {
+    "region": "Хоразм",
+    "district": "Gurlan tuman",
+    "name": "Umed Apteka Filial 1",
+    "address": "Ziroatchilar kuchasi, 34 - uy",
+    "landmark": "Gurlan tuman tibbiy birlashma ro'parasida",
+    "phone": "+998904324444",
+    "lat": 41.842981,
+    "lon": 60.40747,
+    "updated": "2026-12-07",
+    "products": [
+      "Бейбифлор"
+    ]
+  },
+  {
+    "region": "Қашқадарё",
+    "district": "Qarshi sh.",
+    "name": "DOKTOR JURA SERVIS",
+    "address": "Nasaf ko'ch., 1/18",
+    "landmark": "\"Orginal\" supermarketi yonida",
+    "phone": "+998886530777",
+    "lat": 38.831892,
+    "lon": 65.784454,
+    "updated": "2026-12-07",
+    "products": [
+      "Бейбифлор"
+    ]
+  },
+  {
+    "region": "Наманган",
+    "district": "Uchqo‘rg‘on tumani",
+    "name": "DARDGA DARMON SERVIS №5",
+    "address": "Uchqo‘rg‘on shahri, Ibn Sino ko‘chasi, 22-uy",
+    "landmark": "Uchqo‘rg‘on kasalxonasi ro‘parasida",
+    "phone": "+998939460014",
+    "lat": 41.111129,
+    "lon": 72.07024,
+    "updated": "2026-12-07",
+    "products": [
+      "Бейбифлор"
+    ]
+  },
+  {
+    "region": "Қорақалпоғистон",
+    "district": "To'rtko'l tumani",
+    "name": "\"QUROMBOY FARM\" MChJ",
+    "address": "Nurli yo'l MFY, Charog'onlik ko'ch, 6F uy",
+    "landmark": "Markaziy bozor",
+    "phone": "+998912730003",
+    "lat": 41.563101,
+    "lon": 61.008247,
+    "updated": "2026-12-07",
+    "products": [
+      "Бейбифлор"
+    ]
+  },
+  {
     "region": "Андижон",
     "district": "Ulug'nor tumani",
     "name": "Soliha 96",
