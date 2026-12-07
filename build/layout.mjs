@@ -76,10 +76,7 @@ function footer(lang, categories) {
 </div>
 <div class="footer-bottom"><span>© <span id="year">${new Date().getFullYear()}</span> Akson Megavit pharmaceutical</span><span>${t('Биологик фаол қўшимча дори воситаси ҳисобланмайди.', 'БАД не является лекарственным средством.')}</span></div>
 </div></footer>
-${chat(lang)}
-<div class="call-bar"><a class="btn btn-primary" href="tel:${PHONES[0][0]}">${ICON.phone}${t('Қўнғироқ қилиш', 'Позвонить')}</a>${CFG.telegram
-    ? `<a class="btn btn-outline" href="${esc(CFG.telegram)}" target="_blank" rel="noopener">${ICON.send}Telegram</a>`
-    : `<a class="btn btn-outline" href="${href(lang, '/catalog.html')}">${t('Каталог', 'Каталог')}</a>`}</div>`;
+${chat(lang)}`;
 }
 
 // Чат «Савол беринг»: сообщение уходит на почту из site.json через FormSubmit (chat.js).
