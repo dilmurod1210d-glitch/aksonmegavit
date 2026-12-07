@@ -12,7 +12,7 @@ const SRC = path.join(ROOT, 'where-src');
 const key = s => String(s).toLowerCase().replace(/[‘’ʻʼ`'"]/g, '').replace(/x/g, 'h').replace(/[^a-zа-яёўқғҳò0-9]/g, '');
 
 const DISTRICTS = {
-  'Тошкент шаҳри': 'toshkent bektemir chilonzor mirobod mirzoulugbek olmazor sergeli shayxontohur uchtepa yakkasaroy yashnobod yunusobod yangihayot',
+  'Тошкент шаҳри': 'toshkent bektemir chilonzor mirobod mirzoulugbek olmazor sergeli shayxontohur sergili uchtepa yakkasaroy yashnobod yunusobod yangihayot',
   'Тошкент вилояти': 'angren olmaliq bekobod chirchiq ohangaron yangiyol янгийўл nurafshon bostonliq boka ortachirchiq qibray quyichirchiq oqqorgon parkent piskent yuqorichirchiq zangiota chinoz keles gazalkent',
   'Андижон': 'andijon asaka baliqchi boz buloqboshi izboskan jalaquduq xojaobod qorgontepa marhamat oltinkol paxtaobod shahrixon ulugnor xonobod',
   'Наманган': 'namangan chortoq chust kosonsoy mingbuloq norin pop toraqorgon uchqorgon uychi uychu yangiqorgon davlatobod haqqulobod',
@@ -33,7 +33,7 @@ const CENTERS = {
   'Сирдарё': [40.5, 68.8], 'Жиззах': [40.12, 67.84], 'Самарқанд': [39.65, 66.96], 'Бухоро': [39.77, 64.42], 'Навоий': [40.1, 65.37],
   'Қашқадарё': [38.86, 65.8], 'Сурхондарё': [37.6, 67.6], 'Хоразм': [41.4, 60.6], 'Қорақалпоғистон': [42.46, 59.6]
 };
-const PLACE_WORDS = /\s+(tumani|tuman|t-n|shahri|shahar|shaxar|shaharchasi|sh\.|шаҳри)(\s+.*)?$/i;
+const PLACE_WORDS = /\s+(tumani|tuman|t-n|shahri|shahar|shaxar|shaxri|shaharchasi|sh\.|шаҳри)(\s+.*)?$/i;
 
 function regionOf(district, lat, lon) {
   const r = DISTRICT_REGION.get(key(district));
@@ -44,7 +44,7 @@ function regionOf(district, lat, lon) {
 }
 
 // Бот лотинча ёзадиган, сайтда эса кириллча номланган маҳсулотлар.
-const ALIASES = { pkforte: 'ПК-Форте', sinulor: 'Синулор спрей', naturalergin: 'Натуралергин', loragen: 'Лораген', dermisoft: 'Дермисофт', bonedeh: 'Бондекс', aksalor: 'Аксалор спрей' };
+const ALIASES = { pkforte: 'ПК-Форте', sinulor: 'Синулор спрей', naturalergin: 'Натуралергин', loragen: 'Лораген', dermisoft: 'Дермисофт', bonedeh: 'Бондекс', aksalor: 'Аксалор спрей', absolut: 'Абсолют спрей', bronhopol: 'Бронхопол', gerasforte: 'Герас Форте' };
 
 // Сайтдаги маҳсулот: номидан «сироп/спрей» сўзлари олиб ташланган калит бот номининг бошига мос келиши керак.
 function productMatcher(products) {
@@ -98,7 +98,8 @@ async function main() {
     }
     const [first, ...rest] = (r.address || '').split(',').map(s => s.trim());
     const district = (first || '').replace(PLACE_WORDS, '').trim();
-    const { region, guessed: g } = regionOf(district, r.lat, r.lon);
+    // «Toshkent tumani» — вилоят тумани, «Toshkent shahri» эса пойтахт.
+    const { region, guessed: g } = /^toshkent\s+t(uman|-n)/i.test(first || '') ? { region: 'Тошкент вилояти', guessed: false } : regionOf(district, r.lat, r.lon);
     if (g) guessed.add(`${r.name} — ${r.address} → ${region || '?'}`);
     byPlace.set(id, {
       region, district: first || '', name: r.name, address: rest.join(', ') || r.address || '',
