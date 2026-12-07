@@ -7,7 +7,7 @@ export const SITE = 'https://aksonmegavit.uz';
 
 // Контакты и настройки берутся из site.json (вкладка «Настройки сайта» в админке).
 // build.mjs вызывает useSettings() до сборки страниц.
-let CFG = {};
+export let CFG = {};
 export const PHONES = [];   // [tel, '91 274 00 00', {label, label_ru}]
 export const phoneLabel = n => { const d = String(n).replace(/\D/g, '').replace(/^998/, ''); return d.length === 9 ? d.replace(/(\d{2})(\d{3})(\d{2})(\d{2})/, '$1 $2 $3 $4') : n; };
 export function useSettings(s) {

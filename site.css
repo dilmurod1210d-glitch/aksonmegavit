@@ -724,3 +724,7 @@ body.modal-open{overflow:hidden}
 .where-meta a:hover{text-decoration:underline}
 .where-meta svg{width:15px;height:15px}
 @media(max-width:560px){.where-region{padding:0 14px}.product-where h2{font-size:24px}}
+.where-empty{margin-top:12px;padding:18px 22px;border-radius:16px;background:var(--surface);border-left:4px solid #f59e0b}
+.where-empty strong{font-size:17px}
+.where-empty p{margin:6px 0 0;color:var(--muted)}
+.where-empty a{font-weight:600;color:var(--t4,#2f8cff);white-space:nowrap}

@@ -1,6 +1,6 @@
 // Страница товара на общем каркасе (build/layout.mjs):
 // /mahsulot/<slug>/, /uz/mahsulot/<slug>/, /ru/product/<slug>/.
-import { page, esc, SITE, ICON, PHONES, catalogUrl, productCard } from './layout.mjs';
+import { page, esc, SITE, ICON, PHONES, CFG, phoneLabel, catalogUrl, productCard } from './layout.mjs';
 import { L, href, dataText, productPath, LANG_ORDER, productName } from './i18n.mjs';
 import { crumbs } from './pages.mjs';
 import { presentationPath } from './presentation.mjs';
@@ -20,8 +20,17 @@ const REGION_ORDER = ['Тошкент шаҳри', 'Тошкент вилоят�
 const mapUrl = ph => ph.lat != null ? `https://www.google.com/maps?q=${ph.lat},${ph.lon}`
   : ph.address ? `https://yandex.uz/maps/?text=${encodeURIComponent([ph.region, ph.district, ph.address].filter(Boolean).join(', '))}` : '';
 const telHref = s => 'tel:' + String(s).replace(/[^\d+]/g, '');
+// Ҳозирча бот рўйхати йўқ маҳсулот: баъзи дорихоналарда бор.
+function noListSection(lang) {
+  const t = L(lang), tel = CFG.chat_phone || (PHONES[0] && PHONES[0][0]);
+  return `<section class="product-where"><h2>${t('Қаерда сотиб олиш мумкин', 'Где купить')}</h2>`
+    + `<div class="where-empty"><strong>${t('Баъзи дорихоналарда мавжуд', 'Есть в некоторых аптеках')}</strong>`
+    + (tel ? `<p>${t('Қайси дорихонада борлигини билиш учун қўнғироқ қилинг:', 'Чтобы узнать, в какой аптеке есть, позвоните:')} <a href="${telHref(tel)}">${esc(phoneLabel(tel))}</a></p>` : '')
+    + `</div></section>`;
+}
+
 function whereSection(lang, p) {
-  if (!p.where || !p.where.length) return '';
+  if (!p.where || !p.where.length) return noListSection(lang);
   const t = L(lang), d = s => esc(lang === 'uz' ? dataText('uz', s || '') : s || '');
   const groups = new Map();
   for (const ph of p.where) { const r = ph.region || t('Бошқа', 'Другие'); if (!groups.has(r)) groups.set(r, []); groups.get(r).push(ph); }
