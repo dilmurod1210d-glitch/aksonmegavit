@@ -13,7 +13,7 @@ import { LANGS, LANG_ORDER, href, productPath } from './i18n.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = path.join(ROOT, '_site');
-const SKIP = new Set(['site.json', 'leaflet-text', '.git', '.github', '.gitignore', 'node_modules', '_site', 'build', 'package.json', 'package-lock.json', 'README.md', 'netlify', '.netlify']);
+const SKIP = new Set(['site.json', 'leaflet-text', '.git', '.github', '.gitignore', 'node_modules', '_site', 'build', 'package.json', 'package-lock.json', 'README.md', 'netlify', '.netlify', 'where-src', 'where.json']);
 const THUMBS = [400, 800];
 
 // Та же транслитерация, что и в админке (admin/index.html → slug()).
@@ -91,6 +91,24 @@ function sitemap(products) {
     + groups.flatMap(g => LANG_ORDER.map(l => `<url><loc>${SITE}${g[l]}</loc>${alt(g)}</url>`)).join('\n') + '\n</urlset>\n';
 }
 
+// Дорихоналар рўйхати (where.json — Excel шаблондан build/where/import.py орқали).
+// Ҳар бир дорихонада products: маҳсулот номлари ёки "барчаси". Номи топилмаса — огоҳлантириш.
+const normName = s => String(s).toLowerCase().replace(/ё/g, 'е').replace(/[^a-zа-яўқғҳ0-9]/g, '');
+async function attachPharmacies(products) {
+  let list = [];
+  try { list = await readJson('where.json'); } catch { return; }
+  const byName = new Map(products.map(p => [normName(p.name), p]));
+  for (const p of products) p.where = [];
+  for (const ph of list) {
+    const names = Array.isArray(ph.products) ? ph.products : [ph.products];
+    if (names.some(n => /^(барчаси|hammasi|все)$/i.test(String(n).trim()))) { for (const p of products) p.where.push(ph); continue; }
+    for (const n of names) {
+      const p = byName.get(normName(n));
+      if (p) p.where.push(ph); else console.warn(`where.json: «${ph.name}» — номаълум маҳсулот «${n}»`);
+    }
+  }
+}
+
 async function main() {
   await copyStatic();
   useSettings(await readJson('site.json'));
@@ -114,6 +132,7 @@ async function main() {
   const categories = [...new Set(products.map(p => p.category))].map((name, i) => ({ name, key: slugify(name), tone: i % 5 + 1 }));
   for (const p of products) p.tone = categories.find(c => c.name === p.category).tone;
   const byCat = Object.fromEntries(categories.map(c => [c.name, products.filter(p => p.category === c.name)]));
+  await attachPharmacies(products);
   let planned = [];
   try { planned = await readJson('planned.json'); } catch { console.warn('Нет planned.json'); }
   const data = { products, categories, byCat, planned };

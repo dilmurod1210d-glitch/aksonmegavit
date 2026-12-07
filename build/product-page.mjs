@@ -15,6 +15,30 @@ const KIND = {
 };
 const paragraphs = text => String(text).trim().split(/\n\s*\n/).map(p => `<p>${esc(p.trim()).replace(/\n/g, '<br>')}</p>`).join('');
 
+// «Қаерда сотиб олиш мумкин»: дорихоналар вилоятлар бўйича (маълумот — where.json).
+const REGION_ORDER = ['Тошкент шаҳри', 'Тошкент вилояти', 'Андижон', 'Наманган', 'Фарғона', 'Сирдарё', 'Жиззах', 'Самарқанд', 'Бухоро', 'Навоий', 'Қашқадарё', 'Сурхондарё', 'Хоразм', 'Қорақалпоғистон'];
+const mapUrl = ph => ph.lat != null ? `https://www.google.com/maps?q=${ph.lat},${ph.lon}`
+  : ph.address ? `https://yandex.uz/maps/?text=${encodeURIComponent([ph.region, ph.district, ph.address].filter(Boolean).join(', '))}` : '';
+const telHref = s => 'tel:' + String(s).replace(/[^\d+]/g, '');
+function whereSection(lang, p) {
+  if (!p.where || !p.where.length) return '';
+  const t = L(lang), d = s => esc(lang === 'uz' ? dataText('uz', s || '') : s || '');
+  const groups = new Map();
+  for (const ph of p.where) { const r = ph.region || t('Бошқа', 'Другие'); if (!groups.has(r)) groups.set(r, []); groups.get(r).push(ph); }
+  const rank = r => { const i = REGION_ORDER.indexOf(r); return i < 0 ? 99 : i; };
+  const regions = [...groups.keys()].sort((a, b) => rank(a) - rank(b));
+  const item = ph => `<li><strong>${d(ph.name)}</strong>${ph.district ? `<span class="where-district">${d(ph.district)}</span>` : ''}`
+    + `${ph.address ? `<p>${d(ph.address)}${ph.landmark ? ` · <span>${t('Мўлжал', 'Ориентир')}: ${d(ph.landmark)}</span>` : ''}</p>` : ''}`
+    + `<div class="where-meta">${ph.hours ? `<span>${esc(ph.hours)}</span>` : ''}${ph.phone ? `<a href="${telHref(ph.phone)}">${ICON.phone}${esc(ph.phone)}</a>` : ''}`
+    + `${mapUrl(ph) ? `<a href="${esc(mapUrl(ph))}" target="_blank" rel="noopener">${t('Харитада', 'На карте')} ↗</a>` : ''}</div></li>`;
+  const latest = p.where.map(ph => ph.updated || '').sort().pop();
+  const asOf = latest ? latest.split('-').reverse().join('.') : '';
+  return `<section class="product-where"><h2>${t('Қаерда сотиб олиш мумкин', 'Где купить')}</h2>`
+    + `<p>${t(`${p.where.length} та дорихонада бор${asOf ? ` (${asOf} ҳолатига)` : ''}. Боришдан олдин қўнғироқ қилиб, борлигини аниқлаштиринг.`, `Есть в ${p.where.length} аптеках${asOf ? ` (на ${asOf})` : ''}. Перед визитом уточните наличие по телефону.`)}</p>`
+    + regions.map((r, i) => `<details class="where-region"${i === 0 ? ' open' : ''}><summary>${d(r)} <span>${groups.get(r).length}</span></summary><ul>${groups.get(r).map(item).join('')}</ul></details>`).join('')
+    + `</section>`;
+}
+
 export function productPage(lang, p, related, categories) {
   const t = L(lang);
   const url = SITE + productPath(lang, p.slug);
@@ -95,6 +119,7 @@ ${p.info ? `<a class="btn btn-primary deck-link" href="${presentationPath(lang, 
 <div class="notice" style="margin-top:16px">${ICON.info}<p>${t('Биологик фаол қўшимча дори воситаси ҳисобланмайди. Қўллашдан олдин йўриқнома билан танишинг ва мутахассис билан маслаҳатлашинг.', 'БАД не является лекарственным средством. Перед применением ознакомьтесь с инструкцией и проконсультируйтесь со специалистом.')}</p></div>
 </div>
 </article>
+${whereSection(lang, p)}
 ${texts.map(([k, v]) => `<section class="product-text"><h2>${k}</h2>${paragraphs(v)}</section>`).join('')}
 <section class="product-leaflets"><h2>${t('Буклет ва қўлланиш маълумотлари', 'Инструкция и информация о применении')}</h2>${p.leaflets.length
     ? `<p>${t('Асл йўриқнома / маълумот варақаси. Катталаштириш учун суратни очинг.', 'Оригинальная инструкция / информационный лист. Откройте изображение, чтобы увеличить.')}</p><div class="leaflet-pages">${p.leaflets.map((f, i) => `<a href="/${esc(f)}" target="_blank" rel="noopener"><img loading="lazy" src="/${esc(f)}" alt="${esc(name)} — ${t('маълумот варақаси', 'информационный лист')} ${i + 1}"><span>${t(`${i + 1}-варақни катта ҳажмда очиш`, `Открыть лист ${i + 1} в полном размере`)} ↗</span></a>`).join('')}</div>`

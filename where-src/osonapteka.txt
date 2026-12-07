@@ -1,0 +1,517 @@
+# Дорихоналар рўйхати — OsonApteka Telegram бот жавобларидан (фойдаланувчи юборган).
+# Янги жавобларни шу файл охирига қўшиш кифоя; кейин: node build/where/parse-oson.mjs
+
+Dori nomi: Эларгин сироп 100мл №1
+Dorixona: Ibroxim Farm Shifo
+Manzil: Uychi tumani, Amir Temur ko‘chasi, 25 a
+Mo'ljal: "Yorkatay" nomli Оilaviy poliklinika
+Ish vaqti: 08:00 - 22:00
+📞 +998881004340
+maps?q=41.021597,71.793641
+Yangilangan: 07-12-2026 12:31
+
+Dorixona: Oyshahonim Prestige №2
+Manzil: Qo'shtepa tumani, Qorajiyda ko'chasi, 185
+Mo'ljal: "Irodaxon" klinikasi
+Ish vaqti: 08:00 - 23:59
+📞 +998777914787
+maps?q=40.4946125,71.5932656
+Yangilangan: 07-12-2026 11:24
+
+Dorixona: Progress Farm Servis
+Manzil: Namangan shahri, Go'zal dahasi, Jaloliddin Manguberdi ko'chasi, 19
+Mo'ljal: Shoshilinch tez yordam shifoxonasi darvozasi yonida
+Ish vaqti: 06:00 - 23:59
+📞 +998902502000
+maps?q=41.0197125,71.6614844
+Yangilangan: 07-12-2026 12:14
+
+Dorixona: Kristall Farm №2
+Manzil: Yangiqo'rg'on tumani, Vodiy MFY, Amir Temur ko'chasi, 201
+Mo'ljal: Kasalxona oldida
+Ish vaqti: 07:00 - 00:00
+📞 +998502701616
+maps?q=41.1931875,71.7290156
+Yangilangan: 07-12-2026 12:34
+
+Dorixona: Alisher saida
+Manzil: Qo'shko'pir tumani, Mustaqillik ko'chasi, 69B
+Mo'ljal: poliklinika yonida
+Ish vaqti: 08:00 - 20:00
+📞 +998919846070
+maps?q=41.5331625,60.3405469
+Yangilangan: 07-12-2026 12:15
+
+Dorixona: Medik 777  №-2
+Manzil: Norin tumani, Xaqqulobod shaharchasi, Beruniy ko‘chasi, 44
+Mo'ljal: Poliklinika
+Ish vaqti: 00:00 - 23:59
+📞 +998941387711
+maps?q=40.912478,72.120163
+Yangilangan: 07-12-2026 12:32
+
+Dorixona: Risliqoy Rayhona Farm
+Manzil: Yangiqorg'on tumani, Yuksalish MFY, Yuksalish ko'chasi, 3
+Mo'ljal: Shifoxona oldida
+Ish vaqti: 00:00 - 23:59
+📞 +998938102299
+maps?q=41.1935125,71.7298281
+Yangilangan: 07-12-2026 12:34
+
+Dorixona: Gulnora Pharm №12
+Manzil: Izboskan tumani, Mirzo Ulug'bek MFY, Shifokorlar ko'chasi
+Mo'ljal: Tuman tibbiyot birlashmasi, Bolalar shifoxonasi
+Ish vaqti: 08:00 - 23:59
+📞 +998785553000
+maps?q=40.895357,72.256592
+Yangilangan: 07-12-2026 10:47
+
+Dorixona: Abbos Golden Pharm №8
+Manzil: Zangiota tumani, Eshonguzar MFY, Oxunboboyev ko'chasi, 23
+Mo'ljal: Eshonguzar masjidi yonida
+Ish vaqti: 08:00 - 22:00
+📞 +998332160303
+maps?q=41.251082,69.156238
+Yangilangan: 07-12-2026 12:34
+
+Dorixona: Abbos Golden Pharm №3
+Manzil: Zangiota tumani, Eshonguzar MFY, Nurafshon ko'chasi, 22
+Mo'ljal: Eshonguzar masjidi qarshisida
+Ish vaqti: 08:00 - 23:00
+📞 +998332160303
+maps?q=41.250662,69.157
+Yangilangan: 07-12-2026 12:36
+
+Dorixona: Abbos Golden Pharm Asosiy
+Manzil: Zangiota tumani, Eshonguzar MFY, Mustaqillik ko'chasi, 27
+Mo'ljal: Masjid ro'parasida
+Ish vaqti: 09:00 - 22:00
+📞 +998332160303
+maps?q=41.250693,69.157189
+Yangilangan: 07-12-2026 12:34
+
+Dorixona: Far Flebos Servis (Apteka №16)
+Manzil: Farg’ona shahri, Oybek ko’chasi, 16
+Mo'ljal: Shahar tug’ruqxona va bolalar mehribonlik uyi qarshisida
+Ish vaqti: 09:00 - 22:00
+📞 +998771520200
+maps?q=40.3685875,71.7905781
+Yangilangan: 07-12-2026 12:30
+
+Dori nomi: Экстра NS спрей д/наружного примен. 10% 50мл №1
+Dorixona: Malxam Diabetik
+Manzil: O'zbekiston tumani, Qulibek MFY, Konizar ko'chasi, 47A
+Mo'ljal: Qabulxona to'g'risida
+Ish vaqti: 08:00 - 23:00
+📞 +998946647464
+maps?q=40.3733375,70.8352344
+Yangilangan: 05-12-2026 11:55
+
+Dorixona: Unimed Farm №1
+Manzil: O'zbekiston tumani, Konizar MFY, G'alaba ko'chasi, 34B
+Mo'ljal: Konizar shifoxona
+Ish vaqti: 08:00 - 23:00
+📞 +998917135020
+maps?q=40.373396,70.834576
+Yangilangan: 07-12-2026 12:09
+
+Dorixona: Grand Pharm Andijon (Shaxrixon besh yulduz  60006)
+Manzil: Shahrixon tumani, Taraqqiyot MFY, Yodgorov ko'chasi
+Mo'ljal: Tuman markaziy shifohonasi yonida
+Ish vaqti: 08:00 - 23:59
+📞 +998774970003
+maps?q=40.6937625,72.0639219
+Yangilangan: 07-12-2026 11:28
+
+Dorixona: Grand Pharm Andijon (Gorbolnitsa 60002)
+Manzil: Andijon shahar, Yu. Otabekov ko'chasi, 1D
+Mo'ljal: Andijon shahar markaziy shifoxonasi
+Ish vaqti: 08:00 - 22:00
+📞 +998770920003
+maps?q=40.8120375,72.3141094
+Yangilangan: 07-12-2026 12:36
+
+Dorixona: Grand Pharm (Izboskan 60016)
+Manzil: Izboskan tuman, M.Ulug'bek ko'chasi
+Mo'ljal: Tuman markaziy shifoxonasi asosiy darvozasi
+Ish vaqti: 08:00 - 22:00
+📞 +998772540003
+maps?q=40.8949875,72.2572656
+Yangilangan: 07-12-2026 12:34
+
+Dorixona: Grand Pharm (Yangi bozor 60030)
+Manzil: Andijon shahri, Mangulik ko‘chasi, 22Б
+Mo'ljal: Dori bozor ko'chasi
+Ish vaqti: 08:00 - 22:00
+📞 +998770680003
+maps?q=40.7568375,72.3559844
+Yangilangan: 07-12-2026 13:16
+
+Dorixona: Grand Pharm (Biznes sentr 60037)
+Manzil: Andijon shahri, O'zbekiston ko‘chasi, 5
+Mo'ljal: Hamkor Biznes Sentr
+Ish vaqti: 08:00 - 22:00
+📞 +998770540003
+maps?q=40.7835375,72.3314844
+Yangilangan: 07-12-2026 13:05
+
+Dorixona: Shohruh Med Farmatsiya
+Manzil: Chortoq tumani, To'pqayrag'och MFY, Jahonbaxsh ko'chasi, 9
+Mo'ljal: 22-maktab bekati ro'parasida
+Ish vaqti: 08:00 - 20:00
+📞 +998942055100
+maps?q=41.289548,71.837121
+Yangilangan: 07-12-2026 08:47
+
+Dorixona: Grand Pharm Andijon (60045 80m)
+Manzil: Andijon shahri, Shodlik MFY, S.Zunnunova ko'chasi, 4
+Mo'ljal: "Nursaroy" to'yxonasi qarshisida
+Ish vaqti: 08:00 - 22:00
+📞 +998955210003
+maps?q=40.7728625,72.3207031
+Yangilangan: 07-12-2026 12:31
+
+Dorixona: Kavsar Health services
+Manzil: Chortoq tumani, Zafar Diyor MFY, Istiqlol ko'chasi, 2
+Mo'ljal: Sohil Oshxonasi tugrisida
+Ish vaqti: 08:00 - 22:00
+📞 +998939411016
+maps?q=41.078071,71.809647
+Yangilangan: 07-12-2026 12:22
+
+Dorixona: Dildora Med Servis №2
+Manzil: Chortoq tumani, Zafar Diyor MFY, Ibn Sino ko‘chasi, 5
+Mo'ljal: Chortoq tumani tibbiyot birlashmasi yonida
+Ish vaqti: 07:00 - 22:00
+📞 +998941050196
+maps?q=41.078501,71.811087
+Yangilangan: 07-12-2026 13:11
+
+Dorixona: Retsept №1
+Manzil: Uchko'prik tumani, O'qituvchilar ko'chasi, 7
+Mo'ljal: Uchko'prik tuman Poliklinika yonida
+Ish vaqti: 07:00 - 20:00
+📞 +998905885454
+maps?q=40.5461625,71.0564844
+Yangilangan: 07-12-2026 13:07
+
+Dorixona: Bo'z Medical Pro' Ok
+Manzil: Bo'z tumani, Bo'z pillakor Ulug'bek ko'chasi
+Mo'ljal: Shoshilinch tez tibbiy yordam qarshisida
+Ish vaqti: 00:00 - 23:59
+📞 +998999030617
+maps?q=40.692325,71.919012
+Yangilangan: 07-12-2026 12:33
+
+Dorixona: Arzon Apteka 1111 (Beshariq)
+Manzil: Beshariq shahri, Oltin vodiy ko‘chasi, 10 a
+Mo'ljal: "Agrobank" qarshisida
+Ish vaqti: 08:00 - 23:00
+📞 +998936660030
+maps?q=40.4368375,70.6108281
+Yangilangan: 07-12-2026 13:13
+
+Dorixona: Pharm Market (Marhamat)
+Manzil: Marhamat tumani, O'zbekiston MFY, Mustaqillik ko'chasi
+Mo'ljal: "Ali baraka" supermarketi yonida
+Ish vaqti: 07:00 - 22:00
+📞 +998332100303
+maps?q=40.5031375,72.3328281
+Yangilangan: 07-12-2026 13:12
+
+Dorixona: Maryam Sof Savdo №2
+Manzil: Davlatobod tumani, Elabod MFY, Axsikent ko'chasi, 2
+Mo'ljal: Bolalar shifoxonasi yonida
+Ish vaqti: 06:00 - 22:00
+📞 +998934944844
+maps?q=40.990991,71.612545
+Yangilangan: 07-12-2026 12:59
+
+Dorixona: Grand Pharm Andijon (60063) Eski shahar
+Manzil: Andijon shahri, Bobur MFY, Abdurauf Fitrat ko'chasi, 236/2
+Mo'ljal: Bobur ko'chasi
+Ish vaqti: 08:00 - 22:00
+📞 +998952040303
+maps?q=40.7851375,72.3471719
+Yangilangan: 07-12-2026 13:08
+
+Dorixona: Mirzohid Farm Servis
+Manzil: Davlatobod tumani, To'qo'vchi MFY, Shifokorlar ko'chasi, 4
+Mo'ljal: 1-shahar shifoxonasi darvozasi qarshisida
+Ish vaqti: 08:00 - 20:00
+📞 +998936770520
+maps?q=40.9994,71.588781
+Yangilangan: 05-12-2026 12:36
+
+Dorixona: Davo Farm (Vitamin-C)
+Manzil: Beshariq tumani, Oltin vodiy ko'chasi,
+Mo'ljal: Premium market yonida, ''Osiyo'' go'zallik saloni 1-qavatida
+Ish vaqti: 00:00 - 23:59
+📞 +998770138203
+maps?q=40.4365875,70.6187344
+Yangilangan: 07-12-2026 12:54
+
+Dorixona: JASPHARM №1
+Manzil: Chilonzor t-n, Kichik halqa yoʻli .Naqqoshlik 1.
+Mo'ljal: Art Palace; "Chilonzor" metro bekatidan 390 m
+Ish vaqti: 08:00 - 23:59
+📞 +998934032225
+maps?q=41.271803,69.208086
+Yangilangan: 07-12-2026 12:57
+
+Dori nomi: ЦИНК АКСОН ТАБ №24
+Dorixona: Retsept №1
+Manzil: Uchko'prik tumani, O'qituvchilar ko'chasi, 7
+Mo'ljal: Uchko'prik tuman Poliklinika yonida
+Ish vaqti: 07:00 - 20:00
+📞 +998905885454
+maps?q=40.5461625,71.0564844
+Yangilangan: 07-12-2026 12:20
+
+Dorixona: Amirxon Farm-Shifo
+Manzil: Paxtachi tumani, Ziyovuddin shaharchasi, Mirzo Ulug‘bek MFI, Mirzo Ulug‘bek ko‘chasi, 8-uy.
+Mo'ljal: 21-maktab qarshisida
+Ish vaqti: 09:00 - 19:00
+📞 +998995938718
+maps?q=40.022247,65.667562
+Yangilangan: 07-12-2026 11:56
+
+Dorixona: Gulnora Pharm №13
+Manzil: Andijon shahri, Mirpo'stin ko'chasi, 62
+Mo'ljal: "Megapolis" marketi qatorida
+Ish vaqti: 08:00 - 23:59
+📞 +998785553000
+maps?q=40.754351,72.375643
+Yangilangan: 07-12-2026 10:48
+
+Dorixona: Gulnora Pharm №5
+Manzil: Andijon shahri, Bobur shox ko'chasi, 37G
+Mo'ljal: "Istanbul lazzat" kafesi qatorida
+Ish vaqti: 08:00 - 23:59
+📞 +998785553000
+maps?q=40.759539,72.3527344
+Yangilangan: 07-12-2026 10:49
+
+Dorixona: Gulnora Pharm №1
+Manzil: Andijon shahar, A. Fitrat ko'chasi, 268
+Mo'ljal: Dunyo bozori oldida
+Ish vaqti: 08:00 - 23:59
+📞 +998785553000
+maps?q=40.7847875,72.3463594
+Yangilangan: 07-12-2026 10:48
+
+Dorixona: Gulnora Pharm №4
+Manzil: Andijon shahar, Cho'lpon ko'chasi, 50
+Mo'ljal: 3-poliklinika yonida
+Ish vaqti: 08:00 - 23:59
+📞 +998785553000
+maps?q=40.797854,72.346043
+Yangilangan: 07-12-2026 10:48
+
+Dorixona: Gulnora Pharm №2
+Manzil: Asaka tumani, Tuvadok ko'chasi, 87
+Mo'ljal: dehqon bozori ro'parasi, yer osti o'tish joyidan chiqishda
+Ish vaqti: 08:00 - 23:59
+📞 +998785553000
+maps?q=40.646348,72.242452
+Yangilangan: 07-12-2026 10:48
+
+Dorixona: Gulnora Pharm №11
+Manzil: Andijon shahri, Otabekov ko'chasi, 13A/2
+Mo'ljal: Andijon tibbiyot instituti qarshisida
+Ish vaqti: 08:00 - 23:59
+📞 +998785553000
+maps?q=40.810258,72.326732
+Yangilangan: 07-12-2026 10:48
+
+Dorixona: Gulnora Pharm №8
+Manzil: Andijon shahri, Furqat ko'chasi, 211
+Mo'ljal: "Konechka" marketi qarshisida
+Ish vaqti: 08:00 - 23:59
+📞 +998785553000
+maps?q=40.743575,72.336218
+Yangilangan: 07-12-2026 10:47
+
+Dorixona: Gulnora Pharm №6
+Manzil: Andijon shahri, Yangi bozor dahasi, M. Qalandarov ko'chasi,1A
+Mo'ljal: Qo'qon universiteti ro'parasida
+Ish vaqti: 08:00 - 23:59
+📞 +998785553000
+maps?q=40.747299,72.361398
+Yangilangan: 07-12-2026 10:47
+
+Dorixona: Gulnora Pharm №12
+Manzil: Izboskan tumani, Mirzo Ulug'bek MFY, Shifokorlar ko'chasi
+Mo'ljal: Tuman tibbiyot birlashmasi, Bolalar shifoxonasi
+Ish vaqti: 08:00 - 23:59
+📞 +998785553000
+maps?q=40.895357,72.256592
+Yangilangan: 07-12-2026 10:47
+
+Dorixona: Gulnora Pharm №14
+Manzil: Qo'rg'ontepa tumani, Yangi Qo'rg'on MFY, Mustaqillik ko'chasi, 160
+Mo'ljal: "Eco park" qarshisida
+Ish vaqti: 08:00 - 23:59
+📞 +998785553000
+maps?q=40.730647,72.759612
+Yangilangan: 07-12-2026 10:46
+
+Dorixona: Gulnora Pharm №15
+Manzil: Xo'jaobod tumani, Jome MFY, Milliy yuksalish ko'chasi, 15A
+Mo'ljal: "Yetti chinor" masjidi qarshisida
+Ish vaqti: 08:00 - 23:59
+📞 +998785553000
+maps?q=40.669365,72.558209
+Yangilangan: 07-12-2026 10:46
+
+Dorixona: ZIYTUN
+Manzil: Namangan shahri, Sohibkor MFY, Oydinko'l ko'chasi, 25D
+Mo'ljal: Yuqumli kasalliklar shifoxonasi yonida
+Ish vaqti: 06:00 - 23:59
+📞 +998947780500
+maps?q=40.990831,71.710393
+Yangilangan: 07-12-2026 13:16
+
+Dorixona: Shams Dorixona №10
+Manzil: Navoiy shahar, Amir Temur ko'chasi
+Mo'ljal: Narpay bekati
+Ish vaqti: 08:00 - 20:00
+📞 +998792000001
+maps?q=40.1069875,65.3828906
+Yangilangan: 04-12-2026 11:14
+
+Dorixona: Shams Dorixona №26
+Manzil: Uchquduq tumani, Dehqon bozor
+Mo'ljal: Dehqon bozor
+Ish vaqti: 08:00 - 21:00
+📞 +998792000001
+maps?q=42.154922,63.562592
+Yangilangan: 04-12-2026 11:22
+
+Dorixona: Shams Dorixona №41
+Manzil: Qarshi shahri
+Mo'ljal: "Arel" magazini
+Ish vaqti: 08:00 - 22:00
+📞 +998792000001
+maps?q=38.8715375,65.8055469
+Yangilangan: 04-12-2026 11:07
+
+Dorixona: Shams Dorixona №50
+Manzil: Zarafshon shahar, 3-mikrorayon, 27
+Mo'ljal: Shifoxona MSCH 3
+Ish vaqti: 08:00 - 21:00
+📞 +998792000001
+maps?q=41.5754125,64.2036094
+Yangilangan: 04-12-2026 10:58
+
+Dorixona: Dildora Med Servis №2
+Manzil: Chortoq tumani, Zafar Diyor MFY, Ibn Sino ko‘chasi, 5
+Mo'ljal: Chortoq tumani tibbiyot birlashmasi yonida
+Ish vaqti: 07:00 - 22:00
+📞 +998941050196
+maps?q=41.078501,71.811087
+Yangilangan: 07-12-2026 13:11
+
+Dorixona: Shohjaxon Farm Shifo
+Manzil: Narpay tumani, Oqtosh shaharchasi, Zirabuloq ko‘chasi, 2A
+Mo'ljal: Oqtosh bozori qarshisida
+Ish vaqti: 08:00 - 20:00
+📞 +998979104357
+maps?q=39.922164,65.925428
+Yangilangan: 07-12-2026 13:13
+
+Dorixona: Shohjaxon Farm Shifo №1
+Manzil: Narpay tumani, Oqtosh shaharchasi, Imom Al Buhoriy ko‘chasi, 12 A
+Mo'ljal: Oqtosh bozori yonida
+Ish vaqti: 08:00 - 18:00
+📞 +998974056168
+maps?q=39.920727,65.925781
+Yangilangan: 07-12-2026 12:58
+
+Dorixona: Shams Dorixona №88
+Manzil: Narpay tumani, Oqtosh shahri, A. Temur  MFY, Zirabuloq ko‘chasi
+Mo'ljal: Oqtosh bozorini oldida
+Ish vaqti: 08:00 - 23:00
+📞 +998792000001
+maps?q=39.9266625,65.9276094
+Yangilangan: 04-12-2026 11:01
+
+Dorixona: Shams Dorixona №131
+Manzil: Paxtakor tumani, Toshkent MFY, Sharof Rashidov ko'chasi, 2
+Mo'ljal: Tibbiyot birlashmasi qarshisida
+Ish vaqti: 08:00 - 23:59
+📞 +998792000001
+maps?q=40.3089875,67.9623594
+Yangilangan: 04-12-2026 11:10
+
+Dorixona: Shams Dorixona №195
+Manzil: Amudaryo tumani, Navoiy MFY
+Mo'ljal: "Akfa" eshiklari marketi
+Ish vaqti: 08:00 - 20:00
+📞 +998792000001
+maps?q=42.1141125,60.0563594
+Yangilangan: 04-12-2026 11:17
+
+Dorixona: Osiyo Farm Lyuks
+Manzil: Yangiqo'rg'on tumani, Yuksalish MFY, Yuksalish ko'chasi, 13
+Mo'ljal: Tuman Markaziy shifoxonasi yonida
+Ish vaqti: 00:00 - 23:59
+📞 +998942860600
+maps?q=41.193408,71.729945
+Yangilangan: 07-12-2026 12:52
+
+Dorixona: Grand Pharm (Furqat 60001)
+Manzil: Andijon shahar, Furqat ko'chasi, 5
+Mo'ljal: Furqat shifoxonasi
+Ish vaqti: 08:00 - 22:00
+📞 +998774990003
+maps?q=40.7441875,72.3338594
+Yangilangan: 07-12-2026 13:07
+
+Dorixona: Risliqoy Rayhona Farm
+Manzil: Yangiqorg'on tumani, Yuksalish MFY, Yuksalish ko'chasi, 3
+Mo'ljal: Shifoxona oldida
+Ish vaqti: 00:00 - 23:59
+📞 +998938102299
+maps?q=41.1935125,71.7298281
+Yangilangan: 07-12-2026 13:15
+
+Dorixona: Shohabbos Farm
+Manzil: Yangiqo'rg'on tumani, Yuksalish MFY, A. Qo'chqorov ko'chasi, 27
+Mo'ljal: tuman tibbiyot birlashmasi yonida
+Ish vaqti: 00:00 - 23:59
+📞 +998339200005
+maps?q=41.193501,71.729692
+Yangilangan: 07-12-2026 13:10
+
+Dorixona: Ogox Zafar №3
+Manzil: Farg'ona shahri, Guliston, 11A
+Mo'ljal: Teri kasalliklari shifoxonasi
+Ish vaqti: 08:00 - 17:00
+📞 +998999961631
+maps?q=40.3545875,71.8292344
+Yangilangan: 07-12-2026 13:15
+
+Dorixona: Shox Sifat Farm
+Manzil: Urgut tumani, Urgut shaharchasi, Navbog' ko'chasi, 444
+Mo'ljal: "Garmoniya" klinikasi qarshida
+Ish vaqti: 08:00 - 22:00
+📞 +998991065999
+maps?q=39.432583,67.231848
+Yangilangan: 07-12-2026 12:41
+
+Dorixona: Shox Sifat Farm №1
+Manzil: Urgut tumani, Urgut shaharchasi, Navoiy shox ko'chasi, 2
+Mo'ljal: UzBAT ro'parasida
+Ish vaqti: 08:00 - 23:00
+📞 +998946407206
+maps?q=39.429502,67.233459
+Yangilangan: 07-12-2026 13:02
+
+Dorixona: Shox Farm
+Manzil: Andijon shahri, Y.Otabekov ko'chasi, 9B
+Mo'ljal: "Med sanchast" ko'chasi boshida
+Ish vaqti: 08:00 - 22:00
+📞 +998973183300
+maps?q=40.8105125,72.3244531
+Yangilangan: 07-12-2026 10:35

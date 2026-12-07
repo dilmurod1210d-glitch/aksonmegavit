@@ -98,7 +98,7 @@ export function presentationPage(lang, p) {
 <html lang="${LANGS[lang].html}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(name)} — ${t('шифокорлар учун презентация', 'презентация для врачей')} | Akson Megavit</title>
 <meta name="robots" content="noindex">
-<link rel="preload" href="/assets/fonts/${lang === 'uz' ? 'manrope-latin' : 'manrope-cyrillic'}.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/${lang === 'uz' ? 'golos-latin' : 'golos-cyrillic'}.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/site.css"><link rel="stylesheet" href="/presentation.css">
 <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
 </head>

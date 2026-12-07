@@ -1,0 +1,6101 @@
+[
+  {
+    "region": "Фарғона",
+    "district": "Marg'ilon shahri",
+    "name": "Xusni Yusuf",
+    "address": "Usta Olim ko'chasi, 50B",
+    "landmark": "Teri tanosil kasalliklari shifoxonasi yonida",
+    "hours": "08:00–18:00",
+    "phone": "+998932424664",
+    "lat": 40.4640625,
+    "lon": 71.7185625,
+    "products": [
+      "Цинк-Аксон"
+    ]
+  },
+  {
+    "region": "Андижон",
+    "district": "Andijon shahri",
+    "name": "Gulnora Pharm №5",
+    "address": "Bobur shox ko'chasi, 37G",
+    "landmark": "\"Istanbul lazzat\" kafesi qatorida",
+    "hours": "08:00–23:59",
+    "phone": "+998785553000",
+    "lat": 40.759539,
+    "lon": 72.3527344,
+    "updated": "2026-12-07",
+    "products": [
+      "Фераксон",
+      "Оптизрения",
+      "Цинк-Аксон"
+    ]
+  },
+  {
+    "region": "Андижон",
+    "district": "Andijon shahar",
+    "name": "Gulnora Pharm №1",
+    "address": "A. Fitrat ko'chasi, 268",
+    "landmark": "Dunyo bozori oldida",
+    "hours": "08:00–23:59",
+    "phone": "+998785553000",
+    "lat": 40.7847875,
+    "lon": 72.3463594,
+    "updated": "2026-12-07",
+    "products": [
+      "Фераксон",
+      "Оптизрения",
+      "Цинк-Аксон"
+    ]
+  },
+  {
+    "region": "Андижон",
+    "district": "Andijon shahar",
+    "name": "Gulnora Pharm №4",
+    "address": "Cho'lpon ko'chasi, 50",
+    "landmark": "3-poliklinika yonida",
+    "hours": "08:00–23:59",
+    "phone": "+998785553000",
+    "lat": 40.797854,
+    "lon": 72.346043,
+    "updated": "2026-12-07",
+    "products": [
+      "Фераксон",
+      "Оптизрения",
+      "Цинк-Аксон"
+    ]
+  },
+  {
+    "region": "Андижон",
+    "district": "Andijon shahri",
+    "name": "Gulnora Pharm №11",
+    "address": "Otabekov ko'chasi, 13A/2",
+    "landmark": "Andijon tibbiyot instituti qarshisida",
+    "hours": "08:00–23:59",
+    "phone": "+998785553000",
+    "lat": 40.810258,
+    "lon": 72.326732,
+    "updated": "2026-12-07",
+    "products": [
+      "Фераксон",
+      "Оптизрения",
+      "Натуралергин",
+      "Цинк-Аксон"
+    ]
+  },
+  {
+    "region": "Андижон",
+    "district": "Andijon shahri",
+    "name": "Gulnora Pharm №8",
+    "address": "Furqat ko'chasi, 211",
+    "landmark": "\"Konechka\" marketi qarshisida",
+    "hours": "08:00–23:59",
+    "phone": "+998785553000",
+    "lat": 40.743575,
+    "lon": 72.336218,
+    "updated": "2026-12-07",
+    "products": [
+      "Фераксон",
+      "Оптизрения",
+      "Цинк-Аксон"
+    ]
+  },
+  {
+    "region": "Андижон",
+    "district": "Andijon shahri",
+    "name": "Gulnora Pharm №6",
+    "address": "Yangi bozor dahasi, M. Qalandarov ko'chasi, 1A",
+    "landmark": "Qo'qon universiteti ro'parasida",
+    "hours": "08:00–23:59",
+    "phone": "+998785553000",
+    "lat": 40.747299,
+    "lon": 72.361398,
+    "updated": "2026-12-07",
+    "products": [
+      "Фераксон",
+      "Оптизрения",
+      "Цинк-Аксон"
+    ]
+  },
+  {
+    "region": "Андижон",
+    "district": "Izboskan tumani",
+    "name": "Gulnora Pharm №12",
+    "address": "Mirzo Ulug'bek MFY, Shifokorlar ko'chasi",
+    "landmark": "Tuman tibbiyot birlashmasi, Bolalar shifoxonasi",
+    "hours": "08:00–23:59",
+    "phone": "+998785553000",
+    "lat": 40.895357,
+    "lon": 72.256592,
+    "updated": "2026-12-07",
+    "products": [
+      "Фераксон",
+      "Оптизрения",
+      "Детрино",
+      "Аксокарнил",
+      "Дермисофт",
+      "Бондекс",
+      "Эларгин",
+      "Цинк-Аксон"
+    ]
+  },
+  {
+    "region": "Андижон",
+    "district": "Qo'rg'ontepa tumani",
+    "name": "Gulnora Pharm №14",
+    "address": "Yangi Qo'rg'on MFY, Mustaqillik ko'chasi, 160",
+    "landmark": "\"Eco park\" qarshisida",
+    "hours": "08:00–23:59",
+    "phone": "+998785553000",
+    "lat": 40.730647,
+    "lon": 72.759612,
+    "updated": "2026-12-07",
+    "products": [
+      "Фераксон",
+      "Оптизрения",
+      "Цинк-Аксон"
+    ]
+  },
+  {
+    "region": "Навоий",
+    "district": "Navoiy shahar",
+    "name": "Shams Dorixona №3",
+    "address": "10-mikrorayon, Me'morlar ko'chasi",
+    "landmark": "\"To'qqiz\" bozori, magazin №86",
+    "hours": "08:00–21:00",
+    "phone": "+998792000001",
+    "lat": 40.115318,
+    "lon": 65.365417,
+    "updated": "2026-12-04",
+    "products": [
+      "Фераксон"
+    ]
+  },
+  {
+    "region": "Навоий",
+    "district": "Navoiy shahri",
+    "name": "Shams Dorixona №7",
+    "address": "Amir Temur ko'chasi",
+    "landmark": "\"Yangi hayot\" supermarket yonida",
+    "hours": "08:00–20:00",
+    "phone": "+998792000001",
+    "lat": 40.1069875,
+    "lon": 65.3828906,
+    "updated": "2026-12-04",
+    "products": [
+      "Фераксон",
+      "Кальмакс"
+    ]
+  },
+  {
+    "region": "Навоий",
+    "district": "Qiziltepa tumani",
+    "name": "Shams Dorixona №11",
+    "address": "Shifokorlar ko'chasi",
+    "landmark": "Markaziy Shifoxona;",
+    "hours": "08:00–22:00",
+    "phone": "+998792000001",
+    "lat": 40.06908,
+    "lon": 64.809402,
+    "updated": "2026-12-04",
+    "products": [
+      "Фераксон",
+      "Синулор спрей"
+    ]
+  },
+  {
+    "region": "Навоий",
+    "district": "Zarafshon shahar",
+    "name": "Shams Dorixona №16",
+    "address": "6 mikrotuman, 26/1",
+    "landmark": "Mo'jizalar maydoni",
+    "hours": "08:00–22:00",
+    "phone": "+998792000001",
+    "lat": 41.573018,
+    "lon": 64.213896,
+    "updated": "2026-12-04",
+    "products": [
+      "Фераксон"
+    ]
+  },
+  {
+    "region": "Навоий",
+    "district": "Zarafshon shahar",
+    "name": "Shams Dorixona №17",
+    "address": "Markaziy Dehqon Bozor",
+    "landmark": "Markaziy dehqon bozori",
+    "hours": "08:00–23:00",
+    "phone": "+998792000001",
+    "lat": 41.5691375,
+    "lon": 64.1928281,
+    "updated": "2026-12-04",
+    "products": [
+      "Фераксон"
+    ]
+  },
+  {
+    "region": "Навоий",
+    "district": "Xatirchi tumani",
+    "name": "Shams Dorixona №21",
+    "address": "A. Yassaviy ko'chasi, 93",
+    "landmark": "Yangirabot markazi",
+    "hours": "08:00–20:00",
+    "phone": "+998792000001",
+    "lat": 40.0284625,
+    "lon": 65.9696094,
+    "updated": "2026-12-04",
+    "products": [
+      "Фераксон",
+      "Синулор спрей"
+    ]
+  },
+  {
+    "region": "Навоий",
+    "district": "Xatirchi tuman",
+    "name": "Shams Dorixona №22",
+    "address": "Navbaxor ko'chasi, 51",
+    "landmark": "Oylaviy poliklinika",
+    "hours": "08:00–20:00",
+    "phone": "+998792000001",
+    "lat": 40.035102,
+    "lon": 65.973547,
+    "updated": "2026-12-04",
+    "products": [
+      "Фераксон",
+      "Синулор спрей"
+    ]
+  },
+  {
+    "region": "Навоий",
+    "district": "Navoiy shahar",
+    "name": "Shams Dorixona №24",
+    "address": "Janubiy 1G",
+    "landmark": "Ko'p tarmokli markaziy poliklinika",
+    "hours": "08:00–22:00",
+    "phone": "+998792000001",
+    "lat": 40.083321,
+    "lon": 65.375841,
+    "updated": "2026-12-04",
+    "products": [
+      "Фераксон"
+    ]
+  },
+  {
+    "region": "Навоий",
+    "district": "Navoiy shahar",
+    "name": "Shams Dorixona №28",
+    "address": "G'alaba shox ko'chasi",
+    "landmark": "Yangi bozor, 4 qavatli bozor",
+    "hours": "08:00–19:00",
+    "phone": "+998792000001",
+    "lat": 40.108851,
+    "lon": 65.37876,
+    "updated": "2026-12-04",
+    "products": [
+      "Фераксон"
+    ]
+  },
+  {
+    "region": "Навоий",
+    "district": "Navoiy shahar",
+    "name": "Shams Dorixona №25",
+    "address": "Ibn Sino ko'chasi, 31B",
+    "landmark": "Tug‘ruqxona",
+    "hours": "07:00–22:00",
+    "phone": "+998792000001",
+    "lat": 40.0881375,
+    "lon": 65.3785469,
+    "updated": "2026-12-04",
+    "products": [
+      "Фераксон"
+    ]
+  },
+  {
+    "region": "Навоий",
+    "district": "Nurota tumani",
+    "name": "Shams Dorixona №32",
+    "address": "Ibn Sino ko`chasi",
+    "landmark": "Markaziy kasalxona",
+    "hours": "08:00–20:00",
+    "phone": "+998792000001",
+    "lat": 40.5607125,
+    "lon": 65.7076719,
+    "updated": "2026-12-04",
+    "products": [
+      "Фераксон"
+    ]
+  },
+  {
+    "region": "Навоий",
+    "district": "Zarafshon shahar",
+    "name": "Shams Dorixona №50",
+    "address": "3-mikrorayon, 27",
+    "landmark": "Shifoxona MSCH 3",
+    "hours": "08:00–21:00",
+    "phone": "+998792000001",
+    "lat": 41.5754125,
+    "lon": 64.2036094,
+    "updated": "2026-12-04",
+    "products": [
+      "Фераксон",
+      "Цинк-Аксон"
+    ]
+  },
+  {
+    "region": "Қашқадарё",
+    "district": "Qarshi shahri",
+    "name": "Shams Dorixona №57",
+    "address": "Qarshi shahri",
+    "landmark": "Orzu bozor darvozasi ro'parasida",
+    "hours": "08:00–20:00",
+    "phone": "+998792000001",
+    "lat": 38.8300375,
+    "lon": 65.7959844,
+    "updated": "2026-12-04",
+    "products": [
+      "Фераксон",
+      "Синулор спрей"
+    ]
+  },
+  {
+    "region": "Тошкент вилояти",
+    "district": "Yangiyoʻl shahri",
+    "name": "Shams Dorixona №112",
+    "address": "Turkiston MFY, Toshkent koʻchasi, 54/21",
+    "landmark": "\"Saodat\" ko'z klinikasi",
+    "hours": "08:00–22:00",
+    "phone": "+998792000001",
+    "lat": 41.1123125,
+    "lon": 69.0662344,
+    "updated": "2026-12-04",
+    "products": [
+      "Фераксон"
+    ]
+  },
+  {
+    "region": "Тошкент вилояти",
+    "district": "Yangiyo'l shahri",
+    "name": "Shams Dorixona №113",
+    "address": "Samarqnad ko'chasi, 190",
+    "landmark": "Fudji",
+    "hours": "08:00–22:00",
+    "phone": "+998792000001",
+    "lat": 41.1164875,
+    "lon": 69.0559844,
+    "updated": "2026-12-04",
+    "products": [
+      "Фераксон"
+    ]
+  },
+  {
+    "region": "Тошкент вилояти",
+    "district": "Yangiyo'l shahri",
+    "name": "Shams Dorixona №114",
+    "address": "Navro'z MFY, Samarqand ko'chasi, 171",
+    "landmark": "Eski Makro",
+    "hours": "08:00–22:00",
+    "phone": "+998792000001",
+    "lat": 41.1165125,
+    "lon": 69.0566094,
+    "updated": "2026-12-04",
+    "products": [
+      "Фераксон"
+    ]
+  },
+  {
+    "region": "Жиззах",
+    "district": "Paxtakor tumani",
+    "name": "Shams Dorixona №132",
+    "address": "Do'stlik MFY, Tadbirkorlar ko'chasi, 2",
+    "landmark": "Paxtakor bozori oldida",
+    "hours": "08:00–23:59",
+    "phone": "+998792000001",
+    "lat": 40.3143125,
+    "lon": 67.9646719,
+    "products": [
+      "Фераксон"
+    ]
+  },
+  {
+    "region": "Навоий",
+    "district": "Xatirchi tumani",
+    "name": "Shams Dorixona №180",
+    "address": "A. Yassaviy ko'chasi, 105",
+    "landmark": "\"Centr Makon\" qarshisida",
+    "hours": "08:00–23:00",
+    "phone": "+998792000001",
+    "lat": 40.0285375,
+    "lon": 65.9692656,
+    "updated": "2026-12-04",
+    "products": [
+      "Фераксон",
+      "Седаксон",
+      "Синулор спрей"
+    ]
+  },
+  {
+    "region": "Андижон",
+    "district": "Oltinko’l tumani",
+    "name": "Muxtaram Farm Andijon №2",
+    "address": "Chinobod ko’chasi, 5",
+    "landmark": "Oltinko’l tuman tibbiyot birlashmasi, tug’ruqxona ko’chasi",
+    "hours": "07:00–23:59",
+    "phone": "+998991202224",
+    "lat": 40.7976875,
+    "lon": 72.1587656,
+    "updated": "2026-12-07",
+    "products": [
+      "Фераксон",
+      "Седаксон",
+      "Синулор спрей"
+    ]
+  },
+  {
+    "region": "Фарғона",
+    "district": "Farg'ona shahri",
+    "name": "Dorishunos Dori-Darmon",
+    "address": "Quvasoy ko'chasi, 244",
+    "landmark": "Temuriylar maktabi",
+    "hours": "08:00–22:00",
+    "phone": "+998975577787",
+    "lat": 40.357716,
+    "lon": 71.835444,
+    "updated": "2026-12-07",
+    "products": [
+      "Фераксон"
+    ]
+  },
+  {
+    "region": "Фарғона",
+    "district": "Quva tumani",
+    "name": "Immun Pharm (Qalinpo'stin)",
+    "address": "Qalinpoʻstin MFY, Qalinpo'stin ko'chasi, 31",
+    "landmark": "Poliklinika yonida",
+    "hours": "00:00–23:59",
+    "phone": "+998332100303",
+    "lat": 40.5196875,
+    "lon": 72.0497969,
+    "updated": "2026-12-07",
+    "products": [
+      "Фераксон",
+      "Нефраксон",
+      "МедикоВит",
+      "Лораген",
+      "Бондекс"
+    ]
+  },
+  {
+    "region": "Андижон",
+    "district": "Buloqboshi tumani",
+    "name": "Doniyor Farm Shifo",
+    "address": "B.Ismoilov  ko'chasi, 17",
+    "landmark": "Istirohat bogʻi roʼparasida",
+    "hours": "08:00–22:00",
+    "phone": "+998882548171",
+    "lat": 40.6257375,
+    "lon": 72.5005469,
+    "updated": "2026-12-05",
+    "products": [
+      "Фераксон",
+      "Аксон Энерджи",
+      "Аксалор спрей"
+    ]
+  },
+  {
+    "region": "Андижон",
+    "district": "Bo'z tumani",
+    "name": "Bo'z Medical Pro' Ok",
+    "address": "Bo'z pillakor Ulug'bek ko'chasi",
+    "landmark": "Shoshilinch tez tibbiy yordam qarshisida",
+    "hours": "00:00–23:59",
+    "phone": "+998999030617",
+    "lat": 40.692325,
+    "lon": 71.919012,
+    "updated": "2026-12-07",
+    "products": [
+      "Фераксон",
+      "Нефраксон",
+      "Ацидофлор",
+      "Аксоден",
+      "Экстра спрей"
+    ]
+  },
+  {
+    "region": "Андижон",
+    "district": "Baliqchi tumani",
+    "name": "Dorixona 888 №1",
+    "address": "Chinobod shaharchasi, TTB ko’chasi, 2",
+    "landmark": "Shifoxona ko‘chasining boshida",
+    "hours": "08:00–23:00",
+    "phone": "+998914941472",
+    "lat": 40.8769375,
+    "lon": 71.9710781,
+    "updated": "2026-12-07",
+    "products": [
+      "Фераксон",
+      "Тотем сироп",
+      "Седаксон",
+      "Нефраксон",
+      "Синулор спрей",
+      "Бондекс"
+    ]
+  },
+  {
+    "region": "Андижон",
+    "district": "Oltinko‘l tumani",
+    "name": "Muxtaram Farm Andijon",
+    "address": "Markaz MFY, 1",
+    "landmark": "Oltinko'l tuman tibbiyot birlashmasi;",
+    "hours": "07:00–23:59",
+    "phone": "+998952012223",
+    "lat": 40.797329,
+    "lon": 72.159677,
+    "updated": "2026-12-07",
+    "products": [
+      "Фераксон",
+      "Седаксон",
+      "Нефраксон",
+      "Галора сироп"
+    ]
+  },
+  {
+    "region": "Бухоро",
+    "district": "Kogon shahri",
+    "name": "Kogon Sulton Farm №1",
+    "address": "Mahtumquli MFY, Xalqobod ko'chasi, 91",
+    "landmark": "\"Vagon Depo\" qarshisida",
+    "hours": "08:00–23:00",
+    "phone": "+998992166774",
+    "lat": 39.7310125,
+    "lon": 64.5717969,
+    "updated": "2026-12-07",
+    "products": [
+      "Фераксон"
+    ]
+  },
+  {
+    "region": "Қорақалпоғистон",
+    "district": "Amudaryo tumani",
+    "name": "Shaxnoza-Dinara Asosiy",
+    "address": "Navoiy MFY, Shifokorlar ko'chasi, 37",
+    "landmark": "Tuman markaziy shifoxonasi qarshisida",
+    "hours": "00:00–23:59",
+    "phone": "+998332217007",
+    "lat": 42.1160141412854,
+    "lon": 60.0521390565819,
+    "updated": "2026-12-07",
+    "products": [
+      "Фераксон",
+      "Орвинол",
+      "Бондекс"
+    ]
+  },
+  {
+    "region": "Қорақалпоғистон",
+    "district": "Amudaryo tumani",
+    "name": "Shaxnoza Dinara №4",
+    "address": "Alisher Navoiy MFY, Shifokorlar ko'chasi, 10",
+    "landmark": "Poliklinika qarshisida",
+    "hours": "08:00–18:00",
+    "phone": "+998332217007",
+    "lat": 42.1157626829041,
+    "lon": 60.0533995348311,
+    "updated": "2026-12-07",
+    "products": [
+      "Фераксон",
+      "Орвинол",
+      "Аксокарнил",
+      "Бондекс"
+    ]
+  },
+  {
+    "region": "Тошкент вилояти",
+    "district": "Zangiota tumani",
+    "name": "Abbos Golden Pharm №8",
+    "address": "Eshonguzar MFY, Oxunboboyev ko'chasi, 23",
+    "landmark": "Eshonguzar masjidi yonida",
+    "hours": "08:00–22:00",
+    "phone": "+998332160303",
+    "lat": 41.251082,
+    "lon": 69.156238,
+    "updated": "2026-12-07",
+    "products": [
+      "Фераксон",
+      "Нефраксон",
+      "Бенок сироп",
+      "Аксокарнил",
+      "Аксоден",
+      "Синулор спрей",
+      "Эларгин"
+    ]
+  },
+  {
+    "region": "Тошкент вилояти",
+    "district": "Zangiota tumani",
+    "name": "Abbos Golden Pharm №7",
+    "address": "Eshonguzar MFY, Markaziy shox ko'chasi",
+    "landmark": "\"Nilufar Burger\" ro'parasi, Yangi uy pastida",
+    "hours": "09:00–22:00",
+    "phone": "+998332160303",
+    "lat": 41.252537,
+    "lon": 69.153961,
+    "updated": "2026-12-07",
+    "products": [
+      "Фераксон",
+      "Бенок сироп"
+    ]
+  },
+  {
+    "region": "Тошкент вилояти",
+    "district": "Zangiota tumani",
+    "name": "Abbos Golden Pharm Asosiy",
+    "address": "Eshonguzar MFY, Mustaqillik ko'chasi, 27",
+    "landmark": "Masjid ro'parasida",
+    "hours": "09:00–22:00",
+    "phone": "+998332160303",
+    "lat": 41.250693,
+    "lon": 69.157189,
+    "updated": "2026-12-07",
+    "products": [
+      "Фераксон",
+      "Нефраксон",
+      "МедикоВит",
+      "Детрино",
+      "Бенок сироп",
+      "Аксокарнил",
+      "Аксоден",
+      "Синулор спрей",
+      "Лораген",
+      "Эларгин"
+    ]
+  },
+  {
+    "region": "Тошкент вилояти",
+    "district": "Zangiota tumani",
+    "name": "Abbos Golden Pharm №3",
+    "address": "Eshonguzar MFY, Nurafshon ko'chasi, 22",
+    "landmark": "Eshonguzar masjidi qarshisida",
+    "hours": "08:00–23:00",
+    "phone": "+998332160303",
+    "lat": 41.250662,
+    "lon": 69.157,
+    "updated": "2026-12-07",
+    "products": [
+      "Фераксон",
+      "Нефраксон",
+      "МедикоВит",
+      "Бенок сироп",
+      "Аксокарнил",
+      "Синулор спрей",
+      "Лораген",
+      "Эларгин"
+    ]
+  },
+  {
+    "region": "Андижон",
+    "district": "Izboskan tuman",
+    "name": "Grand Pharm (Izboskan 60016)",
+    "address": "M.Ulug'bek ko'chasi",
+    "landmark": "Tuman markaziy shifoxonasi asosiy darvozasi",
+    "hours": "08:00–22:00",
+    "phone": "+998772540003",
+    "lat": 40.8949875,
+    "lon": 72.2572656,
+    "updated": "2026-12-07",
+    "products": [
+      "Тотем сироп",
+      "Экстра спрей"
+    ]
+  },
+  {
+    "region": "Андижон",
+    "district": "Asaka tumani",
+    "name": "Grand Pharm (Asaka 60017)",
+    "address": "Amir Temur МFY, Yoqubov ko‘chasi, 2a",
+    "landmark": "Asaka shahar tug'riqxonasi",
+    "hours": "08:00–22:00",
+    "phone": "+998773640003",
+    "lat": 40.6444875,
+    "lon": 72.2349531,
+    "updated": "2026-12-07",
+    "products": [
+      "Тотем сироп"
+    ]
+  },
+  {
+    "region": "Андижон",
+    "district": "Paxtaobod tumani",
+    "name": "Grand Pharm (Navnihol 60021)",
+    "address": "Navnihol MFY, Navnihol ko‘chasi, 9",
+    "landmark": "Poliklinika yonida",
+    "hours": "08:00–21:00",
+    "phone": "+998958370003",
+    "lat": 40.9626625,
+    "lon": 72.3797656,
+    "updated": "2026-12-07",
+    "products": [
+      "Тотем сироп"
+    ]
+  },
+  {
+    "region": "Андижон",
+    "district": "Paxtaobod tumani",
+    "name": "Grand Pharm (Paxtaobod 60028)",
+    "address": "Z. Habibiy ko‘chasi, 5a",
+    "landmark": "Dehqon bozori qarshisida",
+    "hours": "08:00–22:00",
+    "phone": "+998772930003",
+    "lat": 40.9338625,
+    "lon": 72.4975781,
+    "updated": "2026-12-07",
+    "products": [
+      "Тотем сироп"
+    ]
+  },
+  {
+    "region": "Андижон",
+    "district": "Andijon shahar",
+    "name": "Grand Pharm (Semаshkо 60034)",
+    "address": "Toshkent ko'chasi, 43",
+    "landmark": "Perinatal markaz qarshisida",
+    "hours": "08:00–21:59",
+    "phone": "+998771520003",
+    "lat": 40.7505875,
+    "lon": 72.3704531,
+    "products": [
+      "Тотем сироп"
+    ]
+  },
+  {
+    "region": "Андижон",
+    "district": "Andijon shahri",
+    "name": "Grand Pharm (Biznes sentr 60037)",
+    "address": "O'zbekiston ko‘chasi, 5",
+    "landmark": "Hamkor Biznes Sentr",
+    "hours": "08:00–22:00",
+    "phone": "+998770540003",
+    "lat": 40.7835375,
+    "lon": 72.3314844,
+    "updated": "2026-12-07",
+    "products": [
+      "Тотем сироп",
+      "Экстра спрей"
+    ]
+  },
+  {
+    "region": "Андижон",
+    "district": "Andijon shahri",
+    "name": "Grand Pharm Andijon (60048 Sanchas Med klinika )",
+    "address": "Gumbaz MFY, Otabek ko'chasi, 13A/2",
+    "landmark": "222 yo'lida",
+    "hours": "08:00–18:00",
+    "phone": "+998952040303",
+    "lat": 40.810364,
+    "lon": 72.32654,
+    "updated": "2026-12-07",
+    "products": [
+      "Тотем сироп"
+    ]
+  },
+  {
+    "region": "Андижон",
+    "district": "Andijon shahri",
+    "name": "Grand Pharm Andijon (60059 Bek )",
+    "address": "Bobur shox ko'chasi, 21A",
+    "landmark": "Eski dori bozor ko'chasi boshida",
+    "hours": "08:00–22:00",
+    "phone": "+998952040303",
+    "lat": 40.757026,
+    "lon": 72.355227,
+    "updated": "2026-12-07",
+    "products": [
+      "Тотем сироп",
+      "Пента - Г",
+      "Аксоден",
+      "Синулор спрей"
+    ]
+  },
+  {
+    "region": "Андижон",
+    "district": "Xo'jaobod tumani",
+    "name": "Grand Pharm Andijon (60061) Xo'jaobod Sabxoz",
+    "address": "Salpi aholi punkti",
+    "landmark": "ko'p tarmoqli shifoxona yonida",
+    "hours": "08:00–22:00",
+    "phone": "+998952040303",
+    "lat": 40.6274265781212,
+    "lon": 72.5927890820007,
+    "updated": "2026-12-07",
+    "products": [
+      "Тотем сироп",
+      "Аксалор спрей"
+    ]
+  },
+  {
+    "region": "Андижон",
+    "district": "Izboskan tumani",
+    "name": "Grand Pharm Andijon (60068) Izbosgan 2",
+    "address": "Mirzo Ulugʻbek MFY, Shifokorlar ko'chasi, 1",
+    "landmark": "Log'umbek",
+    "hours": "08:00–22:00",
+    "phone": "+998952040303",
+    "lat": 40.8946125,
+    "lon": 72.2580469,
+    "updated": "2026-12-07",
+    "products": [
+      "Тотем сироп",
+      "Аксоден"
+    ]
+  },
+  {
+    "region": "Наманган",
+    "district": "Yangiqo'rg'on tumani",
+    "name": "Optimal shifo №3",
+    "address": "Beshbuloq MFY, Chorbog'' ko'chasi, 121",
+    "landmark": "Dehqon bozor",
+    "hours": "08:00–01:00",
+    "phone": "+998944003632",
+    "lat": 41.187068,
+    "lon": 71.722527,
+    "updated": "2026-12-07",
+    "products": [
+      "Тотем сироп"
+    ]
+  },
+  {
+    "region": "Фарғона",
+    "district": "Dang'ara t-n",
+    "name": "Ekspress Farm Qo'qon",
+    "address": "Dang'ara shaxarchasi",
+    "landmark": "\"Dang'ara kasalxonasi\" yaqinida",
+    "hours": "07:00–23:59",
+    "phone": "+998906294249",
+    "lat": 40.5833375,
+    "lon": 70.9178906,
+    "updated": "2026-12-07",
+    "products": [
+      "Тотем сироп",
+      "Орвинол"
+    ]
+  },
+  {
+    "region": "Қашқадарё",
+    "district": "Qarshi shahri",
+    "name": "Shams Dorixona №92",
+    "address": "Qarliqbog'ot MFY, Nasaf ko'chasi, 260",
+    "landmark": "12-avtobus yo'li, Eski bozorga ketaverishda, \"Ko'k gumbaz\" masjidiga yetmasdan, eski Alyans dorixonasi",
+    "hours": "08:00–23:59",
+    "phone": "+998792000001",
+    "lat": 38.8629625,
+    "lon": 65.7891094,
+    "updated": "2026-12-04",
+    "products": [
+      "Тотем сироп",
+      "Синулор спрей"
+    ]
+  },
+  {
+    "region": "Сурхондарё",
+    "district": "Termiz shahri",
+    "name": "Shams Dorixona №140 Fito-Farm-Lek",
+    "address": "Ibn Sino ko'chasi, 4/33",
+    "landmark": "Onkologiya shifoxonasi qarshisida",
+    "hours": "08:00–22:00",
+    "phone": "+998792000001",
+    "lat": 37.2456125,
+    "lon": 67.2782969,
+    "updated": "2026-12-04",
+    "products": [
+      "Тотем сироп",
+      "Аксалор спрей"
+    ]
+  },
+  {
+    "region": "Қашқадарё",
+    "district": "Shahrisabz shahri",
+    "name": "Shams Dorixona №83",
+    "address": "Ipak Yo‘li ko‘chasi, 108B",
+    "landmark": "Kardiologiya",
+    "hours": "08:00–20:00",
+    "phone": "+998792000001",
+    "lat": 39.0421125,
+    "lon": 66.8255156,
+    "updated": "2026-12-04",
+    "products": [
+      "Тотем сироп",
+      "Полиферрум",
+      "Синулор спрей"
+    ]
+  },
+  {
+    "region": "Қорақалпоғистон",
+    "district": "Beruniy tumani",
+    "name": "Shams Dorixona №196",
+    "address": "Xalqlar do‘stligi ko‘chasi",
+    "landmark": "Beruniy shifoxonasi yonida",
+    "hours": "08:00–20:00",
+    "phone": "+998792000001",
+    "lat": 41.686104,
+    "lon": 60.739632,
+    "updated": "2026-12-04",
+    "products": [
+      "Тотем сироп"
+    ]
+  },
+  {
+    "region": "Жиззах",
+    "district": "Baxmal tumani",
+    "name": "Oyqor Farm Servis",
+    "address": "O'smat shaharchasi, Fayzobod MFY, Taraqqiyot ko'chasi, 5",
+    "landmark": "Markaziy shifoxona ro'parasi",
+    "hours": "00:00–23:59",
+    "phone": "+998997779923",
+    "lat": 39.7592767,
+    "lon": 67.6330134,
+    "updated": "2026-12-07",
+    "products": [
+      "Тотем сироп",
+      "МедикоВит",
+      "Инубакт",
+      "Ацидофлор",
+      "Синулор спрей",
+      "Аксалор спрей"
+    ]
+  },
+  {
+    "region": "Жиззах",
+    "district": "Mirzacho'l tumani",
+    "name": "Osiyo Gold Farm",
+    "address": "Gagarin shaharchasi, Farovon ko'chasi, 1/1",
+    "landmark": "Tuman Markaziy shifoxonasi",
+    "hours": "08:00–22:00",
+    "phone": "+998994584000",
+    "lat": 40.6688244,
+    "lon": 68.1757393,
+    "updated": "2026-12-07",
+    "products": [
+      "Тотем сироп",
+      "Инубакт",
+      "Ацидофлор",
+      "Бондекс",
+      "Аксалор спрей"
+    ]
+  },
+  {
+    "region": "Хоразм",
+    "district": "Qo'shko'pir tumani",
+    "name": "Alisher saida",
+    "address": "Mustaqillik ko'chasi, 69B",
+    "landmark": "poliklinika yonida",
+    "hours": "08:00–20:00",
+    "phone": "+998919846070",
+    "lat": 41.5331625,
+    "lon": 60.3405469,
+    "updated": "2026-12-07",
+    "products": [
+      "Тотем сироп",
+      "Орвинол",
+      "Кальмакс",
+      "Аксалор спрей",
+      "Эларгин"
+    ]
+  },
+  {
+    "region": "Фарғона",
+    "district": "Qo‘qon shahri",
+    "name": "I R I S",
+    "address": "Chorsu ko‘chasi, 22",
+    "landmark": "Milliy bank yonida",
+    "hours": "08:00–20:00",
+    "phone": "+998901510615",
+    "lat": 40.5332375,
+    "lon": 70.9449531,
+    "updated": "2026-12-07",
+    "products": [
+      "Тотем сироп",
+      "Оптизрения"
+    ]
+  },
+  {
+    "region": "Хоразм",
+    "district": "Urganch shahri",
+    "name": "Sabo-Aziz-Nur",
+    "address": "Mahtumquli ko'chasi, 49D",
+    "landmark": "Viloyat bolalar shifoxonasi yonida",
+    "hours": "00:00–23:59",
+    "phone": "+998882990333",
+    "lat": 41.5661625,
+    "lon": 60.6268281,
+    "updated": "2026-12-07",
+    "products": [
+      "Тотем сироп"
+    ]
+  },
+  {
+    "region": "Хоразм",
+    "district": "Urganch shahri",
+    "name": "Dilnura Medical",
+    "address": "Maxtumquli ko'chasi, 82B",
+    "landmark": "Viloyat bolalar shifoxonasi ro'parasida",
+    "hours": "09:00–20:00",
+    "phone": "+998973632929",
+    "lat": 41.5657125,
+    "lon": 60.6264219,
+    "updated": "2026-12-07",
+    "products": [
+      "Тотем сироп",
+      "Инубакт"
+    ]
+  },
+  {
+    "region": "Бухоро",
+    "district": "Jondor tumani",
+    "name": "Zarnigor Bahodir Qizi",
+    "address": "Zarafshon MFY, M.Tarobiy ko'chasi, 239",
+    "landmark": "tez tibbiy yordam bo'limi ro'parasida joylashgan",
+    "hours": "08:00–23:00",
+    "phone": "+998908188018",
+    "lat": 39.7381236,
+    "lon": 64.1781525,
+    "updated": "2026-12-07",
+    "products": [
+      "Тотем сироп"
+    ]
+  },
+  {
+    "region": "Қорақалпоғистон",
+    "district": "To'rtko'l tumani",
+    "name": "Diana Klinikasi",
+    "address": "Nukus ko'chasi, 38F",
+    "landmark": "Shifoxona yonida",
+    "hours": "00:00–23:59",
+    "phone": "+998997197544",
+    "lat": 41.5460625,
+    "lon": 60.9896719,
+    "products": [
+      "Тотем сироп"
+    ]
+  },
+  {
+    "region": "Қашқадарё",
+    "district": "Kitob tumani",
+    "name": "Zanjobil",
+    "address": "Istiqlol MFY, Totzor qishlog'i",
+    "landmark": "TIB shifoxonasi yonida",
+    "hours": "08:00–22:00",
+    "phone": "+998912228266",
+    "lat": 39.1143125,
+    "lon": 66.9114531,
+    "updated": "2026-12-07",
+    "products": [
+      "Тотем сироп",
+      "Аксалор спрей"
+    ]
+  },
+  {
+    "region": "Самарқанд",
+    "district": "Urgut tumani",
+    "name": "Shox Sifat Farm",
+    "address": "Urgut shaharchasi, Navbog' ko'chasi, 444",
+    "landmark": "\"Garmoniya\" klinikasi qarshida",
+    "hours": "08:00–22:00",
+    "phone": "+998991065999",
+    "lat": 39.432583,
+    "lon": 67.231848,
+    "updated": "2026-12-07",
+    "products": [
+      "Тотем сироп",
+      "Орвинол",
+      "Инубакт",
+      "Ацидофлор",
+      "Синулор спрей",
+      "Лораген",
+      "Дермисофт",
+      "Аксалор спрей",
+      "Цинк-Аксон"
+    ]
+  },
+  {
+    "region": "Самарқанд",
+    "district": "Urgut tumani",
+    "name": "Shox Sifat Farm №1",
+    "address": "Urgut shaharchasi, Navoiy shox ko'chasi, 2",
+    "landmark": "UzBAT ro'parasida",
+    "hours": "08:00–23:00",
+    "phone": "+998946407206",
+    "lat": 39.429502,
+    "lon": 67.233459,
+    "updated": "2026-12-07",
+    "products": [
+      "Тотем сироп",
+      "Орвинол",
+      "Синулор спрей",
+      "Натуралергин",
+      "Лораген",
+      "Дермисофт",
+      "Цинк-Аксон"
+    ]
+  },
+  {
+    "region": "Самарқанд",
+    "district": "Urgut tumani",
+    "name": "Charos Farm",
+    "address": "Navoiy shoxko'chasi, 34A",
+    "landmark": "UzBAT ro'parasida",
+    "hours": "09:00–18:00",
+    "phone": "+998917818811",
+    "lat": 39.429655,
+    "lon": 67.233478,
+    "products": [
+      "Тотем сироп"
+    ]
+  },
+  {
+    "region": "Наманган",
+    "district": "Chortoq tumani",
+    "name": "Dildora Med Servis №2",
+    "address": "Zafar Diyor MFY, Ibn Sino ko‘chasi, 5",
+    "landmark": "Chortoq tumani tibbiyot birlashmasi yonida",
+    "hours": "07:00–22:00",
+    "phone": "+998941050196",
+    "lat": 41.078501,
+    "lon": 71.811087,
+    "updated": "2026-12-07",
+    "products": [
+      "Седаксон",
+      "Пента - Г",
+      "Нефраксон",
+      "Гепаксон",
+      "Лораген",
+      "Экстра спрей",
+      "Цинк-Аксон"
+    ]
+  },
+  {
+    "region": "Андижон",
+    "district": "Shahrixon tumani",
+    "name": "Immun Pharm (Nazarmahram)",
+    "address": "Nazarmaxram MFY, Nazarmaxram koʻchasi, 1/23",
+    "landmark": "\"Sulton Mahmud\" klinikasi",
+    "hours": "00:00–23:59",
+    "phone": "+998332100303",
+    "lat": 40.6727591,
+    "lon": 72.0669014,
+    "updated": "2026-12-07",
+    "products": [
+      "Седаксон"
+    ]
+  },
+  {
+    "region": "Андижон",
+    "district": "Shahrixon tumani",
+    "name": "Immun Pharm (Naynavo)",
+    "address": "Toʻlqin MFY, Yangi Qoʻrgʻoncha koʻchasi, 119",
+    "landmark": "Paxta punkti yonida",
+    "hours": "00:00–23:59",
+    "phone": "+998332100303",
+    "lat": 40.6290125,
+    "lon": 72.0684219,
+    "updated": "2026-12-07",
+    "products": [
+      "Седаксон"
+    ]
+  },
+  {
+    "region": "Бухоро",
+    "district": "Romitan tumani",
+    "name": "Nigina-Dilnoza-Jomard",
+    "address": "Hazortut MFY, Shifokorlar ko'chasi, 35",
+    "landmark": "tug'ruq kompleksi yonida",
+    "hours": "08:00–23:59",
+    "phone": "+998997046166",
+    "lat": 39.9265583,
+    "lon": 64.3882637,
+    "updated": "2026-12-07",
+    "products": [
+      "Седаксон"
+    ]
+  },
+  {
+    "region": "Фарғона",
+    "district": "Farg'ona shahri",
+    "name": "Tohirbek-2001 №2",
+    "address": "Besh bola MFY, Quva ko'chasi, 102A",
+    "landmark": "Beshbola guzari ro'parasida",
+    "hours": "07:00–23:00",
+    "phone": "+998904631101",
+    "lat": 40.3988875,
+    "lon": 71.8117344,
+    "products": [
+      "Седаксон"
+    ]
+  },
+  {
+    "region": "Фарғона",
+    "district": "Farg'ona shahri",
+    "name": "Tohirbek-2001 №1",
+    "address": "Kirgili dahasi, Marg'ilon ko'chasi, 23/21",
+    "landmark": "\"Yangi davr\" oshxonasi ro'parasida",
+    "hours": "07:00–23:59",
+    "phone": "+998976580303",
+    "lat": 40.441167,
+    "lon": 71.766743,
+    "updated": "2026-12-07",
+    "products": [
+      "Седаксон",
+      "Синулор спрей"
+    ]
+  },
+  {
+    "region": "Фарғона",
+    "district": "Toshloq tumani",
+    "name": "Grand Pharm Fergana №7",
+    "address": "Shodlik MFY, Alisher Navoiy ko‘chasi, 9",
+    "landmark": "Tuman Markaziy shifoxonasi",
+    "hours": "08:00–18:00",
+    "phone": "+998958363003",
+    "lat": 40.485709,
+    "lon": 71.757776,
+    "updated": "2026-12-07",
+    "products": [
+      "Седаксон",
+      "Аксоден"
+    ]
+  },
+  {
+    "region": "Фарғона",
+    "district": "Toshloq tumani",
+    "name": "Grand Pharm Fergana №20 (Toshloq)",
+    "address": "Toshloq MFY, Uchqun ko'chasi, 4",
+    "landmark": "poliklinika yonida",
+    "hours": "08:00–22:00",
+    "phone": "+998951263003",
+    "lat": 40.4879875,
+    "lon": 71.7580469,
+    "updated": "2026-12-07",
+    "products": [
+      "Седаксон",
+      "Аксоден"
+    ]
+  },
+  {
+    "region": "Фарғона",
+    "district": "Yozyovon tumani",
+    "name": "Grand Pharm Fergana №29 (Yozyovon)",
+    "address": "Yozyovon MFY, Alisher Navoiy ko'chasi, 52",
+    "landmark": "Tez tibbiy yordam yonida",
+    "hours": "08:00–22:00",
+    "phone": "+998996103003",
+    "lat": 40.6604375,
+    "lon": 71.7456406,
+    "updated": "2026-12-07",
+    "products": [
+      "Седаксон"
+    ]
+  },
+  {
+    "region": "Фарғона",
+    "district": "Quvasoy shahri",
+    "name": "Grand Pharm Fergana №38 (Quvasoy shifoxona 2)",
+    "address": "Shifokorlar ko'chasi, 4A",
+    "landmark": "Quvasoy shifoxonasi yonida",
+    "hours": "08:00–22:00",
+    "phone": "+998955613003",
+    "lat": 40.2871375,
+    "lon": 71.9752656,
+    "updated": "2026-12-07",
+    "products": [
+      "Седаксон"
+    ]
+  },
+  {
+    "region": "Фарғона",
+    "district": "Fargʻona shahri",
+    "name": "Зелёная Аптека №3",
+    "address": "S. Temur ko'chasi, 60V",
+    "landmark": "Muhayyo  chorrahasi, \"Flagman\" supermarketi yonida",
+    "hours": "08:00–23:59",
+    "phone": "+998916531090",
+    "lat": 40.3779625,
+    "lon": 71.7767344,
+    "updated": "2026-12-07",
+    "products": [
+      "Седаксон",
+      "Оптизрения",
+      "Инубакт",
+      "Аксоден",
+      "Синулор спрей"
+    ]
+  },
+  {
+    "region": "Фарғона",
+    "district": "Toshloq tumani",
+    "name": "Зелёная Аптека №2",
+    "address": "A.Navoiy ko'chasi, 6",
+    "landmark": "Tabassum kafesi yonida",
+    "hours": "08:00–22:00",
+    "phone": "+998908381090",
+    "lat": 40.487123,
+    "lon": 71.762834,
+    "updated": "2026-12-07",
+    "products": [
+      "Седаксон",
+      "Оптизрения",
+      "Аксоден"
+    ]
+  },
+  {
+    "region": "Фарғона",
+    "district": "Farg‘ona shahri",
+    "name": "Зелёная Аптека №1",
+    "address": "Qirlola ko‘chasi, 2",
+    "landmark": "Farg'ona shahar tibbiyot birlashmasi, Sobiq FNPZ shifoxona",
+    "hours": "08:00–23:59",
+    "phone": "+998916741090",
+    "lat": 40.4396875,
+    "lon": 71.7641094,
+    "updated": "2026-12-07",
+    "products": [
+      "Седаксон",
+      "Оптизрения",
+      "Аксоден",
+      "Синулор спрей"
+    ]
+  },
+  {
+    "region": "Фарғона",
+    "district": "Marg'ilon shahri",
+    "name": "Зелёная Аптека №6",
+    "address": "Mustaqillik ko'chasi, 335",
+    "landmark": "Dehqon bozori ro'parasida",
+    "hours": "08:00–23:59",
+    "phone": "+998908391090",
+    "lat": 40.4792625,
+    "lon": 71.7215156,
+    "updated": "2026-12-07",
+    "products": [
+      "Седаксон",
+      "Аксоден",
+      "Синулор спрей"
+    ]
+  },
+  {
+    "region": "Фарғона",
+    "district": "Toshloq tumani",
+    "name": "Ideal Farm Toshloq",
+    "address": "Uchqun ko'chasi, 2A",
+    "landmark": "tuman markaziy shifoxonasi yonida",
+    "hours": "08:00–22:00",
+    "phone": "+998901650033",
+    "lat": 40.4865125,
+    "lon": 71.7584844,
+    "updated": "2026-12-07",
+    "products": [
+      "Седаксон",
+      "Аксокарнил",
+      "Аксоден"
+    ]
+  },
+  {
+    "region": "Навоий",
+    "district": "Navbahor tumani",
+    "name": "Shams Dorixona №39",
+    "address": "Qalqonota QFY, O'zbekiston MFY",
+    "landmark": "\"Lola\" market",
+    "hours": "08:00–19:00",
+    "phone": "+998792000001",
+    "lat": 40.2110625,
+    "lon": 65.3856406,
+    "updated": "2026-12-04",
+    "products": [
+      "Седаксон"
+    ]
+  },
+  {
+    "region": "Бухоро",
+    "district": "Shofirkon tumani",
+    "name": "Shaxribonu №2",
+    "address": "Zarchabek MFY, Navoiy ko'chasi, 36",
+    "landmark": "Shofirkon markaziy shifoxonasi qarshisida, \"GOLD\" apteka",
+    "hours": "08:00–21:00",
+    "phone": "+998931431414",
+    "lat": 40.119975,
+    "lon": 64.515113,
+    "updated": "2026-12-07",
+    "products": [
+      "Седаксон",
+      "Нефраксон"
+    ]
+  },
+  {
+    "region": "Тошкент шаҳри",
+    "district": "Mirzo Ulug'bek tumani",
+    "name": "Shams Dorixona №115",
+    "address": "TTZ 1-mavze, 40",
+    "landmark": "TTZ Diadora",
+    "hours": "08:00–23:00",
+    "phone": "+998792000001",
+    "lat": 41.3589625,
+    "lon": 69.3871719,
+    "updated": "2026-12-04",
+    "products": [
+      "Седаксон"
+    ]
+  },
+  {
+    "region": "Бухоро",
+    "district": "Shofirkon tumani",
+    "name": "Shaxribonu Farm",
+    "address": "Zarchabek MFY, Sultonobod ko‘chasi, 34",
+    "landmark": "Shofirkon markaziy shifoxonasi qarshisida, \"555\" dorixona",
+    "hours": "00:00–23:59",
+    "phone": "+998931431414",
+    "lat": 40.119962,
+    "lon": 64.515284,
+    "updated": "2026-12-07",
+    "products": [
+      "Седаксон",
+      "Нефраксон"
+    ]
+  },
+  {
+    "region": "Бухоро",
+    "district": "Shofirkon tumani",
+    "name": "Shaxribonu №3",
+    "address": "Zarchabek MFY, Navoiy ko'chasi, 36",
+    "landmark": "Shofirkon markaziy shifoxonasi qarshisida, \"111\" apteka",
+    "hours": "08:00–22:00",
+    "phone": "+998993873002",
+    "lat": 40.119962,
+    "lon": 64.515284,
+    "updated": "2026-12-07",
+    "products": [
+      "Седаксон",
+      "Нефраксон"
+    ]
+  },
+  {
+    "region": "Фарғона",
+    "district": "Toshloq tumani",
+    "name": "Avitsenna",
+    "address": "Zarkent MFY, Alisher Navoiy ko‘chasi, 126",
+    "landmark": "Zarkent kollejidan o'tganda",
+    "hours": "00:00–23:59",
+    "phone": "+998911089045",
+    "lat": 40.4999375,
+    "lon": 71.8284375,
+    "updated": "2026-12-07",
+    "products": [
+      "Седаксон",
+      "Аксоден"
+    ]
+  },
+  {
+    "region": "Фарғона",
+    "district": "Qo‘shtepa tumani",
+    "name": "Esen Dorixonasi",
+    "address": "Sherdor ko‘chasi, 84A",
+    "landmark": "35-damas to'htash joyi yonida",
+    "hours": "08:00–23:00",
+    "phone": "+998913963333",
+    "lat": 40.493329,
+    "lon": 71.712691,
+    "updated": "2026-12-07",
+    "products": [
+      "Седаксон",
+      "Аксоден"
+    ]
+  },
+  {
+    "region": "Фарғона",
+    "district": "Toshloq tumani",
+    "name": "Guli Farm Plyus №1",
+    "address": "Toshloq MFY, A. Navoiy ko'chasi, 39A",
+    "landmark": "Toshloq pochta ro'parasida",
+    "hours": "08:00–20:00",
+    "phone": "+998333990065",
+    "lat": 40.4859375,
+    "lon": 71.7600625,
+    "updated": "2026-12-07",
+    "products": [
+      "Седаксон",
+      "Оптизрения",
+      "Аксоден"
+    ]
+  },
+  {
+    "region": "Фарғона",
+    "district": "Toshloq tumani",
+    "name": "Akmal Farm №2",
+    "address": "Toshloq MFY, Alisher Navoiy ko'chasi, 89",
+    "landmark": "Markaziy shifoxona kirish qismida",
+    "hours": "00:00–23:59",
+    "phone": "+998558070088",
+    "lat": 40.4857875,
+    "lon": 71.7576094,
+    "updated": "2026-12-04",
+    "products": [
+      "Седаксон",
+      "Аксоден"
+    ]
+  },
+  {
+    "region": "Бухоро",
+    "district": "Romitan tumani",
+    "name": "Muzayyam Farm",
+    "address": "Gazberon MFY, 1",
+    "landmark": "Kozim-Nozim market",
+    "hours": "08:00–23:00",
+    "phone": "+998950070995",
+    "lat": 39.9109375,
+    "lon": 64.2862969,
+    "updated": "2026-12-07",
+    "products": [
+      "Седаксон"
+    ]
+  },
+  {
+    "region": "Бухоро",
+    "district": "Romitan tumani",
+    "name": "Mehrigiyo",
+    "address": "Afrosiyob MFY, Shifokorlar ko'chasi, 42",
+    "landmark": "tug'ruq kompleksi yonida",
+    "hours": "08:00–22:00",
+    "phone": "+998987744441",
+    "lat": 39.926699,
+    "lon": 64.387755,
+    "updated": "2026-12-07",
+    "products": [
+      "Седаксон",
+      "Аксалор спрей"
+    ]
+  },
+  {
+    "region": "Самарқанд",
+    "district": "Samarqand shahri",
+    "name": "Baxt Pharm 01",
+    "address": "Xo'ja Axror Vali ko'chasi, 1",
+    "landmark": "Samarqand tuman shifoxonasi yonida",
+    "hours": "08:00–23:00",
+    "phone": "+998953770880",
+    "lat": 39.6166125,
+    "lon": 66.9559531,
+    "updated": "2026-12-07",
+    "products": [
+      "Седаксон",
+      "Нефраксон",
+      "Синулор спрей",
+      "Бондекс"
+    ]
+  },
+  {
+    "region": "Самарқанд",
+    "district": "Samarqand shahri",
+    "name": "Baxt Farm 01 №2",
+    "address": "Xo'ja Axror Vali ko'chasi, 1",
+    "landmark": "tuman shifoxonasi yonida",
+    "hours": "08:00–23:00",
+    "phone": "+998953770880",
+    "lat": 39.616687,
+    "lon": 66.956108,
+    "updated": "2026-12-07",
+    "products": [
+      "Седаксон",
+      "Нефраксон",
+      "МедикоВит",
+      "Бондекс"
+    ]
+  },
+  {
+    "region": "Наманган",
+    "district": "Yangiqo'rg'on tumani",
+    "name": "Kristall Farm Asosiy",
+    "address": "Beshbuloq MFY, Namangan ko'chasi, 11",
+    "landmark": "Buyum bozori oldida",
+    "hours": "07:00–23:00",
+    "phone": "+998993239991",
+    "lat": 41.1874625,
+    "lon": 71.7226094,
+    "updated": "2026-12-07",
+    "products": [
+      "Полиферрум",
+      "Ацидофлор",
+      "Бондекс"
+    ]
+  },
+  {
+    "region": "Наманган",
+    "district": "Chortoq tumani",
+    "name": "Makro Remedies №1",
+    "address": "Zafar Diyor MFY, Istiqlol shoh kochasi, 41",
+    "landmark": "Sohil choyxonasi ro'parasi, Stamford binosi pastki qavati",
+    "hours": "00:00–23:59",
+    "phone": "+998501999518",
+    "lat": 41.077555,
+    "lon": 71.809777,
+    "updated": "2026-12-07",
+    "products": [
+      "Полиферрум",
+      "Ацидофлор",
+      "Лораген",
+      "Аксалор спрей"
+    ]
+  },
+  {
+    "region": "Қашқадарё",
+    "district": "Qarshi shahri",
+    "name": "Shams Dorixona №99",
+    "address": "Qarshi shahri",
+    "landmark": "Kapital bank yonida",
+    "hours": "08:00–23:59",
+    "phone": "+998792000001",
+    "lat": 38.8345875,
+    "lon": 65.8071406,
+    "updated": "2026-12-04",
+    "products": [
+      "Полиферрум"
+    ]
+  },
+  {
+    "region": "Тошкент шаҳри",
+    "district": "Uchtepa tumani",
+    "name": "Shams Dorixona №101",
+    "address": "Qoryog‘di MFY, Hamkor ko‘chasi, 1",
+    "landmark": "Shtab mahalla Korzinka",
+    "hours": "08:00–17:00",
+    "phone": "+998792000001",
+    "lat": 41.3222875,
+    "lon": 69.1782969,
+    "updated": "2026-12-04",
+    "products": [
+      "Полиферрум"
+    ]
+  },
+  {
+    "region": "Наманган",
+    "district": "Chortoq tumani",
+    "name": "Kavsar Health services",
+    "address": "Zafar Diyor MFY, Istiqlol ko'chasi, 2",
+    "landmark": "Sohil Oshxonasi tugrisida",
+    "hours": "08:00–22:00",
+    "phone": "+998939411016",
+    "lat": 41.078071,
+    "lon": 71.809647,
+    "updated": "2026-12-07",
+    "products": [
+      "Полиферрум",
+      "Нефраксон",
+      "Ацидофлор",
+      "Лораген",
+      "Аксалор спрей",
+      "Экстра спрей"
+    ]
+  },
+  {
+    "region": "Наманган",
+    "district": "Namangan shahri",
+    "name": "Mega Plyus Savdo",
+    "address": "Go'zal dahasi, Go'zal ko‘chasi, 14",
+    "landmark": "\"Go'zal\" klinikasi yonida, \"Chamanzor\" oshxonasi qarshisida",
+    "hours": "00:00–23:59",
+    "phone": "+998552555522",
+    "lat": 41.018307,
+    "lon": 71.662882,
+    "updated": "2026-12-07",
+    "products": [
+      "Полиферрум",
+      "Ацидофлор"
+    ]
+  },
+  {
+    "region": "Бухоро",
+    "district": "Peshku tumani",
+    "name": "Peshko' Farm Alyans",
+    "address": "Yangibozor ko‘chasi, 169",
+    "landmark": "Peshku shifoxonasi",
+    "hours": "08:00–23:59",
+    "phone": "+998901298999",
+    "lat": 40.035208,
+    "lon": 64.387542,
+    "updated": "2026-12-07",
+    "products": [
+      "Полиферрум",
+      "Нефраксон",
+      "МедикоВит",
+      "Гелмаксон",
+      "Аксокарнил"
+    ]
+  },
+  {
+    "region": "Наманган",
+    "district": "Namangan shahri",
+    "name": "Usmonjon №1",
+    "address": "Zarbdor MFY, Zarbdor ko'chasi, 2",
+    "landmark": "Kombinat shifoxonasi qarshisida",
+    "hours": "08:00–23:59",
+    "phone": "+998944143223",
+    "lat": 40.9804125,
+    "lon": 71.7037344,
+    "updated": "2026-12-07",
+    "products": [
+      "Полиферрум",
+      "Дермисофт"
+    ]
+  },
+  {
+    "region": "Наманган",
+    "district": "Namangan shahri",
+    "name": "Interstroy Yuniversal",
+    "address": "Go'zal dahasi, 47",
+    "landmark": "E’zoz lavashdan 30 metr teparoqda, ko‘k oynali dorixona , bolalar shifoxonasi  darvozasi yonida",
+    "hours": "06:00–23:59",
+    "phone": "+998917502000",
+    "lat": 41.0192625,
+    "lon": 71.6620156,
+    "updated": "2026-12-07",
+    "products": [
+      "Полиферрум",
+      "Кальмакс"
+    ]
+  },
+  {
+    "region": "Андижон",
+    "district": "Paxtaobod tumani",
+    "name": "Grand Pharm (60041 Paxtaobod)",
+    "address": "Yuqori MFY, 44",
+    "landmark": "Bozor hududi, Akmal farmga yetmasdan",
+    "hours": "08:00–22:00",
+    "phone": "+998772680003",
+    "lat": 40.9324125,
+    "lon": 72.4981719,
+    "updated": "2026-12-06",
+    "products": [
+      "Пента - Г"
+    ]
+  },
+  {
+    "region": "Қашқадарё",
+    "district": "Kitob tumani",
+    "name": "Kitob Farm",
+    "address": "Kitob shahri, Buyuk Ipak Yo'li ko'chasi, 38",
+    "landmark": "Uztelecom ro'parasi",
+    "hours": "08:00–20:00",
+    "phone": "+998912127686",
+    "lat": 39.1196375,
+    "lon": 66.8761094,
+    "updated": "2026-12-07",
+    "products": [
+      "Пента - Г",
+      "Гелмаксон",
+      "Аксокарнил"
+    ]
+  },
+  {
+    "region": "Фарғона",
+    "district": "Quva tumani",
+    "name": "Samiya Farm",
+    "address": "Iftixor MFY, Chaman ko'chasi, 9A",
+    "landmark": "Quva tez tibbiy yordam shifoxonasi yonida",
+    "hours": "07:00–23:00",
+    "phone": "+998908397939",
+    "lat": 40.523237727974,
+    "lon": 72.0823106122684,
+    "updated": "2026-12-07",
+    "products": [
+      "Пента - Г",
+      "Оптизрения",
+      "Аксоден"
+    ]
+  },
+  {
+    "region": "Наманган",
+    "district": "Uychi tumani",
+    "name": "Grand Pharm Namangan (50017)",
+    "address": "Mustaqillik MFY, Amir Temur ko‘chasi, 17",
+    "landmark": "poliklinika",
+    "hours": "08:00–22:00",
+    "phone": "+998771320300",
+    "lat": 41.0781375,
+    "lon": 71.9707031,
+    "updated": "2026-12-07",
+    "products": [
+      "Орвинол"
+    ]
+  },
+  {
+    "region": "Наманган",
+    "district": "To'raqo'rg'on tumani",
+    "name": "Grand Pharm Namangan №25",
+    "address": "Isvaxon MFY, Istiqbol ko'chasi, 49",
+    "landmark": "TTB ro'parasida",
+    "hours": "08:00–23:59",
+    "phone": "+998552521122",
+    "lat": 40.9990875,
+    "lon": 71.5029531,
+    "updated": "2026-12-07",
+    "products": [
+      "Орвинол"
+    ]
+  },
+  {
+    "region": "Самарқанд",
+    "district": "Toyloq tumani",
+    "name": "Rahmon Farm Servis",
+    "address": "Jumabozor MFY, Samarqand ko'chasi, 14",
+    "landmark": "Jumabozor dehqon bozori yonida",
+    "hours": "08:00–20:00",
+    "phone": "+998904596161",
+    "lat": 39.512861,
+    "lon": 67.187468,
+    "updated": "2026-12-07",
+    "products": [
+      "Орвинол",
+      "МедикоВит",
+      "Гелмаксон",
+      "Аксон Энерджи"
+    ]
+  },
+  {
+    "region": "Наманган",
+    "district": "Namangan shahri",
+    "name": "Bek Shifo Farm Med",
+    "address": "Navqiron ko‘chasi, 48",
+    "landmark": "Shifoxona yo‘lida",
+    "hours": "08:00–23:59",
+    "phone": "+998906921413",
+    "lat": 41.04211,
+    "lon": 71.544656,
+    "updated": "2026-12-07",
+    "products": [
+      "Орвинол",
+      "Аксалор спрей"
+    ]
+  },
+  {
+    "region": "Наманган",
+    "district": "Namangan shahri",
+    "name": "Maryam Sof Savdo",
+    "address": "Yuksalish MFY, Navqiron ko'chasi, 47/44",
+    "landmark": "Yuksalish",
+    "hours": "00:00–23:59",
+    "phone": "+998941110408",
+    "lat": 41.041702,
+    "lon": 71.545216,
+    "updated": "2026-12-07",
+    "products": [
+      "Орвинол"
+    ]
+  },
+  {
+    "region": "Наманган",
+    "district": "Davlatobod tumani",
+    "name": "Suprima",
+    "address": "Elabod MFY, Ulug'bek ko'chasi, 99",
+    "landmark": "Irvadon bolalar shifoxonasi, Dorixona 404",
+    "hours": "00:00–23:59",
+    "phone": "+998952200404",
+    "lat": 40.9805875,
+    "lon": 71.6207344,
+    "updated": "2026-12-07",
+    "products": [
+      "Орвинол",
+      "Лораген",
+      "Бондекс"
+    ]
+  },
+  {
+    "region": "Фарғона",
+    "district": "Buvayda tumani",
+    "name": "Modern Med Pharm 777",
+    "address": "Ibrat shaharchasi, Obod hayot ko'chasi, 553",
+    "landmark": "Aylanma yo'l yonida",
+    "hours": "07:00–22:00",
+    "phone": "+998958194949",
+    "lat": 40.5569375,
+    "lon": 71.1427344,
+    "products": [
+      "Орвинол"
+    ]
+  },
+  {
+    "region": "Наманган",
+    "district": "Davlatobod tumani",
+    "name": "Maryam Sof Savdo №2",
+    "address": "Elabod MFY, Axsikent ko'chasi, 2",
+    "landmark": "Bolalar shifoxonasi yonida",
+    "hours": "06:00–22:00",
+    "phone": "+998934944844",
+    "lat": 40.990991,
+    "lon": 71.612545,
+    "updated": "2026-12-07",
+    "products": [
+      "Орвинол",
+      "Экстра спрей"
+    ]
+  },
+  {
+    "region": "Бухоро",
+    "district": "Vobkent tumani",
+    "name": "Murodjon Musobek Farm",
+    "address": "Shifokorlar MFY, Ziyo ko'chasi, 26",
+    "landmark": "tuman poliklinikasi orqa tomoni, \"G'ijduvon shashliklari\" kafesi oldida",
+    "hours": "08:00–18:00",
+    "phone": "+998912457004",
+    "lat": 40.0253675,
+    "lon": 64.5272917,
+    "updated": "2026-12-07",
+    "products": [
+      "Орвинол",
+      "МедикоВит"
+    ]
+  },
+  {
+    "region": "Навоий",
+    "district": "Xatirchi tumani",
+    "name": "Oltinsoy Jannat",
+    "address": "A. Xojaqorg’on MFY, 21",
+    "landmark": "tuman tibbiyot birlashmasi yonida",
+    "hours": "00:00–23:59",
+    "phone": "+998942596677",
+    "lat": 40.0667875,
+    "lon": 65.9994844,
+    "updated": "2026-12-07",
+    "products": [
+      "Орвинол",
+      "Нефраксон",
+      "Инубакт",
+      "Аксокарнил",
+      "Лораген"
+    ]
+  },
+  {
+    "region": "Навоий",
+    "district": "Nurota tumani",
+    "name": "222 Ozod Pharm",
+    "address": "U. Yusupov ko’chasi, 32",
+    "landmark": "Tuman Tibbiyot Birlashmasi",
+    "hours": "00:00–23:59",
+    "phone": "+998944879688",
+    "lat": 40.5615125,
+    "lon": 65.7051406,
+    "updated": "2026-12-07",
+    "products": [
+      "Орвинол",
+      "Инубакт"
+    ]
+  },
+  {
+    "region": "Самарқанд",
+    "district": "Jomboy tumani",
+    "name": "Saidova E'zoza Farm",
+    "address": "Beshbola MFY, Beshbola qishlog'i, 136",
+    "landmark": "Beshbola",
+    "hours": "08:00–23:59",
+    "phone": "+998946772787",
+    "lat": 39.7394004993142,
+    "lon": 67.1849129153442,
+    "updated": "2026-12-07",
+    "products": [
+      "Орвинол",
+      "Ацидофлор",
+      "Лораген"
+    ]
+  },
+  {
+    "region": "Самарқанд",
+    "district": "Samarqand shahri",
+    "name": "Malika Iymona Farm",
+    "address": "Al Xorazmiy MFY, Buyuk Ipak yo'li ko'chasi, 21B",
+    "landmark": "Bolalar shifoxonasi yonida",
+    "hours": "08:00–22:00",
+    "phone": "+998557077797",
+    "lat": 39.657656,
+    "lon": 66.922804,
+    "updated": "2026-12-07",
+    "products": [
+      "Орвинол",
+      "Ацидофлор",
+      "Лораген",
+      "Аксалор спрей"
+    ]
+  },
+  {
+    "region": "Навоий",
+    "district": "Nurota tumani",
+    "name": "Shamshodbek Nur Farm",
+    "address": "Mustaqillik MFY, Mustaqillik ko'chasi, 9",
+    "landmark": "\"Mustaqillik\" uylari qatorida",
+    "hours": "08:00–18:00",
+    "phone": "+998997954006",
+    "lat": 40.57963,
+    "lon": 65.699917,
+    "products": [
+      "Орвинол"
+    ]
+  },
+  {
+    "region": "Фарғона",
+    "district": "Fargʻona shahar",
+    "name": "Зелёная аптека",
+    "address": "Quvasoy koʻchasi, 53A",
+    "landmark": "\"Korzinka\"  supermarket yonida",
+    "hours": "08:00–23:59",
+    "phone": "+998911221090",
+    "lat": 40.3759638168332,
+    "lon": 71.8080959889549,
+    "updated": "2026-12-07",
+    "products": [
+      "Оптизрения",
+      "Аксоден",
+      "Синулор спрей"
+    ]
+  },
+  {
+    "region": "Фарғона",
+    "district": "Quva tumani",
+    "name": "Ziyoda Pharm Optom",
+    "address": "Qayqubbod ko‘chasi, 150/78",
+    "landmark": "Markaziy dehqon bozori yonida",
+    "hours": "07:00–21:00",
+    "phone": "+998331451755",
+    "lat": 40.5321375,
+    "lon": 72.0711406,
+    "updated": "2026-12-07",
+    "products": [
+      "Оптизрения",
+      "Аксоден"
+    ]
+  },
+  {
+    "region": "Фарғона",
+    "district": "Quva tumani",
+    "name": "Samiya Farm 1",
+    "address": "Iftixor MFY, Chaman ko'chasi, 9A",
+    "landmark": "Quva tez tibbiy yordam shifoxonasi yonida",
+    "hours": "07:00–23:00",
+    "phone": "+998908397939",
+    "lat": 40.5232213891094,
+    "lon": 72.0823106,
+    "updated": "2026-12-07",
+    "products": [
+      "Оптизрения",
+      "Нефраксон",
+      "Аксоден"
+    ]
+  },
+  {
+    "region": "Андижон",
+    "district": "Asaka tumani",
+    "name": "Pharm Market (Asaka)",
+    "address": "Xonaqa MFY, Ziyoli ko'chasi, 78",
+    "landmark": "To'rttosh shoshilinch shifoxona qabulxonasi ro'parasida",
+    "hours": "07:00–22:00",
+    "phone": "+998332100303",
+    "lat": 40.665141,
+    "lon": 72.239653,
+    "updated": "2026-12-07",
+    "products": [
+      "Оптизрения"
+    ]
+  },
+  {
+    "region": "Фарғона",
+    "district": "Quva tumani",
+    "name": "Pharm Market (Quva)",
+    "address": "Qoʻshkechik koʻchasi",
+    "landmark": "Jome masjid qarshisida",
+    "hours": "07:00–22:00",
+    "phone": "+998332100303",
+    "lat": 40.5197125,
+    "lon": 72.0406406,
+    "updated": "2026-12-07",
+    "products": [
+      "Оптизрения",
+      "Аксоден"
+    ]
+  },
+  {
+    "region": "Фарғона",
+    "district": "Dang‘ara tumani",
+    "name": "Dangʻara Arzon Аpteka 24/7",
+    "address": "Uvaysiy MFY, Istiqlol ko‘chasi, 11",
+    "landmark": "Dang‘ara tuman bolalar shifoxonasiga kiraverishda, Tol tagida 1-dorixona",
+    "hours": "08:00–23:00",
+    "phone": "+998977101741",
+    "lat": 40.5834375,
+    "lon": 70.9181094,
+    "updated": "2026-12-07",
+    "products": [
+      "Оптизрения",
+      "Синулор спрей",
+      "Бондекс"
+    ]
+  },
+  {
+    "region": "Фарғона",
+    "district": "Qo‘qon shahri",
+    "name": "Med Expres Dorixona",
+    "address": "Sarboz ko‘chasi, 34",
+    "landmark": "\"Kapital\" bank",
+    "hours": "08:00–23:59",
+    "phone": "+998917411851",
+    "lat": 40.527332,
+    "lon": 70.939236,
+    "updated": "2026-12-07",
+    "products": [
+      "Оптизрения"
+    ]
+  },
+  {
+    "region": "Сурхондарё",
+    "district": "Oltinsoy tumani",
+    "name": "Pharm Ideal",
+    "address": "Bo'ston MFY, A. Qodiriy ko'chasi, 34",
+    "landmark": "Markaziy shifoxona yonida",
+    "hours": "08:00–18:00",
+    "phone": "+998915119717",
+    "lat": 38.1721375,
+    "lon": 67.7271406,
+    "updated": "2026-12-07",
+    "products": [
+      "Оптизрения",
+      "Синулор спрей"
+    ]
+  },
+  {
+    "region": "Навоий",
+    "district": "Navoiy shahri",
+    "name": "Sof Dori Farm",
+    "address": "I.Karimov ko'chasi, 86/34",
+    "landmark": "\"Gavhar Med Centr\" klinikasi yonida",
+    "hours": "08:00–23:00",
+    "phone": "+998951320030",
+    "lat": 40.104834,
+    "lon": 65.383077,
+    "products": [
+      "Оптизрения"
+    ]
+  },
+  {
+    "region": "Хоразм",
+    "district": "Bog'ot tumani",
+    "name": "Doniyor Asadbek Aka Ukalar",
+    "address": "Bog'ot shaharchasi, Oqtepa MFY, Al Xorazmiy ko'chasi, 819",
+    "landmark": "Markaziy shifoxona, \"Tantana\" to'yxonasi yon tomoni",
+    "hours": "09:00–22:00",
+    "phone": "+998975150008",
+    "lat": 41.3533125,
+    "lon": 60.8047969,
+    "updated": "2026-12-07",
+    "products": [
+      "Оптизрения"
+    ]
+  },
+  {
+    "region": "Андижон",
+    "district": "Asaka tumani",
+    "name": "Gulnora Pharm №2",
+    "address": "Tuvadok ko'chasi, 87",
+    "landmark": "dehqon bozori ro'parasi, yer osti o'tish joyidan chiqishda",
+    "hours": "08:00–23:59",
+    "phone": "+998785553000",
+    "lat": 40.646348,
+    "lon": 72.242452,
+    "updated": "2026-12-07",
+    "products": [
+      "Оптизрения",
+      "Бондекс",
+      "Цинк-Аксон"
+    ]
+  },
+  {
+    "region": "Андижон",
+    "district": "Andijon shahri",
+    "name": "Gulnora Pharm №10",
+    "address": "A. Yoʻldoshev koʻchasi, 7",
+    "landmark": "Andijon Elektrodvigatel",
+    "hours": "08:00–23:59",
+    "phone": "+998785553000",
+    "lat": 40.759704,
+    "lon": 72.335042,
+    "updated": "2026-12-07",
+    "products": [
+      "Оптизрения"
+    ]
+  },
+  {
+    "region": "Андижон",
+    "district": "Xo'jaobod tumani",
+    "name": "Gulnora Pharm №15",
+    "address": "Jome MFY, Milliy yuksalish ko'chasi, 15A",
+    "landmark": "\"Yetti chinor\" masjidi qarshisida",
+    "hours": "08:00–23:59",
+    "phone": "+998785553000",
+    "lat": 40.669365,
+    "lon": 72.558209,
+    "updated": "2026-12-07",
+    "products": [
+      "Оптизрения",
+      "Цинк-Аксон"
+    ]
+  },
+  {
+    "region": "Андижон",
+    "district": "Andijon shahri",
+    "name": "Sapfir Farm Servis №7",
+    "address": "Mustaqillik Shoh ko'chasi, 5A",
+    "landmark": "\"Zam Zam Med servis\" yonida",
+    "hours": "08:00–21:00",
+    "phone": "+998979909080",
+    "lat": 40.7872875,
+    "lon": 72.3476406,
+    "updated": "2026-12-04",
+    "products": [
+      "Оптизрения",
+      "Аксокарнил"
+    ]
+  },
+  {
+    "region": "Тошкент шаҳри",
+    "district": "Chilonzor tumani",
+    "name": "Qodir Farm",
+    "address": "Beshqo‘rg‘on 2-proyezd, 12a",
+    "landmark": "Ippodrom bozori qarshisida, yer osti o‘tish yo‘li (tunnel) dan chiqishda, \"Chilonzor buyum bozori\" bekatidan 20 metr",
+    "hours": "07:00–20:00",
+    "phone": "+998336568888",
+    "lat": 41.242729,
+    "lon": 69.172475,
+    "updated": "2026-12-07",
+    "products": [
+      "Оптизрения",
+      "Нефраксон",
+      "Бенок сироп",
+      "Аксоден",
+      "Синулор спрей"
+    ]
+  },
+  {
+    "region": "Тошкент вилояти",
+    "district": "Янгийўл шаҳри",
+    "name": "Nevro Pharm",
+    "address": "Тошкент шох кўчаси, 32",
+    "landmark": "\"Nevrologiya\" klinikasi yonida",
+    "hours": "08:00–22:00",
+    "phone": "+998940540303",
+    "lat": 41.120458,
+    "lon": 69.072376,
+    "updated": "2026-12-07",
+    "products": [
+      "Оптизрения",
+      "Галора сироп"
+    ]
+  },
+  {
+    "region": "Хоразм",
+    "district": "Bog'ot tumani",
+    "name": "Bog'ot Farm Medikal",
+    "address": "Al Xorazmiy ko'chasi, 30",
+    "landmark": "Markaziy shifoxona yonida",
+    "hours": "09:00–21:00",
+    "phone": "+998997732076",
+    "lat": 41.353705,
+    "lon": 60.804438,
+    "updated": "2026-12-07",
+    "products": [
+      "Нефраксон"
+    ]
+  },
+  {
+    "region": "Хоразм",
+    "district": "Bog'ot tumani",
+    "name": "Bog'ot Farm Medikal №2",
+    "address": "Beshariq qishlog'i, Ashhabod mahallasi, 2-tor ko'cha, 1A",
+    "landmark": "Xolodilnik ro'parasida",
+    "hours": "09:00–18:00",
+    "phone": "+998997732076",
+    "lat": 41.3568125,
+    "lon": 60.8284219,
+    "updated": "2026-12-07",
+    "products": [
+      "Нефраксон"
+    ]
+  },
+  {
+    "region": "Хоразм",
+    "district": "Bog'ot tumani",
+    "name": "Charos Habiba №2",
+    "address": "Oqtepa MFY, Al-Xorazmiy ko'chasi, 23",
+    "landmark": "Markaziy tug'ruqxona yon tomoni",
+    "hours": "09:00–20:00",
+    "phone": "+998975260862",
+    "lat": 41.3545625,
+    "lon": 60.8042031,
+    "updated": "2026-12-07",
+    "products": [
+      "Нефраксон"
+    ]
+  },
+  {
+    "region": "Наманган",
+    "district": "Uychi tumani",
+    "name": "Ibroxim Farm Shifo",
+    "address": "Amir Temur ko‘chasi, 25 a",
+    "landmark": "\"Yorkatay\" nomli Оilaviy poliklinika",
+    "hours": "08:00–22:00",
+    "phone": "+998881004340",
+    "lat": 41.021597,
+    "lon": 71.793641,
+    "updated": "2026-12-07",
+    "products": [
+      "Нефраксон",
+      "Инубакт",
+      "Ацидофлор",
+      "Синулор спрей",
+      "Дермисофт",
+      "Эларгин"
+    ]
+  },
+  {
+    "region": "Наманган",
+    "district": "Chortoq tumani",
+    "name": "Shohruh Med Farmatsiya",
+    "address": "To'pqayrag'och MFY, Jahonbaxsh ko'chasi, 9",
+    "landmark": "22-maktab bekati ro'parasida",
+    "hours": "08:00–20:00",
+    "phone": "+998942055100",
+    "lat": 41.289548,
+    "lon": 71.837121,
+    "updated": "2026-12-07",
+    "products": [
+      "Нефраксон",
+      "МедикоВит",
+      "Аксоден",
+      "Лораген",
+      "Экстра спрей"
+    ]
+  },
+  {
+    "region": "Наманган",
+    "district": "Namangan shahri",
+    "name": "ZIYTUN",
+    "address": "Sohibkor MFY, Oydinko'l ko'chasi, 25D",
+    "landmark": "Yuqumli kasalliklar shifoxonasi yonida",
+    "hours": "06:00–23:59",
+    "phone": "+998947780500",
+    "lat": 40.990831,
+    "lon": 71.710393,
+    "updated": "2026-12-07",
+    "products": [
+      "Нефраксон",
+      "Гелмаксон",
+      "Лораген",
+      "Цинк-Аксон"
+    ]
+  },
+  {
+    "region": "Бухоро",
+    "district": "Olot tumani",
+    "name": "Moxichehra Med Farm",
+    "address": "Ma'rifat ko'chasi, 63",
+    "landmark": "\"Olot\" market yonida",
+    "hours": "08:00–23:59",
+    "phone": "+998974888088",
+    "lat": 39.4154332,
+    "lon": 63.8019499,
+    "updated": "2026-12-07",
+    "products": [
+      "Нефраксон"
+    ]
+  },
+  {
+    "region": "Фарғона",
+    "district": "Qo'shtepa tumani",
+    "name": "Farmland №1",
+    "address": "Sohibkor ko'chasi, 848",
+    "landmark": "Tug'ruqxona yonida",
+    "hours": "00:00–23:59",
+    "phone": "+998773810303",
+    "lat": 40.4771375,
+    "lon": 71.6511406,
+    "updated": "2026-12-07",
+    "products": [
+      "Нефраксон",
+      "Дермисофт"
+    ]
+  },
+  {
+    "region": "Бухоро",
+    "district": "Shofirkon tumani",
+    "name": "Shoh Farmed",
+    "address": "Qalmaqon MFY, Navoi ko‘chasi, 95",
+    "landmark": "Shofirkon tuman dexqon bozori qarshisida",
+    "hours": "07:00–22:00",
+    "phone": "+998553028464",
+    "lat": 40.1161707,
+    "lon": 64.5113375,
+    "updated": "2026-12-07",
+    "products": [
+      "Нефраксон"
+    ]
+  },
+  {
+    "region": "Бухоро",
+    "district": "Shofirkon tumani",
+    "name": "Asl Fito Farm",
+    "address": "Qalmaqon MFY, Navoi ko'chasi, 60/4",
+    "landmark": "tuman dexqon bozori yonida",
+    "hours": "08:00–22:00",
+    "phone": "+998914133278",
+    "lat": 40.1166955,
+    "lon": 64.5055128,
+    "updated": "2026-12-07",
+    "products": [
+      "Нефраксон"
+    ]
+  },
+  {
+    "region": "Бухоро",
+    "district": "Shofirkon tumani",
+    "name": "Anvarbek Nematbek Servis",
+    "address": "Qalmaqon MFY, Alisher Navoiy ko'chasi, 86",
+    "landmark": "dehqon bozor ichida",
+    "hours": "08:00–18:00",
+    "phone": "+998994465503",
+    "lat": 40.1211756,
+    "lon": 64.5033573,
+    "updated": "2026-12-07",
+    "products": [
+      "Нефраксон"
+    ]
+  },
+  {
+    "region": "Бухоро",
+    "district": "Peshku tumani",
+    "name": "Muhammadali Mushtaribonu Farm",
+    "address": "Yangibozor MFY, Yangibozor ko'chasi, 10",
+    "landmark": "tez tibbiy yordam bo'limi ro'parasida",
+    "hours": "08:00–23:59",
+    "phone": "+998916491011",
+    "lat": 40.0354007,
+    "lon": 64.3875888,
+    "updated": "2026-12-07",
+    "products": [
+      "Нефраксон"
+    ]
+  },
+  {
+    "region": "Самарқанд",
+    "district": "Samarqand shahar",
+    "name": "Dent Doktor",
+    "address": "Sattepo ko`chasi, 31A",
+    "landmark": "8-poliklinika yonida",
+    "hours": "08:00–22:00",
+    "phone": "+998955093253",
+    "lat": 39.6370375,
+    "lon": 66.9167344,
+    "updated": "2026-12-07",
+    "products": [
+      "Нефраксон",
+      "Лораген"
+    ]
+  },
+  {
+    "region": "Бухоро",
+    "district": "Shofirkon tumani",
+    "name": "Sulton Suxrob Farm",
+    "address": "Navro'z ko'chasi, 2",
+    "landmark": "IIB qarshisida",
+    "hours": "08:00–23:00",
+    "phone": "+998956006262",
+    "lat": 40.1213125,
+    "lon": 64.5033594,
+    "updated": "2026-12-07",
+    "products": [
+      "Нефраксон"
+    ]
+  },
+  {
+    "region": "Тошкент вилояти",
+    "district": "Yangiyo'l tumani",
+    "name": "Doktor Aybolit I Drug №2",
+    "address": "Xalqobod MFY, U. Yusupov ko'chasi, 13",
+    "landmark": "Ko'ptarmoqli poliklinika yonida",
+    "hours": "08:00–17:00",
+    "phone": "+998992979911",
+    "lat": 41.1562375,
+    "lon": 69.0092656,
+    "updated": "2026-12-07",
+    "products": [
+      "Нефраксон",
+      "Бенок сироп"
+    ]
+  },
+  {
+    "region": "Қашқадарё",
+    "district": "Ko'kdala tumani",
+    "name": "Oybahor №7",
+    "address": "Do'stlik MFY",
+    "landmark": "\"Afsona\" to'yxonasi yonida",
+    "hours": "07:00–23:00",
+    "phone": "+998976382004",
+    "lat": 39.1503625,
+    "lon": 66.3062969,
+    "updated": "2026-12-07",
+    "products": [
+      "Нефраксон",
+      "Инубакт",
+      "Аксалор спрей"
+    ]
+  },
+  {
+    "region": "Тошкент шаҳри",
+    "district": "Chilonzor tuman",
+    "name": "Lekar Med №2",
+    "address": "Guliston dahasi, 48/56",
+    "landmark": "38-son Oilaviy Poliklinika, \"208-sonli pochta bo'limi\" ro'parasida",
+    "hours": "08:00–01:00",
+    "phone": "+998970103355",
+    "lat": 41.2583375,
+    "lon": 69.1589219,
+    "updated": "2026-12-07",
+    "products": [
+      "Нефраксон",
+      "Ацидофлор",
+      "Аксоден"
+    ]
+  },
+  {
+    "region": "Жиззах",
+    "district": "Jizzax shahri",
+    "name": "Farmapro №1",
+    "address": "Mikrorayon, 3/1",
+    "landmark": "Yangi saxirniy ko‘chasi boshida",
+    "hours": "08:00–22:00",
+    "phone": "+998884376266",
+    "lat": 40.1140625,
+    "lon": 67.8627031,
+    "updated": "2026-12-07",
+    "products": [
+      "Нефраксон"
+    ]
+  },
+  {
+    "region": "Жиззах",
+    "district": "Jizzax shahri",
+    "name": "Farmapro №2",
+    "address": "Ittifoq MFY, Ittifoq ko'chasi, 65A",
+    "landmark": "Raddomning asosiy darvozasi ro‘parasida",
+    "hours": "08:00–22:00",
+    "phone": "+998884386266",
+    "lat": 40.1148125,
+    "lon": 67.8655469,
+    "products": [
+      "Нефраксон"
+    ]
+  },
+  {
+    "region": "Қашқадарё",
+    "district": "Yakkabog tumani",
+    "name": "Ergashov Ulug'bek Ergashevich №1",
+    "address": "Cho'mich MFY, Cho'mich ko'chasi, 34",
+    "landmark": "Markaziy poliklinika ro'parasida",
+    "hours": "08:00–23:59",
+    "phone": "+998908897511",
+    "lat": 38.97034,
+    "lon": 66.686221,
+    "updated": "2026-12-07",
+    "products": [
+      "МедикоВит",
+      "Аксалор спрей"
+    ]
+  },
+  {
+    "region": "Қорақалпоғистон",
+    "district": "Ellikqal’a tumani",
+    "name": "Muslima Farm №31",
+    "address": "Bo‘ston shahri, Shifokorlar ko‘chasi 2, Kor-B",
+    "landmark": "tuman shifoxonasi yonida",
+    "hours": "09:00–18:00",
+    "phone": "+998910971444",
+    "lat": 41.844164,
+    "lon": 60.90396,
+    "updated": "2026-12-06",
+    "products": [
+      "МедикоВит"
+    ]
+  },
+  {
+    "region": "Наманган",
+    "district": "Davlatobod tumani",
+    "name": "Suprima №1",
+    "address": "Irvadon MFY, Ahsi ko'chasi, 1",
+    "landmark": "Irvadon bolalar shifoxonasi",
+    "hours": "00:00–23:59",
+    "phone": "+998955304004",
+    "lat": 40.9803375,
+    "lon": 71.6204531,
+    "products": [
+      "МедикоВит"
+    ]
+  },
+  {
+    "region": "Жиззах",
+    "district": "Zomin tumani",
+    "name": "Rasulbek Mega Farm 555",
+    "address": "Taraqqiyot MFY, M.Behbudiy ko'chasi, 14",
+    "landmark": "Zomin tug'ruqxonasi",
+    "hours": "08:00–23:59",
+    "phone": "+998771522255",
+    "lat": 39.958425,
+    "lon": 68.40492,
+    "updated": "2026-12-07",
+    "products": [
+      "МедикоВит",
+      "Ацидофлор",
+      "Синулор спрей",
+      "Аксалор спрей"
+    ]
+  },
+  {
+    "region": "Фарғона",
+    "district": "O'zbekiston tumani",
+    "name": "Qo'qon Lutfiy Savdo №4",
+    "address": "Dahanaqaqir MFY, Karimobod qishlog'i, 482",
+    "landmark": "76-оilaviy poliklinika ko'chasi boshida",
+    "hours": "08:00–21:00",
+    "phone": "+998912052292",
+    "lat": 40.3320375,
+    "lon": 70.7811406,
+    "updated": "2026-12-07",
+    "products": [
+      "МедикоВит"
+    ]
+  },
+  {
+    "region": "Жиззах",
+    "district": "Baxmal tumani",
+    "name": "Baxmal Farm №1",
+    "address": "Fayzobod MFY, Yangi hayot qishlog'i, 220",
+    "landmark": "Bahmal tumani TTB",
+    "hours": "08:00–20:00",
+    "phone": "+998976446665",
+    "lat": 39.75914,
+    "lon": 67.632201,
+    "updated": "2026-12-07",
+    "products": [
+      "МедикоВит",
+      "Кальмакс",
+      "Ацидофлор",
+      "Синулор спрей"
+    ]
+  },
+  {
+    "region": "Навоий",
+    "district": "Navoiy shahri",
+    "name": "Next Farm №5",
+    "address": "Binokor ko'chasi, 56B",
+    "landmark": "Viloyat bolalar shifoxonasi",
+    "hours": "08:00–01:00",
+    "phone": "+998912500330",
+    "lat": 40.0827625,
+    "lon": 65.3840781,
+    "updated": "2026-12-07",
+    "products": [
+      "МедикоВит"
+    ]
+  },
+  {
+    "region": "Наманган",
+    "district": "Namangan shahri",
+    "name": "Ixlos Med Pharm",
+    "address": "Yangi qurilish MFY, Uychi ko'chasi, 159",
+    "landmark": "Viloyat endokrinologiya shifoxonasi yaqinida",
+    "hours": "00:00–23:59",
+    "phone": "+998972524454",
+    "lat": 41.0075875,
+    "lon": 71.7087031,
+    "updated": "2026-12-07",
+    "products": [
+      "Кальмакс",
+      "Аксалор спрей"
+    ]
+  },
+  {
+    "region": "Андижон",
+    "district": "Xo'jaobod tumani",
+    "name": "Grand Pharm Andijon (Xo'jobod 60004)",
+    "address": "Uzun ko’chasi, 8",
+    "landmark": "SES ro'parasida",
+    "hours": "08:00–22:00",
+    "phone": "+998774450003",
+    "lat": 40.6655875,
+    "lon": 72.5666719,
+    "updated": "2026-12-07",
+    "products": [
+      "Кальмакс",
+      "Синулор спрей",
+      "Аксалор спрей"
+    ]
+  },
+  {
+    "region": "Сурхондарё",
+    "district": "Sho'rchi tumani",
+    "name": "Med Extra Farm (Grand Farm Surxon №19)",
+    "address": "Navro'z MFY, Mustaqillik ko'chasi, 32A",
+    "landmark": "\"Orzu Med\" klinikasi oldida",
+    "hours": "08:00–20:00",
+    "phone": "+998919079337",
+    "lat": 37.994573,
+    "lon": 67.787828,
+    "updated": "2026-12-07",
+    "products": [
+      "Кальмакс"
+    ]
+  },
+  {
+    "region": "Сурхондарё",
+    "district": "Sho'rchi tumani",
+    "name": "Med Extra Farm (Grand Pharm Surxon) №29",
+    "address": "Ko'klam MFY, Mustaqillik ko'chasi, 61B",
+    "landmark": "\"Murod shifo\" klinika binosi",
+    "hours": "08:00–20:00",
+    "phone": "+998919711151",
+    "lat": 37.993879,
+    "lon": 67.786306,
+    "updated": "2026-12-07",
+    "products": [
+      "Кальмакс"
+    ]
+  },
+  {
+    "region": "Самарқанд",
+    "district": "Kattaqo'rg'on shahri",
+    "name": "Shams Dorixona №40",
+    "address": "Qoradaryo ko'chasi, 2D",
+    "landmark": "Kattaqo‘rg‘on tumani, Markaziy bozori",
+    "hours": "08:00–23:00",
+    "phone": "+998792000001",
+    "lat": 39.9165625,
+    "lon": 66.2489219,
+    "updated": "2026-12-04",
+    "products": [
+      "Кальмакс"
+    ]
+  },
+  {
+    "region": "Самарқанд",
+    "district": "Samarqand shaxar",
+    "name": "Shams Dorixona №43",
+    "address": "Daxbet kochasi 77 uy",
+    "landmark": "Yuqumli kasalliklar kasalxonasi qarshisida",
+    "hours": "08:00–17:00",
+    "phone": "+998792000001",
+    "lat": 39.6613875,
+    "lon": 66.9707344,
+    "updated": "2026-12-04",
+    "products": [
+      "Кальмакс"
+    ]
+  },
+  {
+    "region": "Бухоро",
+    "district": "Buxoro shahri",
+    "name": "Shams Dorixona №81",
+    "address": "Bahouddin Naqshband ko‘chasi, 150",
+    "landmark": "Shahar Tez Tibbiy Markazi, \"St Med\" klinikasi yonida",
+    "hours": "08:00–18:00",
+    "phone": "+998792000001",
+    "lat": 39.7718875,
+    "lon": 64.4532344,
+    "updated": "2026-12-04",
+    "products": [
+      "Кальмакс"
+    ]
+  },
+  {
+    "region": "Самарқанд",
+    "district": "Paxtachi tumani",
+    "name": "Shams Dorixona №70",
+    "address": "Missit QFY, Bodoy MFY",
+    "landmark": "Ziyovuddin bozori",
+    "hours": "08:00–22:00",
+    "phone": "+998792000001",
+    "lat": 40.0297625,
+    "lon": 65.6597344,
+    "updated": "2026-12-04",
+    "products": [
+      "Кальмакс"
+    ]
+  },
+  {
+    "region": "Бухоро",
+    "district": "Buxoro tumani",
+    "name": "Shams Dorixona №80",
+    "address": "Galaosiyo ko‘chasi",
+    "landmark": "Asalxona xududi",
+    "hours": "08:00–20:00",
+    "phone": "+998792000001",
+    "lat": 39.841512,
+    "lon": 64.431462,
+    "updated": "2026-12-04",
+    "products": [
+      "Кальмакс"
+    ]
+  },
+  {
+    "region": "Навоий",
+    "district": "Navbahor tumani",
+    "name": "Shams Dorixona №71",
+    "address": "Navbahor tumani",
+    "landmark": "Golden Toshkent qarshisida",
+    "hours": "08:00–22:00",
+    "phone": "+998792000001",
+    "lat": 40.2266625,
+    "lon": 65.2978906,
+    "updated": "2026-12-04",
+    "products": [
+      "Кальмакс"
+    ]
+  },
+  {
+    "region": "Қашқадарё",
+    "district": "Qarshi shahri",
+    "name": "Shams Dorixona №97",
+    "address": "Otchopar MFY, Bunyod ko'chasi, 32",
+    "landmark": "Viloyat Kardiologiya va Endokrinologiya markazi yonida",
+    "hours": "08:00–20:00",
+    "phone": "+998792000001",
+    "lat": 38.8477375,
+    "lon": 65.8279531,
+    "updated": "2026-12-04",
+    "products": [
+      "Кальмакс"
+    ]
+  },
+  {
+    "region": "Фарғона",
+    "district": "Farg'ona shahri",
+    "name": "Shams Dorixona №163",
+    "address": "Kamarova ko'chasi, 65",
+    "landmark": "Frunze mahallasi",
+    "hours": "08:00–23:00",
+    "phone": "+998792000001",
+    "lat": 40.3710125,
+    "lon": 71.7831094,
+    "updated": "2026-12-04",
+    "products": [
+      "Кальмакс"
+    ]
+  },
+  {
+    "region": "Жиззах",
+    "district": "Jizzax shahri",
+    "name": "Shams Dorixona №129",
+    "address": "Madaniyat MFY, Alisher Navoiy ko'chasi",
+    "landmark": "Stansiya bozor",
+    "hours": "08:00–20:00",
+    "phone": "+998792000001",
+    "lat": 40.1031625,
+    "lon": 67.8375781,
+    "updated": "2026-12-04",
+    "products": [
+      "Кальмакс"
+    ]
+  },
+  {
+    "region": "Жиззах",
+    "district": "Paxtakor tumani",
+    "name": "Shams Dorixona №131",
+    "address": "Toshkent MFY, Sharof Rashidov ko'chasi, 2",
+    "landmark": "Tibbiyot birlashmasi qarshisida",
+    "hours": "08:00–23:59",
+    "phone": "+998792000001",
+    "lat": 40.3089875,
+    "lon": 67.9623594,
+    "updated": "2026-12-04",
+    "products": [
+      "Кальмакс",
+      "Цинк-Аксон"
+    ]
+  },
+  {
+    "region": "Қашқадарё",
+    "district": "Qarshi shahri",
+    "name": "Shams Dorixona №59",
+    "address": "Qarshi shahri",
+    "landmark": "Bolalar shifoxonasi hovlisida",
+    "hours": "08:00–20:00",
+    "phone": "+998792000001",
+    "lat": 38.8455375,
+    "lon": 65.8390469,
+    "updated": "2026-12-04",
+    "products": [
+      "Кальмакс",
+      "Синулор спрей"
+    ]
+  },
+  {
+    "region": "Тошкент шаҳри",
+    "district": "Chilonzor tumani",
+    "name": "Shams Dorixona №103",
+    "address": "Guliston ko'chasi, 59/73",
+    "landmark": "Mirzo Ulug'bek metro, Korzinka tomon",
+    "hours": "08:00–23:00",
+    "phone": "+998792000001",
+    "lat": 41.2833625,
+    "lon": 69.2108281,
+    "updated": "2026-12-04",
+    "products": [
+      "Кальмакс",
+      "Синулор спрей"
+    ]
+  },
+  {
+    "region": "Тошкент шаҳри",
+    "district": "Sergeli tumani",
+    "name": "Shams Dorixona №118",
+    "address": "Qo'rg'ontepa ko'chasi",
+    "landmark": "Sputnik 6",
+    "hours": "08:00–23:00",
+    "phone": "+998792000004",
+    "lat": 41.1990125,
+    "lon": 69.2124844,
+    "updated": "2026-12-04",
+    "products": [
+      "Кальмакс"
+    ]
+  },
+  {
+    "region": "Хоразм",
+    "district": "Urganch shahri",
+    "name": "Shams Dorixona №155",
+    "address": "Xonqa ko'chasi",
+    "landmark": "OVIR",
+    "hours": "08:00–20:00",
+    "phone": "+998792000001",
+    "lat": 41.5336625,
+    "lon": 60.6687344,
+    "updated": "2026-12-04",
+    "products": [
+      "Кальмакс"
+    ]
+  },
+  {
+    "region": "Самарқанд",
+    "district": "Samarqand shahri",
+    "name": "Shams Dorixona №184",
+    "address": "Asrlar Sadosi ko'chasi",
+    "landmark": "\"Meral med\" klinika yonida",
+    "hours": "08:00–23:00",
+    "phone": "+998792000001",
+    "lat": 39.6135375,
+    "lon": 66.9641719,
+    "updated": "2026-12-04",
+    "products": [
+      "Кальмакс"
+    ]
+  },
+  {
+    "region": "Жиззах",
+    "district": "Zarbdor tumani",
+    "name": "Shams Dorixona №191",
+    "address": "Sayxun ko'chasi",
+    "landmark": "Poliklinika",
+    "hours": "08:00–23:00",
+    "phone": "+998792000001",
+    "lat": 40.0908375,
+    "lon": 68.1712969,
+    "updated": "2026-12-04",
+    "products": [
+      "Кальмакс"
+    ]
+  },
+  {
+    "region": "Хоразм",
+    "district": "Urganch shahri",
+    "name": "Shams Dorixona №159",
+    "address": "Xonqa ko'chasi",
+    "landmark": "Sharq bozor",
+    "hours": "08:00–23:00",
+    "phone": "+998792000001",
+    "lat": 41.5409375,
+    "lon": 60.6373906,
+    "updated": "2026-12-04",
+    "products": [
+      "Кальмакс",
+      "Синулор спрей"
+    ]
+  },
+  {
+    "region": "Наманган",
+    "district": "Namangan shahri",
+    "name": "Mashad Guzar Farm №1",
+    "address": "Guzar MFY, Guzar ko'chasi, 1",
+    "landmark": "\"Nihol\" to'yxona ro'parasida",
+    "hours": "07:00–23:00",
+    "phone": "+998913481444",
+    "lat": 41.023854,
+    "lon": 71.738313,
+    "updated": "2026-12-07",
+    "products": [
+      "Инубакт"
+    ]
+  },
+  {
+    "region": "Наманган",
+    "district": "Namangan shahri",
+    "name": "Mashad Guzar Farm",
+    "address": "Guzar MFY, Guzar ko'chasi, 19",
+    "landmark": "\"Shaffof\" klinika yonida",
+    "hours": "00:00–23:59",
+    "phone": "+998956785050",
+    "lat": 41.024172,
+    "lon": 71.739973,
+    "updated": "2026-12-07",
+    "products": [
+      "Инубакт",
+      "Дермисофт"
+    ]
+  },
+  {
+    "region": "Фарғона",
+    "district": "Quva tumani",
+    "name": "Etiborxon Farm",
+    "address": "Taxta ko'prik MFY, Chaman ko'chasi, 11",
+    "landmark": "Tez tibbiy yordam, Apteka 333",
+    "hours": "07:00–22:00",
+    "phone": "+998507147504",
+    "lat": 40.5233125,
+    "lon": 72.0823281,
+    "updated": "2026-12-07",
+    "products": [
+      "Инубакт",
+      "Аксоден"
+    ]
+  },
+  {
+    "region": "Фарғона",
+    "district": "O'zbekiston tumani",
+    "name": "Unimed Farm №1",
+    "address": "Konizar MFY, G'alaba ko'chasi, 34B",
+    "landmark": "Konizar shifoxona",
+    "hours": "08:00–23:00",
+    "phone": "+998917135020",
+    "lat": 40.373396,
+    "lon": 70.834576,
+    "updated": "2026-12-07",
+    "products": [
+      "Инубакт",
+      "Экстра спрей"
+    ]
+  },
+  {
+    "region": "Андижон",
+    "district": "Baliqchi tumani",
+    "name": "Rash Farm (Chinobod)",
+    "address": "Iftihor MFY, Oydin ko'chasi",
+    "landmark": "Chinobod tuman tez tibbiy yordam shifoxonasi yonida",
+    "hours": "08:00–22:00",
+    "phone": "+998332100303",
+    "lat": 40.8785625,
+    "lon": 71.9713281,
+    "updated": "2026-12-07",
+    "products": [
+      "Инубакт",
+      "Синулор спрей"
+    ]
+  },
+  {
+    "region": "Наманган",
+    "district": "Yangiqo'rg'on tumani",
+    "name": "Kristall Farm №2",
+    "address": "Vodiy MFY, Amir Temur ko'chasi, 201",
+    "landmark": "Kasalxona oldida",
+    "hours": "07:00–00:00",
+    "phone": "+998502701616",
+    "lat": 41.1931875,
+    "lon": 71.7290156,
+    "updated": "2026-12-07",
+    "products": [
+      "Инубакт",
+      "Натуралергин",
+      "Бондекс",
+      "Эларгин"
+    ]
+  },
+  {
+    "region": "Наманган",
+    "district": "Yangiqorg'on tumani",
+    "name": "Risliqoy Rayhona Farm",
+    "address": "Yuksalish MFY, Yuksalish ko'chasi, 3",
+    "landmark": "Shifoxona oldida",
+    "hours": "00:00–23:59",
+    "phone": "+998938102299",
+    "lat": 41.1935125,
+    "lon": 71.7298281,
+    "updated": "2026-12-07",
+    "products": [
+      "Инубакт",
+      "Бондекс",
+      "Эларгин",
+      "Цинк-Аксон"
+    ]
+  },
+  {
+    "region": "Хоразм",
+    "district": "Urganch shahri",
+    "name": "Bekzod Medical",
+    "address": "Mahtumquli ko'chasi, 88",
+    "landmark": "Viloyat bolalar shifoxonasi",
+    "hours": "08:30–22:00",
+    "phone": "+998919187008",
+    "lat": 41.5657625,
+    "lon": 60.6267656,
+    "updated": "2026-12-07",
+    "products": [
+      "Инубакт"
+    ]
+  },
+  {
+    "region": "Тошкент вилояти",
+    "district": "Bekobod shahri",
+    "name": "Lobar Farm",
+    "address": "O'zbekiston ko'chasi, 36",
+    "landmark": "Dehqon bozor, 11-12 mikr   pitak",
+    "hours": "08:00–18:00",
+    "phone": "+998991625088",
+    "lat": 40.2136875,
+    "lon": 69.2660625,
+    "updated": "2026-12-07",
+    "products": [
+      "Инубакт"
+    ]
+  },
+  {
+    "region": "Қашқадарё",
+    "district": "Mirishkor tumani",
+    "name": "Dorixona 111",
+    "address": "Shifokorlar ko'chasi, 44A",
+    "landmark": "Tuman tibbiyot birlashmasi yonida",
+    "hours": "08:00–23:59",
+    "phone": "+998919600303",
+    "lat": 38.854026,
+    "lon": 65.272588,
+    "updated": "2026-12-07",
+    "products": [
+      "Инубакт"
+    ]
+  },
+  {
+    "region": "Фарғона",
+    "district": "Beshariq shahri",
+    "name": "Arzon Apteka 1111 (Beshariq)",
+    "address": "Oltin vodiy ko‘chasi, 10 a",
+    "landmark": "\"Agrobank\" qarshisida",
+    "hours": "08:00–23:00",
+    "phone": "+998936660030",
+    "lat": 40.4368375,
+    "lon": 70.6108281,
+    "updated": "2026-12-07",
+    "products": [
+      "Инубакт",
+      "Бенок сироп",
+      "Ацидофлор",
+      "Аксоден",
+      "Экстра спрей"
+    ]
+  },
+  {
+    "region": "Навоий",
+    "district": "Xatirchi tumani",
+    "name": "Sardor-98",
+    "address": "Xo'jaqo'rg'on MFY, A. Po'latov massivi, Qo'njaktepa qishlog'i",
+    "landmark": "Xaritchi tuman Markaziy shifoxona",
+    "hours": "00:00–23:59",
+    "phone": "+998919866943",
+    "lat": 40.066969,
+    "lon": 65.999344,
+    "updated": "2026-12-07",
+    "products": [
+      "Инубакт",
+      "Лораген"
+    ]
+  },
+  {
+    "region": "Андижон",
+    "district": "Andijon shahri",
+    "name": "Shox Farm",
+    "address": "Y.Otabekov ko'chasi, 9B",
+    "landmark": "\"Med sanchast\" ko'chasi boshida",
+    "hours": "08:00–22:00",
+    "phone": "+998973183300",
+    "lat": 40.8105125,
+    "lon": 72.3244531,
+    "updated": "2026-12-07",
+    "products": [
+      "Инубакт",
+      "Бондекс",
+      "Цинк-Аксон"
+    ]
+  },
+  {
+    "region": "Андижон",
+    "district": "Andijon shahar",
+    "name": "Sarvar Med Pharm №1",
+    "address": "Bobur shoxko’chasi, 37",
+    "landmark": "\"Istanbul\" kafesi yonida",
+    "hours": "08:00–22:00",
+    "phone": "+998882801555",
+    "lat": 40.7594625,
+    "lon": 72.3532031,
+    "updated": "2026-12-07",
+    "products": [
+      "Инубакт"
+    ]
+  },
+  {
+    "region": "Андижон",
+    "district": "Andijon shahri",
+    "name": "Sarvar Med Pharm asosiy",
+    "address": "Temiryo'l torko'chasi, 3",
+    "landmark": "Katta osma ko'prik, bolalar shifoxonasi o'tgandan keyin",
+    "hours": "08:00–23:59",
+    "phone": "+998882701555",
+    "lat": 40.7743875,
+    "lon": 72.3616406,
+    "updated": "2026-12-07",
+    "products": [
+      "Инубакт"
+    ]
+  },
+  {
+    "region": "Андижон",
+    "district": "Andijon shahri",
+    "name": "Sarvar Med Pharm №3",
+    "address": "A. Fitrat koʻchasi, 201",
+    "landmark": "Chorguzar, Tesla binosi 1-qavatida",
+    "hours": "08:00–23:59",
+    "phone": "+998886201555",
+    "lat": 40.7772625,
+    "lon": 72.3499531,
+    "updated": "2026-12-07",
+    "products": [
+      "Инубакт"
+    ]
+  },
+  {
+    "region": "Андижон",
+    "district": "Andijon shahri",
+    "name": "Sarvar Med Pharm №7",
+    "address": "Qalandarxona MFY, Cho'lpon shoh ko'chasi, 37",
+    "landmark": "Soy maydon ko'cha qarshisida",
+    "hours": "08:00–23:59",
+    "phone": "+998887041555",
+    "lat": 40.7970875,
+    "lon": 72.3468594,
+    "updated": "2026-12-07",
+    "products": [
+      "Инубакт"
+    ]
+  },
+  {
+    "region": "Андижон",
+    "district": "Andijon shahri",
+    "name": "Sarvar Med Pharm №8",
+    "address": "Maorif MFY, Universitet ko'chasi, 1",
+    "landmark": "Katta osma ko'prik, Bolalar shifoxonasiga yetmasdan",
+    "hours": "08:00–23:59",
+    "phone": "+998878881555",
+    "lat": 40.7731875,
+    "lon": 72.3600156,
+    "updated": "2026-12-07",
+    "products": [
+      "Инубакт"
+    ]
+  },
+  {
+    "region": "Андижон",
+    "district": "Andijon shahri",
+    "name": "Sarvar Med Pharm №9",
+    "address": "Mashʼal MFY, Usmon Yusupov ko'chasi, 8A",
+    "landmark": "Boston 111 konechka",
+    "hours": "08:00–23:59",
+    "phone": "+998954551555",
+    "lat": 40.7688625,
+    "lon": 72.3815156,
+    "updated": "2026-12-07",
+    "products": [
+      "Инубакт"
+    ]
+  },
+  {
+    "region": "Андижон",
+    "district": "Andijon shahri",
+    "name": "Sarvar Med Pharm №10",
+    "address": "Bobur MFY, Bozor ko'chasi, 2",
+    "landmark": "Eski shahar hududi, Rassomochilik binosi 1-qavat",
+    "hours": "08:00–23:59",
+    "phone": "+998957171555",
+    "lat": 40.7855625,
+    "lon": 72.3467031,
+    "updated": "2026-12-07",
+    "products": [
+      "Инубакт"
+    ]
+  },
+  {
+    "region": "Самарқанд",
+    "district": "Pastdargom tumani",
+    "name": "Dia Med №2",
+    "address": "Eski Juma MFY, 1",
+    "landmark": "\"Dia med\" klinikasi",
+    "hours": "08:00–20:00",
+    "phone": "+998998868734",
+    "lat": 39.6970125,
+    "lon": 66.6760469,
+    "updated": "2026-12-07",
+    "products": [
+      "Инубакт"
+    ]
+  },
+  {
+    "region": "Фарғона",
+    "district": "Uchko‘prik tumani",
+    "name": "Shifo-B №1",
+    "address": "Sog‘lom avlod ko'chasi, 14",
+    "landmark": "Markaziy shifoxona qarshisida",
+    "hours": "00:00–23:59",
+    "phone": "+998999160393",
+    "lat": 40.5461625,
+    "lon": 71.0540781,
+    "updated": "2026-12-04",
+    "products": [
+      "Детрино",
+      "Аксоден"
+    ]
+  },
+  {
+    "region": "Жиззах",
+    "district": "Yangiobod tumani",
+    "name": "Yangiobod Bek Farm",
+    "address": "Yangiobod МFY, Mustaqillik ko'chasi, 5",
+    "landmark": "Musiqa maktabi  yonida",
+    "hours": "08:30–23:00",
+    "phone": "+998911885588",
+    "lat": 39.9131821914469,
+    "lon": 68.7786315690269,
+    "updated": "2026-12-07",
+    "products": [
+      "Детрино",
+      "Ацидофлор",
+      "Синулор спрей",
+      "Дермисофт"
+    ]
+  },
+  {
+    "region": "Жиззах",
+    "district": "Yangiobod tumani",
+    "name": "Yangiobod Bek Farm №1",
+    "address": "Gulobod ko'chasi, 5",
+    "landmark": "Do'stlik MFY",
+    "hours": "08:00–22:00",
+    "phone": "+998911885588",
+    "lat": 39.9088875,
+    "lon": 68.7726094,
+    "updated": "2026-12-07",
+    "products": [
+      "Детрино",
+      "Ацидофлор",
+      "Синулор спрей",
+      "Дермисофт"
+    ]
+  },
+  {
+    "region": "Хоразм",
+    "district": "Xiva shahri",
+    "name": "Cortex Pharm №1",
+    "address": "Gulshan-2 MFY, Ko'hna Xiva ko'chasi, 337",
+    "landmark": "Xiva shahar tibbiyot birlashmasi",
+    "hours": "00:00–23:59",
+    "phone": "+998556043370",
+    "lat": 41.38998,
+    "lon": 60.350012,
+    "updated": "2026-12-07",
+    "products": [
+      "Детрино",
+      "Натуралергин"
+    ]
+  },
+  {
+    "region": "Фарғона",
+    "district": "Quva tumani",
+    "name": "Kubbo Madaminbek Farm",
+    "address": "Pastki Xo'ja Xasan ko'chasi, 2A",
+    "landmark": "Yuqumli kasalliklar shifoxonasi",
+    "hours": "07:00–23:59",
+    "phone": "+998909020965",
+    "lat": 40.5593978,
+    "lon": 72.0403772,
+    "updated": "2026-12-07",
+    "products": [
+      "Гепаксон"
+    ]
+  },
+  {
+    "region": "Сурхондарё",
+    "district": "Sho'rchi tumani",
+    "name": "Med Extra Farm (Grand Farm Surxon №21)",
+    "address": "Bobotog' MFY, Amir Temur ko'chasi, 28A",
+    "landmark": "\"DMS\" klinikasi ro'parasida",
+    "hours": "08:00–22:00",
+    "phone": "+998977864009",
+    "lat": 38.01308,
+    "lon": 67.798358,
+    "updated": "2026-12-07",
+    "products": [
+      "Гелмаксон",
+      "Лораген"
+    ]
+  },
+  {
+    "region": "Сурхондарё",
+    "district": "Sho'rchi tumani",
+    "name": "Med Extra Farm (Grand Farm Surxon №23)",
+    "address": "Bobotog' MFY, Amir Temur ko'chasi",
+    "landmark": "\"DMS\" klinika yonida",
+    "hours": "08:00–22:00",
+    "phone": "+998977864009",
+    "lat": 38.0135854254051,
+    "lon": 67.7974418298859,
+    "updated": "2026-12-07",
+    "products": [
+      "Гелмаксон",
+      "Лораген"
+    ]
+  },
+  {
+    "region": "Қашқадарё",
+    "district": "Shahrisabz shahri",
+    "name": "O'ktam Nur",
+    "address": "Chilonzor ko‘chasi, 1b",
+    "landmark": "\"Makro\" supermarketi qarshisida",
+    "hours": "08:00–22:00",
+    "phone": "+998910127077",
+    "lat": 39.042742,
+    "lon": 66.824382,
+    "products": [
+      "Гелмаксон"
+    ]
+  },
+  {
+    "region": "Сурхондарё",
+    "district": "Uzun tumani",
+    "name": "Fatxulla-Shokirjon",
+    "address": "Yangikuch MFY, 7",
+    "landmark": "Tug'ruq kompleksi yonida",
+    "hours": "00:00–23:59",
+    "phone": "+998910757566",
+    "lat": 38.3714875,
+    "lon": 68.0240469,
+    "updated": "2026-12-07",
+    "products": [
+      "Галора сироп",
+      "Аксокарнил",
+      "Аксоден"
+    ]
+  },
+  {
+    "region": "Сурхондарё",
+    "district": "Denov tumani",
+    "name": "Bo'ston Med Farm №3",
+    "address": "Chag‘aniyon MFY, Madaniyat ko‘chasi, 13",
+    "landmark": "Tuman tibbiyot birlashmasi, 2-sonli bolalar bo‘limi darvozasi o‘ng tomoni",
+    "hours": "08:00–17:00",
+    "phone": "+998919702617",
+    "lat": 38.212267,
+    "lon": 67.915098,
+    "updated": "2026-12-04",
+    "products": [
+      "Галора сироп"
+    ]
+  },
+  {
+    "region": "Тошкент шаҳри",
+    "district": "Yunusobod  tuman 11-daha",
+    "name": "077 NP Group №2",
+    "address": "Axmad Donish ko'chasi, 8",
+    "landmark": "Axmad Donish kiyim bozori qarshisida, Turkiston metro bekatidan 300m",
+    "hours": "08:00–23:00",
+    "phone": "+998900295777",
+    "lat": 41.3703875,
+    "lon": 69.2932031,
+    "updated": "2026-12-07",
+    "products": [
+      "Бенок сироп"
+    ]
+  },
+  {
+    "region": "Тошкент шаҳри",
+    "district": "Yunusobod tumani",
+    "name": "077 NP Group",
+    "address": "Ahmad Donish ko'chasi, 11/52",
+    "landmark": "Axmad Donish kiyim bozori qarshisida, Yunsobod metro bekatidan 300m",
+    "hours": "08:00–23:00",
+    "phone": "+998900295777",
+    "lat": 41.3701875,
+    "lon": 69.2932969,
+    "updated": "2026-12-07",
+    "products": [
+      "Бенок сироп"
+    ]
+  },
+  {
+    "region": "Наманган",
+    "district": "Namangan shahri",
+    "name": "Asr Darmon Dori",
+    "address": "I. Karimov ko'chasi, 11",
+    "landmark": "Globus dorixonasi yonida",
+    "hours": "08:00–20:00",
+    "phone": "+998953034400",
+    "lat": 41.0067625,
+    "lon": 71.6401719,
+    "updated": "2026-12-05",
+    "products": [
+      "Ацидофлор"
+    ]
+  },
+  {
+    "region": "Фарғона",
+    "district": "Farg'ona tumani",
+    "name": "Pharma Well",
+    "address": "Bo'ston ko'chasi, 3",
+    "landmark": "\"Vuadil\" stomatologiya yonida",
+    "hours": "07:00–22:00",
+    "phone": "+998958730799",
+    "lat": 40.1700625,
+    "lon": 71.7291875,
+    "updated": "2026-12-03",
+    "products": [
+      "Ацидофлор"
+    ]
+  },
+  {
+    "region": "Навоий",
+    "district": "Navbahor tumani",
+    "name": "Shams Dorixona №55",
+    "address": "Qushqochdi MFY, Beshrabod qishlog'i",
+    "landmark": "Poliklinika",
+    "hours": "08:00–20:00",
+    "phone": "+998792000001",
+    "lat": 40.2250625,
+    "lon": 65.3000156,
+    "updated": "2026-12-04",
+    "products": [
+      "Ацидофлор",
+      "Синулор спрей"
+    ]
+  },
+  {
+    "region": "Қашқадарё",
+    "district": "Kitob tumani",
+    "name": "Binafsha MCHJ",
+    "address": "Katta Yo’l ko’chasi, 43/7",
+    "landmark": "Markaziy shifoxona yonida",
+    "hours": "08:00–20:00",
+    "phone": "+998914542246",
+    "lat": 39.1187625,
+    "lon": 66.8902969,
+    "updated": "2026-12-07",
+    "products": [
+      "Ацидофлор",
+      "Аксалор спрей"
+    ]
+  },
+  {
+    "region": "Навоий",
+    "district": "Karmana tumani",
+    "name": "Shams Dorixona №85",
+    "address": "Arg‘un MFY, I. Karimov ko‘chasi 34/4",
+    "landmark": "Shifoxona",
+    "hours": "08:00–22:00",
+    "phone": "+998792000001",
+    "lat": 40.1464101534314,
+    "lon": 65.3591446534729,
+    "updated": "2026-12-04",
+    "products": [
+      "Ацидофлор",
+      "Лораген"
+    ]
+  },
+  {
+    "region": "Самарқанд",
+    "district": "Paxtachi tumani",
+    "name": "Kamolovich FARM",
+    "address": "Yuqori Po'latchi Nayman mahallasi, Oriyat ko'chasi, 4",
+    "landmark": "Diydor to'yxonasini ro'parasida",
+    "hours": "08:00–22:00",
+    "phone": "+998998890940",
+    "lat": 39.9946375,
+    "lon": 65.7856094,
+    "updated": "2026-12-07",
+    "products": [
+      "Ацидофлор",
+      "Аксалор спрей"
+    ]
+  },
+  {
+    "region": "Навоий",
+    "district": "Nurota tumani",
+    "name": "Marhabo Farm 2022",
+    "address": "Ibn Sino MFY, U.Yusupov ko'chasi",
+    "landmark": "Markaziy shifoxona old tarafida",
+    "hours": "08:00–19:00",
+    "phone": "+998993610388",
+    "lat": 40.5562382,
+    "lon": 65.7007356,
+    "updated": "2026-12-07",
+    "products": [
+      "Ацидофлор"
+    ]
+  },
+  {
+    "region": "Қорақалпоғистон",
+    "district": "Nukus shahri",
+    "name": "Bios Farm",
+    "address": "Mateke Jumanazarov ko'chasi, 34",
+    "landmark": "Nukus shahar Mateke",
+    "hours": "08:00–18:00",
+    "phone": "+998913776000",
+    "lat": 42.474581,
+    "lon": 59.618929,
+    "updated": "2026-12-07",
+    "products": [
+      "Ацидофлор"
+    ]
+  },
+  {
+    "region": "Наманган",
+    "district": "Namangan shahri",
+    "name": "Progress Farm Servis",
+    "address": "Go'zal dahasi, Jaloliddin Manguberdi ko'chasi, 19",
+    "landmark": "Shoshilinch tez yordam shifoxonasi darvozasi yonida",
+    "hours": "06:00–23:59",
+    "phone": "+998902502000",
+    "lat": 41.0197125,
+    "lon": 71.6614844,
+    "updated": "2026-12-07",
+    "products": [
+      "Аксокарнил",
+      "Эларгин"
+    ]
+  },
+  {
+    "region": "Фарғона",
+    "district": "Qòshtepa tuman",
+    "name": "Afiya Dorixonasi Qo'shtepa №1",
+    "address": "Soxibkor kòchasi, 94",
+    "landmark": "Qòshtepa tumani tug'ruqxona ròparasi",
+    "hours": "00:00–23:59",
+    "phone": "+998958014545",
+    "lat": 40.4780375,
+    "lon": 71.6514531,
+    "updated": "2026-12-07",
+    "products": [
+      "Аксокарнил",
+      "Аксоден"
+    ]
+  },
+  {
+    "region": "Сурхондарё",
+    "district": "Qumqo'rg'on tumani",
+    "name": "Zaytun Med MT",
+    "address": "Yangi shahar MFY, Oydin ko'chasi, 4",
+    "landmark": "Xalq banki ro'parasida",
+    "hours": "08:00–20:00",
+    "phone": "+998999669905",
+    "lat": 37.837099,
+    "lon": 67.590537,
+    "updated": "2026-12-07",
+    "products": [
+      "Аксоден"
+    ]
+  },
+  {
+    "region": "Наманган",
+    "district": "Davlatobod tumani",
+    "name": "Mirzohid Farm Servis №1",
+    "address": "To'quvchi MFY, Diyonat ko'chasi, 7A",
+    "landmark": "tuman tug'ruqxonasi qarshisida",
+    "hours": "08:00–20:00",
+    "phone": "+998943803232",
+    "lat": 40.998992,
+    "lon": 71.590762,
+    "updated": "2026-12-03",
+    "products": [
+      "Аксоден"
+    ]
+  },
+  {
+    "region": "Фарғона",
+    "district": "Uchko'prik tumani",
+    "name": "Afruz Kelajak Farm №2",
+    "address": "O'qituvchilar ko'chasi, 23 a",
+    "landmark": "Uchko'prik tumani markaziy poliklinika qarshisida",
+    "hours": "07:00–21:00",
+    "phone": "+998507990999",
+    "lat": 40.5463625,
+    "lon": 71.0571094,
+    "updated": "2026-12-07",
+    "products": [
+      "Аксоден"
+    ]
+  },
+  {
+    "region": "Фарғона",
+    "district": "Uchko'prik tumani",
+    "name": "Retsept №1",
+    "address": "O'qituvchilar ko'chasi, 7",
+    "landmark": "Uchko'prik tuman Poliklinika yonida",
+    "hours": "07:00–20:00",
+    "phone": "+998905885454",
+    "lat": 40.5461625,
+    "lon": 71.0564844,
+    "updated": "2026-12-07",
+    "products": [
+      "Аксоден",
+      "Синулор спрей",
+      "Лораген",
+      "Дермисофт",
+      "Бондекс",
+      "Экстра спрей",
+      "Цинк-Аксон"
+    ]
+  },
+  {
+    "region": "Наманган",
+    "district": "Chortoq tumani",
+    "name": "Makro Remidies №4",
+    "address": "Namangan MFY, Namangan ko'chasi, 13",
+    "landmark": "\"Chortoq sahovat\" klinikasi yonida",
+    "hours": "07:00–22:00",
+    "phone": "+998992701816",
+    "lat": 41.075992,
+    "lon": 71.808182,
+    "updated": "2026-12-07",
+    "products": [
+      "Аксоден",
+      "Аксалор спрей"
+    ]
+  },
+  {
+    "region": "Фарғона",
+    "district": "Quva tumani",
+    "name": "Pharmex",
+    "address": "Tinchlik MFY, Yorqin ko'chasi, 123",
+    "landmark": "Quva tuman Moliya bo'limi yonida",
+    "hours": "08:00–22:00",
+    "phone": "+998907784070",
+    "lat": 40.5228875,
+    "lon": 72.0681719,
+    "updated": "2026-12-07",
+    "products": [
+      "Аксоден"
+    ]
+  },
+  {
+    "region": "Андижон",
+    "district": "Baliqchi tumani",
+    "name": "AAA Imron Pharm",
+    "address": "Omonariq MFY, Andijon ko'chasi, 3",
+    "landmark": "Non markazi qarshisida",
+    "hours": "08:00–20:00",
+    "phone": "+998990086970",
+    "lat": 40.8761875,
+    "lon": 71.9801719,
+    "updated": "2026-12-07",
+    "products": [
+      "Аксоден"
+    ]
+  },
+  {
+    "region": "Фарғона",
+    "district": "Farg'ona shahar",
+    "name": "Grand Pharm Fergana 4012 (Jidda Farm Asosiy)",
+    "address": "Al Farg'oniy ko‘chasi, 100/1",
+    "landmark": "\"Tantana\" mehmonxonasi qarshisida",
+    "hours": "00:00–23:59",
+    "phone": "+998943920300",
+    "lat": 40.3965875,
+    "lon": 71.7663594,
+    "updated": "2026-12-07",
+    "products": [
+      "Аксоден"
+    ]
+  },
+  {
+    "region": "Фарғона",
+    "district": "Quva tumani",
+    "name": "Bonu Xususiy Dorixona",
+    "address": "Qayqubbod ko‘chasi, 123/2",
+    "landmark": "Ona va bola shifoxonasi yonida",
+    "hours": "08:00–19:00",
+    "phone": "+998974179997",
+    "lat": 40.5230875,
+    "lon": 72.0683594,
+    "updated": "2026-12-07",
+    "products": [
+      "Аксоден"
+    ]
+  },
+  {
+    "region": "Фарғона",
+    "district": "Farg'ona shahri",
+    "name": "Grand Pharm Fergana №19",
+    "address": "Ibn Sino MFY, Yangi asr ko'chasi, 102",
+    "landmark": "Qirgili 3, Shifoxona yonida",
+    "hours": "08:00–22:00",
+    "phone": "+998959863003",
+    "lat": 40.42979,
+    "lon": 71.751712,
+    "updated": "2026-12-07",
+    "products": [
+      "Аксоден"
+    ]
+  },
+  {
+    "region": "Фарғона",
+    "district": "Beshariq tumani",
+    "name": "Grand Pharm Fergana №25 (Beshariq)",
+    "address": "Shodlikobod MFY, Sirdaryo ko'chasi, 701",
+    "landmark": "tez yordam ro'parasida",
+    "hours": "08:00–22:00",
+    "phone": "+998956733003",
+    "lat": 40.4407125,
+    "lon": 70.5844531,
+    "updated": "2026-12-07",
+    "products": [
+      "Аксоден"
+    ]
+  },
+  {
+    "region": "Фарғона",
+    "district": "O‘zbekiston tumani",
+    "name": "Grand Pharm Fergana №33 (Yaypan Nursux)",
+    "address": "Ziyo Nursux MFY, Quvali koʼl ko‘chasi, 26",
+    "landmark": "Yaypan Nursux",
+    "hours": "08:00–22:00",
+    "phone": "+998992413003",
+    "lat": 40.3685375,
+    "lon": 70.7656094,
+    "updated": "2026-12-07",
+    "products": [
+      "Аксоден"
+    ]
+  },
+  {
+    "region": "Фарғона",
+    "district": "Farg'ona shahri",
+    "name": "Aybolit dorixonasi",
+    "address": "Kirgili dahasi, O'zbekiston ko'chasi, 13/29",
+    "landmark": "Farg'ona shahar tibbiyot birlashmasi (FNQZ) shifoxonasi to'g'risida",
+    "hours": "00:00–23:59",
+    "phone": "+998948606566",
+    "lat": 40.4399375,
+    "lon": 71.7639375,
+    "updated": "2026-12-07",
+    "products": [
+      "Аксоден"
+    ]
+  },
+  {
+    "region": "Фарғона",
+    "district": "Farg'ona shahri",
+    "name": "Grand Pharm Fergana №2",
+    "address": "Sharof Rashidov MFY, Sohibqiron Temur ko'chasi, 61",
+    "landmark": "\"Shox\" kafe",
+    "hours": "08:00–22:00",
+    "phone": "+998958523003",
+    "lat": 40.375889,
+    "lon": 71.782456,
+    "updated": "2026-12-07",
+    "products": [
+      "Аксоден"
+    ]
+  },
+  {
+    "region": "Фарғона",
+    "district": "Quva tumani",
+    "name": "Grand Pharm Fergana №39 (Quva)",
+    "address": "Baynalminal MFY, Qo‘shkechik ko'chasi, 23",
+    "landmark": "Quva Qo'shkechik masjidi ro'parasida",
+    "hours": "08:00–17:00",
+    "phone": "+998703243003",
+    "lat": 40.5195875,
+    "lon": 72.0402656,
+    "updated": "2026-12-07",
+    "products": [
+      "Аксоден"
+    ]
+  },
+  {
+    "region": "Фарғона",
+    "district": "Farg'ona shahri",
+    "name": "Grand Pharm Fergana №30 (Экстренный 2)",
+    "address": "Maʼrifat MFY, Yuksalish ko'chasi, 87B",
+    "landmark": "shahar tez tibbiy yordam ro'parasida",
+    "hours": "08:00–22:00",
+    "phone": "+998997863003",
+    "lat": 40.3826125,
+    "lon": 71.7942969,
+    "updated": "2026-12-07",
+    "products": [
+      "Аксоден"
+    ]
+  },
+  {
+    "region": "Фарғона",
+    "district": "Farg‘ona shahri",
+    "name": "Grand Pharm Fergana №42 (Farg'ona Tezyordam)",
+    "address": "Ma'rifat MFY, Quvasoy ko'chasi, 104A",
+    "landmark": "Shoshilinch tez tibbiy yordam",
+    "hours": "08:00–22:00",
+    "phone": "+998994123003",
+    "lat": 40.3831875,
+    "lon": 71.7945469,
+    "updated": "2026-12-07",
+    "products": [
+      "Аксоден"
+    ]
+  },
+  {
+    "region": "Фарғона",
+    "district": "Farg‘ona shahri",
+    "name": "Grand Pharm Fergana №28 (Kirgili tug'ruqxona)",
+    "address": "Hamkorlik MFY, Qirlola ko‘chasi, 2V",
+    "landmark": "Kirgili tug'ruqxonasi yonida",
+    "hours": "08:00–22:00",
+    "phone": "+998994413003",
+    "lat": 40.4398375,
+    "lon": 71.7627969,
+    "updated": "2026-12-07",
+    "products": [
+      "Аксоден"
+    ]
+  },
+  {
+    "region": "Фарғона",
+    "district": "Farg‘ona shahri",
+    "name": "Grand Pharm Fergana №23 (Qirguli FNQIZ)",
+    "address": "Hamkorlik MFY, Marg‘ilon ko'chasi, 66A",
+    "landmark": "Kirgili FNPZ shifoxonasi oldida",
+    "hours": "08:00–22:00",
+    "phone": "+998772543003",
+    "lat": 40.4383375,
+    "lon": 71.7651406,
+    "updated": "2026-12-07",
+    "products": [
+      "Аксоден"
+    ]
+  },
+  {
+    "region": "Фарғона",
+    "district": "Uchko‘prik tumani",
+    "name": "Grand Pharm Fergana №31",
+    "address": "Uchko‘prik MFY, Navro‘z shox ko'chasi, 109A",
+    "landmark": "\"Asmo\" supermarket",
+    "hours": "08:00–22:00",
+    "phone": "+998996543003",
+    "lat": 40.5444875,
+    "lon": 71.0563281,
+    "updated": "2026-12-07",
+    "products": [
+      "Аксоден"
+    ]
+  },
+  {
+    "region": "Фарғона",
+    "district": "Qo‘qon shahri",
+    "name": "Grand Pharm Fergana №32 (Qo'qon tez yordam)",
+    "address": "Yangiobod MFY, A.T.Xo'qandiy dahasi, 132I",
+    "landmark": "shahar shoshilinch yordam ichida",
+    "hours": "08:00–22:00",
+    "phone": "+998951633003",
+    "lat": 40.5518375,
+    "lon": 70.9310469,
+    "updated": "2026-12-07",
+    "products": [
+      "Аксоден"
+    ]
+  },
+  {
+    "region": "Фарғона",
+    "district": "Quva tumani",
+    "name": "Grand Pharm Fergana №40 (Quva Markaziy Shifoxona)",
+    "address": "Taxtakoʻprik MFY, Chaman ko'chasi, 9A/9A",
+    "landmark": "Quva Markaziy shifoxonasi oldida",
+    "hours": "08:00–22:00",
+    "phone": "+998992843003",
+    "lat": 40.5233125,
+    "lon": 72.0822031,
+    "updated": "2026-12-07",
+    "products": [
+      "Аксоден"
+    ]
+  },
+  {
+    "region": "Фарғона",
+    "district": "Uchko'prik tumani",
+    "name": "Омадбек",
+    "address": "Soglom avlod ko‘chasi, 17",
+    "landmark": "Мarkaziy shifoxona yonida",
+    "hours": "00:00–23:59",
+    "phone": "+998917821968",
+    "lat": 40.5463875,
+    "lon": 71.0542031,
+    "updated": "2026-12-07",
+    "products": [
+      "Аксоден"
+    ]
+  },
+  {
+    "region": "Фарғона",
+    "district": "Fargʻona shahri",
+    "name": "GARANT FARM",
+    "address": "O‘zbekiston ko‘chasi, 13/3",
+    "landmark": "Kirgili tug‘ruqxona yonida",
+    "hours": "08:00–21:59",
+    "phone": "+998887605080",
+    "lat": 40.439857,
+    "lon": 71.763977,
+    "updated": "2026-12-07",
+    "products": [
+      "Аксоден"
+    ]
+  },
+  {
+    "region": "Фарғона",
+    "district": "Fargona shahri",
+    "name": "Afiya Dorixonasi Qirguli №2",
+    "address": "Kirgili dahasi, O'zbekiston ko'chasi, 13/2",
+    "landmark": "Kirgili tug'ruqxona ròparasi",
+    "hours": "08:00–23:59",
+    "phone": "+998954014545",
+    "lat": 40.4396375,
+    "lon": 71.7641406,
+    "updated": "2026-12-07",
+    "products": [
+      "Аксоден"
+    ]
+  },
+  {
+    "region": "Фарғона",
+    "district": "Farg‘ona shahar",
+    "name": "Малхам Xусусий Дорихонаси",
+    "address": "Alisher Navoiy ko‘chasi, 56/17",
+    "landmark": "\"Begim\" magazini ro'parasida",
+    "hours": "08:00–22:00",
+    "phone": "+998732261011",
+    "lat": 40.371394,
+    "lon": 71.783781,
+    "updated": "2026-12-07",
+    "products": [
+      "Аксоден"
+    ]
+  },
+  {
+    "region": "Фарғона",
+    "district": "Farg'ona shahri",
+    "name": "Зелёная Аптека №5",
+    "address": "Bozorboshi ko'chasi, 1",
+    "landmark": "Farg'ona shahar Markaziy bozori hududida quva pitak inom shashlik ruparasi",
+    "hours": "08:00–19:00",
+    "phone": "+998916511090",
+    "lat": 40.3915625,
+    "lon": 71.7909375,
+    "updated": "2026-12-07",
+    "products": [
+      "Аксоден",
+      "Синулор спрей"
+    ]
+  },
+  {
+    "region": "Фарғона",
+    "district": "Farg'ona shahri",
+    "name": "Зелёная Аптека №7",
+    "address": "Abdulla Qodiriy ko'chasi, 12/3",
+    "landmark": "Eski 25-ATS ro'parasida",
+    "hours": "08:00–22:00",
+    "phone": "+998915031090",
+    "lat": 40.3560625,
+    "lon": 71.8449844,
+    "updated": "2026-12-07",
+    "products": [
+      "Аксоден",
+      "Синулор спрей"
+    ]
+  },
+  {
+    "region": "Фарғона",
+    "district": "Toshloq tumani",
+    "name": "Safo Best Medical Pharm",
+    "address": "Shodlik MFY, Bobur Mirzo ko'chasi, 26A",
+    "landmark": "markaziy oilaviy poliklinika yonida",
+    "hours": "08:00–23:59",
+    "phone": "+998773887678",
+    "lat": 40.4884625,
+    "lon": 71.7580156,
+    "updated": "2026-12-07",
+    "products": [
+      "Аксоден"
+    ]
+  },
+  {
+    "region": "Андижон",
+    "district": "Andijon shahri",
+    "name": "Grand Pharm Andijon (60063) Eski shahar",
+    "address": "Bobur MFY, Abdurauf Fitrat ko'chasi, 236/2",
+    "landmark": "Bobur ko'chasi",
+    "hours": "08:00–22:00",
+    "phone": "+998952040303",
+    "lat": 40.7851375,
+    "lon": 72.3471719,
+    "updated": "2026-12-07",
+    "products": [
+      "Аксоден",
+      "Синулор спрей",
+      "Экстра спрей"
+    ]
+  },
+  {
+    "region": "Наманган",
+    "district": "Davlatobod tumani",
+    "name": "Mirzohid Farm Servis",
+    "address": "To'qo'vchi MFY, Shifokorlar ko'chasi, 4",
+    "landmark": "1-shahar shifoxonasi darvozasi qarshisida",
+    "hours": "08:00–20:00",
+    "phone": "+998936770520",
+    "lat": 40.9994,
+    "lon": 71.588781,
+    "updated": "2026-12-05",
+    "products": [
+      "Аксоден",
+      "Экстра спрей"
+    ]
+  },
+  {
+    "region": "Фарғона",
+    "district": "Farg‘ona shahri",
+    "name": "Oilaviy Dorixona № 6 (Давр)",
+    "address": "Kirgili dahasi, Marg‘ilon ko‘chasi, 50",
+    "landmark": "Drujba svetоfor va Davr oshxona oldida",
+    "hours": "08:00–23:00",
+    "phone": "+998908480033",
+    "lat": 40.441033,
+    "lon": 71.766302,
+    "updated": "2026-12-07",
+    "products": [
+      "Аксоден"
+    ]
+  },
+  {
+    "region": "Фарғона",
+    "district": "Qo‘qon shahri",
+    "name": "Mumiyo Dorixonalar Tarmog‘i",
+    "address": "Abu Toyib Ho‘qandiy ko‘chasi, 155/3A",
+    "landmark": "Shoshilinch Tez tibbiy hizmat yonida",
+    "hours": "08:30–23:00",
+    "phone": "+998910774422",
+    "lat": 40.5500375,
+    "lon": 70.9285469,
+    "updated": "2026-12-07",
+    "products": [
+      "Аксоден"
+    ]
+  },
+  {
+    "region": "Фарғона",
+    "district": "Toshloq tumani",
+    "name": "Komiljon Farm Pharmacy",
+    "address": "Zarkent MFY, Navoiy ko'chasi, 120",
+    "landmark": "Kollej yonida",
+    "hours": "06:00–18:00",
+    "phone": "+998906326364",
+    "lat": 40.499906,
+    "lon": 71.8276524024468,
+    "updated": "2026-12-07",
+    "products": [
+      "Аксоден"
+    ]
+  },
+  {
+    "region": "Фарғона",
+    "district": "Toshloq tumani",
+    "name": "Oilaviy Pharm №5",
+    "address": "Zarkent MFY, Alisher Navoiy ko'chasi, 52",
+    "landmark": "\"Zarkent tabaka\" kafesi ro'parasida",
+    "hours": "08:00–23:00",
+    "phone": "+998991234567",
+    "lat": 40.500463,
+    "lon": 71.83544,
+    "updated": "2026-12-07",
+    "products": [
+      "Аксоден"
+    ]
+  },
+  {
+    "region": "Андижон",
+    "district": "Ulug'nor tumani",
+    "name": "Grand Pharm (Ulug'nor 60015)",
+    "address": "Bobur MFY, Shifokorlar ko'chasi, 2",
+    "landmark": "Tuman markaziy shifoxonasi",
+    "hours": "08:00–22:00",
+    "phone": "+998958450003",
+    "lat": 40.7484875,
+    "lon": 71.7067969,
+    "updated": "2026-12-07",
+    "products": [
+      "Аксоден"
+    ]
+  },
+  {
+    "region": "Андижон",
+    "district": "Andijon shahri",
+    "name": "Grand Pharm Andijon (60045 80m)",
+    "address": "Shodlik MFY, S.Zunnunova ko'chasi, 4",
+    "landmark": "\"Nursaroy\" to'yxonasi qarshisida",
+    "hours": "08:00–22:00",
+    "phone": "+998955210003",
+    "lat": 40.7728625,
+    "lon": 72.3207031,
+    "updated": "2026-12-07",
+    "products": [
+      "Аксоден",
+      "Экстра спрей"
+    ]
+  },
+  {
+    "region": "Андижон",
+    "district": "Jalaquduq tumani",
+    "name": "Grand Pharm Andijon (60066) Jalaquduq Paxtakor",
+    "address": "Kapa MFY, Kapa ko'chasi, 73",
+    "landmark": "Paxtakorda",
+    "hours": "08:00–22:00",
+    "phone": "+998952040303",
+    "lat": 40.7096625,
+    "lon": 72.5602344,
+    "updated": "2026-12-07",
+    "products": [
+      "Аксоден",
+      "Аксалор спрей"
+    ]
+  },
+  {
+    "region": "Андижон",
+    "district": "Buloqboshi tumani",
+    "name": "Grand Pharm Andijon (60065) Buloqboshi 1",
+    "address": "M.Ismoiliy MFY, Mirzakalon Ismoiliy ko'chasi, 41",
+    "landmark": "Buloqboshi markazida",
+    "hours": "08:00–22:00",
+    "phone": "+998952040303",
+    "lat": 40.6263375,
+    "lon": 72.4998281,
+    "updated": "2026-12-07",
+    "products": [
+      "Аксоден"
+    ]
+  },
+  {
+    "region": "Фарғона",
+    "district": "Marg‘ilon shahri",
+    "name": "Esen Dorixonasi №4",
+    "address": "Xo'ja Forso MFY, Alisher Navoiy ko'chasi 249B",
+    "landmark": "10-maktab ko'chasi boshida",
+    "hours": "08:00–23:00",
+    "phone": "+998918810303",
+    "lat": 40.4843125,
+    "lon": 71.7288906,
+    "updated": "2026-12-07",
+    "products": [
+      "Аксоден"
+    ]
+  },
+  {
+    "region": "Фарғона",
+    "district": "Farg‘ona shahri",
+    "name": "Oilaviy Dorixona № 7 (Flagman)",
+    "address": "Mustaqillik ko‘chasi, 15",
+    "landmark": "Muhayyoda, Flagman to‘g‘risida",
+    "hours": "08:00–23:00",
+    "phone": "+998905820033",
+    "lat": 40.378881,
+    "lon": 71.776622,
+    "updated": "2026-12-07",
+    "products": [
+      "Аксоден"
+    ]
+  },
+  {
+    "region": "Фарғона",
+    "district": "Farg'ona shahri",
+    "name": "Ray Gras Fergana",
+    "address": "Marg'ilon ko'chasi, 60 AB",
+    "landmark": "\"Ishonch\" klinikasi va \"Kirgili\" tug'ruqxonasi yonida",
+    "hours": "08:00–22:00",
+    "phone": "+998882760710",
+    "lat": 40.4389375,
+    "lon": 71.7649375,
+    "updated": "2026-12-07",
+    "products": [
+      "Аксоден"
+    ]
+  },
+  {
+    "region": "Фарғона",
+    "district": "Marg'ilon shahri",
+    "name": "Esen Dorixonasi №3",
+    "address": "Burhoniddin Marg'iloniy ko'chasi, 146/51",
+    "landmark": "Sport kompleksi ro'parasida",
+    "hours": "08:00–23:00",
+    "phone": "+998978200303",
+    "lat": 40.4772625,
+    "lon": 71.7284531,
+    "updated": "2026-12-07",
+    "products": [
+      "Аксоден"
+    ]
+  },
+  {
+    "region": "Фарғона",
+    "district": "Farg'ona shahri",
+    "name": "Damira Pharm",
+    "address": "Guliston MFY, Guliston ko'chasi, 11B",
+    "landmark": "Farg'ona onkologiya dispanseri yonida",
+    "hours": "08:00–17:00",
+    "phone": "+998975577787",
+    "lat": 40.3543625,
+    "lon": 71.8305469,
+    "updated": "2026-12-07",
+    "products": [
+      "Аксоден"
+    ]
+  },
+  {
+    "region": "Фарғона",
+    "district": "Marg‘ilon shahri",
+    "name": "Esen Dorixonasi №2",
+    "address": "B.Marg‘iloniy ko‘chasi, 388А",
+    "landmark": "Hamkorbank yonida",
+    "hours": "08:00–23:00",
+    "phone": "+998976620002",
+    "lat": 40.474526,
+    "lon": 71.710193,
+    "updated": "2026-12-07",
+    "products": [
+      "Аксоден"
+    ]
+  },
+  {
+    "region": "Фарғона",
+    "district": "Farg'ona shahri",
+    "name": "Ray Gras Fergana №2",
+    "address": "Qirgili dahasi, Marg'ilon ko'chasi, 60/20",
+    "landmark": "\"Ishonch\" klinikasi yonida",
+    "hours": "08:00–20:00",
+    "phone": "+998882760710",
+    "lat": 40.4389375,
+    "lon": 71.7646875,
+    "updated": "2026-12-07",
+    "products": [
+      "Аксоден"
+    ]
+  },
+  {
+    "region": "Фарғона",
+    "district": "Farg'ona shahri",
+    "name": "Esen Dorixonasi №5",
+    "address": "Farg'ona MFY, E'tiqod ko'chasi, 7",
+    "landmark": "\"MDM\" klinika qarshisida",
+    "hours": "08:00–23:00",
+    "phone": "+998913960003",
+    "lat": 40.3822875,
+    "lon": 71.7975781,
+    "updated": "2026-12-07",
+    "products": [
+      "Аксоден"
+    ]
+  },
+  {
+    "region": "Фарғона",
+    "district": "Farg'ona shahri",
+    "name": "Annur Pharm",
+    "address": "Qo'qon ko'chasi, 60",
+    "landmark": "Shirotka",
+    "hours": "08:00–21:00",
+    "phone": "+998982761919",
+    "lat": 40.4326397,
+    "lon": 71.7674743,
+    "updated": "2026-12-07",
+    "products": [
+      "Аксоден"
+    ]
+  },
+  {
+    "region": "Фарғона",
+    "district": "Quva tumani",
+    "name": "Oilaviy Pharm №16",
+    "address": "Qaqir MFY, Begat ko'chasi, 424",
+    "landmark": "Begat go'sh markazi",
+    "hours": "08:00–23:00",
+    "phone": "+998914890033",
+    "lat": 40.4996125,
+    "lon": 72.0359219,
+    "updated": "2026-12-07",
+    "products": [
+      "Аксоден"
+    ]
+  },
+  {
+    "region": "Фарғона",
+    "district": "Qoʻshtepa tumani",
+    "name": "Edem Shifo",
+    "address": "Burhoniddin Margʻiloniy ko‘chasi, 48",
+    "landmark": "Qum-Tepa bozor yonida",
+    "hours": "08:00–20:00",
+    "phone": "+998956767080",
+    "lat": 40.4538625,
+    "lon": 71.6631094,
+    "updated": "2026-12-07",
+    "products": [
+      "Аксоден",
+      "Синулор спрей"
+    ]
+  },
+  {
+    "region": "Фарғона",
+    "district": "Quva tumani",
+    "name": "Pharm Market Groups №8",
+    "address": "Goʻzal MFY, Qayqubbod koʻchasi, 103",
+    "landmark": "Go'zaloy MFY",
+    "hours": "08:00–22:00",
+    "phone": "+998332100303",
+    "lat": 40.54458,
+    "lon": 72.067227,
+    "updated": "2026-12-07",
+    "products": [
+      "Аксоден"
+    ]
+  },
+  {
+    "region": "Андижон",
+    "district": "Shahrixon tumani",
+    "name": "Tabobat Farm Luks №2",
+    "address": "Qumtepa MFY, Qumtepa ko'chasi",
+    "landmark": "2-tugʻruq kompleksi yonida",
+    "hours": "08:00–22:00",
+    "phone": "+998911757756",
+    "lat": 40.6833125,
+    "lon": 72.0653125,
+    "updated": "2026-12-07",
+    "products": [
+      "Аксоден"
+    ]
+  },
+  {
+    "region": "Сурхондарё",
+    "district": "Denov tumani",
+    "name": "Med Extra Farm (Grand Farm Surxon №15)",
+    "address": "Vodiy MFY, Shifokorlar ko'chasi, 26B",
+    "landmark": "Ulyanov shifoxonasi asosiy eshigi yonida",
+    "hours": "08:00–20:00",
+    "phone": "+998977851594",
+    "lat": 38.319925,
+    "lon": 67.901238,
+    "updated": "2026-12-07",
+    "products": [
+      "Аксоден"
+    ]
+  },
+  {
+    "region": "Қорақалпоғистон",
+    "district": "Nukus shahri",
+    "name": "Shan'araq dorixonasi №4",
+    "address": "I.Yusupov ko'chasi, 50/1",
+    "landmark": "Shoshilinch tez yordam shifoxonasi",
+    "hours": "09:00–18:00",
+    "phone": "+998913776000",
+    "lat": 42.469784,
+    "lon": 59.621087,
+    "updated": "2026-12-07",
+    "products": [
+      "Аксоден"
+    ]
+  },
+  {
+    "region": "Қорақалпоғистон",
+    "district": "Qo'ng'irot tumani",
+    "name": "Ozodalik NJN (Bolalar Poliklinikasi)",
+    "address": "Qo'ng'irot MFY, Joldasbay Sayimbetov ko'chasi, 22",
+    "landmark": "Bolalar poliklinikasi",
+    "hours": "09:00–18:00",
+    "phone": "+998958732898",
+    "lat": 43.046835,
+    "lon": 58.838789,
+    "updated": "2026-12-07",
+    "products": [
+      "Аксоден"
+    ]
+  },
+  {
+    "region": "Қорақалпоғистон",
+    "district": "Qo'ng'irot tumani",
+    "name": "Ozodalik NJN",
+    "address": "Beshqal'a MFY, Beruniy ko'chasi, 67",
+    "landmark": "Shahar shifoxonasi",
+    "hours": "00:00–23:59",
+    "phone": "+998958732898",
+    "lat": 43.04906,
+    "lon": 58.84577,
+    "updated": "2026-12-07",
+    "products": [
+      "Аксоден"
+    ]
+  },
+  {
+    "region": "Сурхондарё",
+    "district": "Denov tumani",
+    "name": "Aybolit Farm",
+    "address": "Vodiy MFY, Shifokorlar ko'chasi, 28",
+    "landmark": "Tuman tibbiyot birlashmasi yonida (Ulyanov)",
+    "hours": "08:00–20:00",
+    "phone": "+998992477175",
+    "lat": 38.319419,
+    "lon": 67.904114,
+    "updated": "2026-12-07",
+    "products": [
+      "Аксоден"
+    ]
+  },
+  {
+    "region": "Қорақалпоғистон",
+    "district": "Nukus shahri",
+    "name": "KTXF Nukus Fene Farm",
+    "address": "Nayman ko'chasi, 8",
+    "landmark": "Respublika tug'ruqxonasi",
+    "hours": "00:00–23:59",
+    "phone": "+998912551786",
+    "lat": 42.4555062,
+    "lon": 59.586149,
+    "updated": "2026-12-07",
+    "products": [
+      "Аксоден"
+    ]
+  },
+  {
+    "region": "Жиззах",
+    "district": "Jizzax shahri",
+    "name": "Grandifilora №2",
+    "address": "Yoshlik MFY, Qaliya ko'chasi, 72",
+    "landmark": "Viloyat tug'ruqxonasi ro'parasida, mikrotuman",
+    "hours": "00:00–23:59",
+    "phone": "+998902291706",
+    "lat": 40.114966,
+    "lon": 67.865544,
+    "updated": "2026-12-07",
+    "products": [
+      "Аксоден",
+      "Синулор спрей"
+    ]
+  },
+  {
+    "region": "Жиззах",
+    "district": "Jizzax shahri",
+    "name": "Grandifilora №2A",
+    "address": "Yoshlik MFY, Qaliya ko'chasi, 72",
+    "landmark": "viloyat tug'ruqxonasi ro'parasida, mikrotuman",
+    "hours": "00:00–23:59",
+    "phone": "+998938543924",
+    "lat": 40.114964,
+    "lon": 67.865547,
+    "updated": "2026-12-07",
+    "products": [
+      "Аксоден"
+    ]
+  },
+  {
+    "region": "Жиззах",
+    "district": "Jizzax shahri",
+    "name": "Grandiflora Farm №5",
+    "address": "Oqqo'rg'on MFY, Nonvoylar ko'chasi, 102A",
+    "landmark": "Jizzax viloyat tibbiyot klasteri, Ko'z shifoxonasi ro'parasida",
+    "hours": "08:00–23:59",
+    "phone": "+998990781133",
+    "lat": 40.15448,
+    "lon": 67.83656,
+    "updated": "2026-12-07",
+    "products": [
+      "Аксоден"
+    ]
+  },
+  {
+    "region": "Самарқанд",
+    "district": "Urgut tumani",
+    "name": "Bahrin Farm Asosiy",
+    "address": "Bahrin MFY, 6",
+    "landmark": "38-poliklinika",
+    "hours": "00:00–23:59",
+    "phone": "+998995588078",
+    "lat": 39.459195,
+    "lon": 67.040616,
+    "updated": "2026-12-07",
+    "products": [
+      "Синулор спрей"
+    ]
+  },
+  {
+    "region": "Наманган",
+    "district": "Chust tumani",
+    "name": "Sherxan LTD №2",
+    "address": "Pansada MFY, Sofizoda ko’chasi, 307",
+    "landmark": "\"Go’sht\" tunel yonida",
+    "hours": "08:00–22:00",
+    "phone": "+998948860220",
+    "lat": 40.997747,
+    "lon": 71.227532,
+    "updated": "2026-12-07",
+    "products": [
+      "Синулор спрей"
+    ]
+  },
+  {
+    "region": "Фарғона",
+    "district": "Farg'ona shahri",
+    "name": "Akmal Farm №5",
+    "address": "Navro’z MFY, B. Marg’inoniy ko'chasi, 1",
+    "landmark": "CAMU universiteti ro’parasida (UzSalaman)",
+    "hours": "00:00–23:59",
+    "phone": "+998558070088",
+    "lat": 40.3884375,
+    "lon": 71.7678906,
+    "updated": "2026-12-04",
+    "products": [
+      "Синулор спрей"
+    ]
+  },
+  {
+    "region": "Навоий",
+    "district": "Uchquduq tumani",
+    "name": "Xayotjon №1",
+    "address": "O‘zbekiston ko‘chasi, 5A",
+    "landmark": "Shifoxona ichida",
+    "hours": "08:00–22:00",
+    "phone": "+998795933043",
+    "lat": 42.1543375,
+    "lon": 63.5631719,
+    "updated": "2026-12-07",
+    "products": [
+      "Синулор спрей"
+    ]
+  },
+  {
+    "region": "Андижон",
+    "district": "Jalaquduq tumani",
+    "name": "Grand Pharm (Jalaquduq 60010)",
+    "address": "Namuna MFY, O‘zbekiston ko'chasi, 2",
+    "landmark": "Jalaquduq poliklinikasi",
+    "hours": "08:00–22:00",
+    "phone": "+998771760003",
+    "lat": 40.7141625,
+    "lon": 72.6384219,
+    "updated": "2026-12-07",
+    "products": [
+      "Синулор спрей",
+      "Аксалор спрей"
+    ]
+  },
+  {
+    "region": "Самарқанд",
+    "district": "Qo'shrabot tumani",
+    "name": "Salomatlik Sayxun Servis",
+    "address": "Mustaqillik MFY, Mustaqillik ko'chasi, 117",
+    "landmark": "Poliklinika yonida",
+    "hours": "08:00–19:00",
+    "phone": "+998946320477",
+    "lat": 40.244135,
+    "lon": 66.650743,
+    "updated": "2026-12-07",
+    "products": [
+      "Синулор спрей"
+    ]
+  },
+  {
+    "region": "Самарқанд",
+    "district": "Qo'shrabot tumani",
+    "name": "Zulfiya Ona Farm Biznes",
+    "address": "Zarafshon ko'chasi, 1B",
+    "landmark": "TTB yuqumli kasalliklar bo'limi yonida",
+    "hours": "00:00–23:59",
+    "phone": "+998946912838",
+    "lat": 40.2555125,
+    "lon": 66.6385156,
+    "updated": "2026-12-07",
+    "products": [
+      "Синулор спрей"
+    ]
+  },
+  {
+    "region": "Фарғона",
+    "district": "Oltiariq tumani",
+    "name": "Family Medline",
+    "address": "Fayziobod qishlog'i, Fayziobod ko'chasi, 121",
+    "landmark": "Bolalar sihatgohi oldida",
+    "hours": "00:00–23:59",
+    "phone": "+998949253303",
+    "lat": 40.4130125,
+    "lon": 71.6111094,
+    "updated": "2026-12-07",
+    "products": [
+      "Синулор спрей"
+    ]
+  },
+  {
+    "region": "Самарқанд",
+    "district": "Qo'shrabot tumani",
+    "name": "Zulfiya Ona Farm Biznes №3",
+    "address": "Buloqboshi MFY, Buloqboshi qishlog'i, 8",
+    "landmark": "tuman markaziy shifoxonasi",
+    "hours": "08:00–20:00",
+    "phone": "+998946912838",
+    "lat": 40.255109,
+    "lon": 66.639191,
+    "updated": "2026-12-07",
+    "products": [
+      "Синулор спрей"
+    ]
+  },
+  {
+    "region": "Фарғона",
+    "district": "Farg'ona tumani",
+    "name": "Farm Ixlos",
+    "address": "Chimyon MFY, Mustaqillik ko'chasi, 1A",
+    "landmark": "Chimyon poliklinika yonida",
+    "hours": "08:00–22:00",
+    "phone": "+998703474248",
+    "lat": 40.2549375,
+    "lon": 71.5726875,
+    "updated": "2026-12-07",
+    "products": [
+      "Синулор спрей"
+    ]
+  },
+  {
+    "region": "Наманган",
+    "district": "Uychu tumani",
+    "name": "Mahliyo Farm",
+    "address": "O'n hayot MFY, 57",
+    "landmark": "3- maktab",
+    "hours": "08:00–22:00",
+    "phone": "+998942743232",
+    "lat": 41.0160125,
+    "lon": 71.7622031,
+    "updated": "2026-12-07",
+    "products": [
+      "Синулор спрей",
+      "Дермисофт"
+    ]
+  },
+  {
+    "region": "Жиззах",
+    "district": "Bahmal tumani",
+    "name": "Oyqor Farm №2",
+    "address": "O'smat shaharchasi, Mustaqillik ko'chasi",
+    "landmark": "Bahmal Tug'ruqxonasi ro'parasida",
+    "hours": "00:00–23:59",
+    "phone": "+998918996090",
+    "lat": 39.7365081,
+    "lon": 67.6481277,
+    "updated": "2026-12-07",
+    "products": [
+      "Синулор спрей"
+    ]
+  },
+  {
+    "region": "Самарқанд",
+    "district": "Samarqand shahri",
+    "name": "Jannat Shifo №4",
+    "address": "Dahbet ko'chasi, 72",
+    "landmark": "\"Yuqumli Kaslliklar Shifoxonasi\" qarshisida",
+    "hours": "07:00–22:00",
+    "phone": "+998957102018",
+    "lat": 39.6616875,
+    "lon": 66.9708281,
+    "updated": "2026-12-07",
+    "products": [
+      "Синулор спрей"
+    ]
+  },
+  {
+    "region": "Жиззах",
+    "district": "Zomin tumani",
+    "name": "Dashtobod Med Farm",
+    "address": "Dashtobod shaharchasi, Ziyokorlar ko'chasi, 104/1",
+    "landmark": "Dashtоbod shifoxonasi qarshisida",
+    "hours": "08:00–23:00",
+    "phone": "+998977939095",
+    "lat": 40.1238568,
+    "lon": 68.4876279,
+    "updated": "2026-12-07",
+    "products": [
+      "Синулор спрей"
+    ]
+  },
+  {
+    "region": "Навоий",
+    "district": "Navoiy shahar",
+    "name": "Shams Dorixona №6",
+    "address": "G'alaba shox ko'chasi, 133",
+    "landmark": "80-do'kon",
+    "hours": "08:00–22:00",
+    "phone": "+998792000001",
+    "lat": 40.113954,
+    "lon": 65.374636,
+    "updated": "2026-12-04",
+    "products": [
+      "Синулор спрей"
+    ]
+  },
+  {
+    "region": "Навоий",
+    "district": "Navoiy shahar",
+    "name": "Shams Dorixona №10",
+    "address": "Amir Temur ko'chasi",
+    "landmark": "Narpay bekati",
+    "hours": "08:00–20:00",
+    "phone": "+998792000001",
+    "lat": 40.1069875,
+    "lon": 65.3828906,
+    "updated": "2026-12-04",
+    "products": [
+      "Синулор спрей",
+      "Цинк-Аксон"
+    ]
+  },
+  {
+    "region": "Навоий",
+    "district": "Uchquduq tuman",
+    "name": "Shams Dorixona №19",
+    "address": "Dexqon Bozor, 39 magazin",
+    "landmark": "Tort magazin;",
+    "hours": "08:00–22:00",
+    "phone": "+998792000001",
+    "lat": 42.1545875,
+    "lon": 63.5621094,
+    "updated": "2026-12-04",
+    "products": [
+      "Синулор спрей"
+    ]
+  },
+  {
+    "region": "Навоий",
+    "district": "Xatirchi tumani",
+    "name": "Shams Dorixona №20",
+    "address": "Turkman shaharchasi",
+    "landmark": "Markazaiy Shifoxasi",
+    "hours": "08:00–23:59",
+    "phone": "+998792000001",
+    "lat": 40.0667875,
+    "lon": 65.9996719,
+    "updated": "2026-12-04",
+    "products": [
+      "Синулор спрей"
+    ]
+  },
+  {
+    "region": "Навоий",
+    "district": "Navoiy shahar",
+    "name": "Shams Dorixona №33",
+    "address": "Lev Tolstoy ko'chasi, 2",
+    "landmark": "O'zMed",
+    "hours": "08:00–21:00",
+    "phone": "+998792000001",
+    "lat": 40.0897125,
+    "lon": 65.3747344,
+    "updated": "2026-12-04",
+    "products": [
+      "Синулор спрей"
+    ]
+  },
+  {
+    "region": "Навоий",
+    "district": "Navoiy shahri",
+    "name": "Shams Dorixona №34",
+    "address": "Ibn Sino ko'chasi",
+    "landmark": "\"Jdanova\" yotoqxonasi",
+    "hours": "08:00–23:00",
+    "phone": "+998792000001",
+    "lat": 40.0912625,
+    "lon": 65.3942969,
+    "updated": "2026-12-04",
+    "products": [
+      "Синулор спрей"
+    ]
+  },
+  {
+    "region": "Навоий",
+    "district": "Xatirchi tumani",
+    "name": "Shams Dorixona №47",
+    "address": "Samrqand MFY, Mustaqillik ko'chasi",
+    "landmark": "Partses shifoxonasi",
+    "hours": "08:00–20:00",
+    "phone": "+998792000001",
+    "lat": 40.0667625,
+    "lon": 65.9994844,
+    "updated": "2026-12-04",
+    "products": [
+      "Синулор спрей"
+    ]
+  },
+  {
+    "region": "Самарқанд",
+    "district": "Narpay tumani",
+    "name": "Shams Dorixona №88",
+    "address": "Oqtosh shahri, A. Temur  MFY, Zirabuloq ko‘chasi",
+    "landmark": "Oqtosh bozorini oldida",
+    "hours": "08:00–23:00",
+    "phone": "+998792000001",
+    "lat": 39.9266625,
+    "lon": 65.9276094,
+    "updated": "2026-12-04",
+    "products": [
+      "Синулор спрей",
+      "Цинк-Аксон"
+    ]
+  },
+  {
+    "region": "Бухоро",
+    "district": "Jondor tumani",
+    "name": "Shams Dorixona №75",
+    "address": "Navgadi MFY",
+    "landmark": "Yangi bozor ichida",
+    "hours": "08:00–17:00",
+    "phone": "+998792000001",
+    "lat": 39.7387625,
+    "lon": 64.1681094,
+    "updated": "2026-12-04",
+    "products": [
+      "Синулор спрей"
+    ]
+  },
+  {
+    "region": "Тошкент вилояти",
+    "district": "Yangiyo'l shahri",
+    "name": "Shams Dorixona №109",
+    "address": "Turkiston MFY, Toshkent ko'chasi, 54/21",
+    "landmark": "\"Zelen\" bozor yonida",
+    "hours": "08:00–22:00",
+    "phone": "+998792000001",
+    "lat": 41.1093625,
+    "lon": 69.0642031,
+    "updated": "2026-12-04",
+    "products": [
+      "Синулор спрей"
+    ]
+  },
+  {
+    "region": "Тошкент вилояти",
+    "district": "Yangiyo'l shahri",
+    "name": "Shams Dorixona №110",
+    "address": "Toshkent ko'chasi, 52/1",
+    "landmark": "GAI",
+    "hours": "08:00–22:00",
+    "phone": "+998792000001",
+    "lat": 41.1129625,
+    "lon": 69.0671094,
+    "updated": "2026-12-04",
+    "products": [
+      "Синулор спрей"
+    ]
+  },
+  {
+    "region": "Жиззах",
+    "district": "Jizzax shahri",
+    "name": "Shams Dorixona №130",
+    "address": "Alisher Navoiy ko'chasi, 67",
+    "landmark": "Ko'p tarmoqli shifoxona",
+    "hours": "08:00–23:59",
+    "phone": "+998792000001",
+    "lat": 40.1125375,
+    "lon": 67.8341094,
+    "updated": "2026-12-04",
+    "products": [
+      "Синулор спрей"
+    ]
+  },
+  {
+    "region": "Хоразм",
+    "district": "Urganch shahri",
+    "name": "Shams Dorixona №150",
+    "address": "Alpomish ko'chasi, 11A",
+    "landmark": "Perinatal shifoxona ro'parasida",
+    "hours": "08:00–23:00",
+    "phone": "+998792000001",
+    "lat": 41.5673125,
+    "lon": 60.6367656,
+    "updated": "2026-12-04",
+    "products": [
+      "Синулор спрей"
+    ]
+  },
+  {
+    "region": "Хоразм",
+    "district": "Urganch shahri",
+    "name": "Shams Dorixona №153",
+    "address": "Komiljon Ataniyazov ko'chasi, 1/3",
+    "landmark": "Shoshilinch tez yordam shifoxonasi qarshisida",
+    "hours": "00:00–23:59",
+    "phone": "+998792000001",
+    "lat": 41.5446625,
+    "lon": 60.6036406,
+    "updated": "2026-12-04",
+    "products": [
+      "Синулор спрей"
+    ]
+  },
+  {
+    "region": "Самарқанд",
+    "district": "Pastdarg'om tumani",
+    "name": "Shams Dorixona №87",
+    "address": "O'zbekiston ko'chasi",
+    "landmark": "\"Barno opa\" klinika",
+    "hours": "08:00–23:00",
+    "phone": "+998792000001",
+    "lat": 39.6962875,
+    "lon": 66.8246406,
+    "updated": "2026-12-04",
+    "products": [
+      "Синулор спрей"
+    ]
+  },
+  {
+    "region": "Қашқадарё",
+    "district": "Qarshi shahri",
+    "name": "Shams Dorixona №178",
+    "address": "Nurbog' ko'chasi",
+    "landmark": "Narsud chorrahasi",
+    "hours": "00:00–23:59",
+    "phone": "+998792000001",
+    "lat": 38.8483625,
+    "lon": 65.7984844,
+    "updated": "2026-12-04",
+    "products": [
+      "Синулор спрей",
+      "Аксалор спрей"
+    ]
+  },
+  {
+    "region": "Тошкент вилояти",
+    "district": "Zangiota tumani",
+    "name": "Abbos Golden Pharm №4",
+    "address": "Qahramon MFY, Fuzuliy ko'chasi, 19",
+    "landmark": "\"Mavluda\" savdo do'koni qarshisida",
+    "hours": "08:00–23:00",
+    "phone": "+998332160303",
+    "lat": 41.230479,
+    "lon": 69.128084,
+    "updated": "2026-12-07",
+    "products": [
+      "Синулор спрей"
+    ]
+  },
+  {
+    "region": "Қорақалпоғистон",
+    "district": "Ellikqal'a tumani",
+    "name": "Humoyun Atavillayev",
+    "address": "Shifokorlar ko'chasi, 219",
+    "landmark": "ETTB, Markaziy kasalxona",
+    "hours": "09:00–18:00",
+    "phone": "+998976491924",
+    "lat": 41.843897,
+    "lon": 60.903637,
+    "updated": "2026-12-07",
+    "products": [
+      "ПК-Форте",
+      "Лораген"
+    ]
+  },
+  {
+    "region": "Қашқадарё",
+    "district": "Kasbi tumani",
+    "name": "Imran Xon",
+    "address": "Mug'lon Mustaqillik ko'chasi, 4",
+    "landmark": "Markaziy poliklinika yonida",
+    "hours": "08:00–22:00",
+    "phone": "+998987768899",
+    "lat": 38.9189375,
+    "lon": 65.4917969,
+    "updated": "2026-12-07",
+    "products": [
+      "Натуралергин"
+    ]
+  },
+  {
+    "region": "Наманган",
+    "district": "Norin tumani",
+    "name": "Medik 777 №-2",
+    "address": "Xaqqulobod shaharchasi, Beruniy ko‘chasi, 44",
+    "landmark": "Poliklinika",
+    "hours": "00:00–23:59",
+    "phone": "+998941387711",
+    "lat": 40.912478,
+    "lon": 72.120163,
+    "updated": "2026-12-07",
+    "products": [
+      "Натуралергин",
+      "Эларгин"
+    ]
+  },
+  {
+    "region": "Қашқадарё",
+    "district": "Guzor tumani",
+    "name": "Apteka Plus №3",
+    "address": "Xo'jaguzar MFY, O'zbekiston ko'chasi, 162",
+    "landmark": "Davlat hizmatlari to'g'risida",
+    "hours": "08:00–20:00",
+    "phone": "+998554010003",
+    "lat": 38.6192625,
+    "lon": 66.2515781,
+    "updated": "2026-12-07",
+    "products": [
+      "Натуралергин"
+    ]
+  },
+  {
+    "region": "Тошкент вилояти",
+    "district": "Yangiyoʻl shahri",
+    "name": "Farma Com Pro",
+    "address": "Turkiston MFY, Toshkent koʻchasi, 58",
+    "landmark": "Teri kasalliklari shifoxonasi ro'parasida",
+    "hours": "08:00–23:59",
+    "phone": "+998885460305",
+    "lat": 41.1106625968521,
+    "lon": 69.0653368693115,
+    "updated": "2026-12-07",
+    "products": [
+      "Натуралергин"
+    ]
+  },
+  {
+    "region": "Қашқадарё",
+    "district": "G’uzor tumani",
+    "name": "Apteka Plus",
+    "address": "Istiqlol ko’chasi, 1",
+    "landmark": "\"Afsona\" to’yxonasi yonida",
+    "hours": "08:00–23:59",
+    "phone": "+998554010003",
+    "lat": 38.6065375,
+    "lon": 66.2638594,
+    "updated": "2026-12-07",
+    "products": [
+      "Натуралергин"
+    ]
+  },
+  {
+    "region": "Фарғона",
+    "district": "Beshariq tumani",
+    "name": "Davo Farm (Vitamin-C)",
+    "address": "Oltin vodiy ko'chasi, ",
+    "landmark": "Premium market yonida, ''Osiyo'' go'zallik saloni 1-qavatida",
+    "hours": "00:00–23:59",
+    "phone": "+998770138203",
+    "lat": 40.4365875,
+    "lon": 70.6187344,
+    "updated": "2026-12-07",
+    "products": [
+      "Лораген",
+      "Экстра спрей"
+    ]
+  },
+  {
+    "region": "Қашқадарё",
+    "district": "Shahrisabz tumani",
+    "name": "Ali Pharm 1",
+    "address": "Chorshanbe qishlog‘i",
+    "landmark": "Chorshanbe Markaziy shifoxonasi yonida",
+    "hours": "08:00–20:00",
+    "phone": "+998873113303",
+    "lat": 39.039216,
+    "lon": 66.965537,
+    "updated": "2026-12-07",
+    "products": [
+      "Лораген"
+    ]
+  },
+  {
+    "region": "Сурхондарё",
+    "district": "Sho'rchi tumani",
+    "name": "Med Extra Farm (Grand Farm Surxon №2)",
+    "address": "Bobur MFY, Mustaqillik ko'chasi, 1B",
+    "landmark": "\"Sevimli 1\" supermaketi yonida",
+    "hours": "08:00–22:00",
+    "phone": "+998919004200",
+    "lat": 38.022407,
+    "lon": 67.787518,
+    "updated": "2026-12-07",
+    "products": [
+      "Лораген"
+    ]
+  },
+  {
+    "region": "Самарқанд",
+    "district": "Jomboy tumani",
+    "name": "Best Dominant Farm",
+    "address": "A.Qurbonov MFY, Sh.Burxonov ko'chasi, 141",
+    "landmark": "\"Doktor J\" klinikasi ichida",
+    "hours": "08:00–20:00",
+    "phone": "+998773391172",
+    "lat": 39.705322,
+    "lon": 67.101683,
+    "updated": "2026-12-05",
+    "products": [
+      "Лораген"
+    ]
+  },
+  {
+    "region": "Хоразм",
+    "district": "Urganch shahri",
+    "name": "Aloe Plyus",
+    "address": "Taraqqiyot 1-tor ko'chasi, 19/1",
+    "landmark": "Viloyat shifoxonasi",
+    "hours": "09:00–18:00",
+    "phone": "+998990135254",
+    "lat": 41.559093,
+    "lon": 60.632706,
+    "updated": "2026-12-07",
+    "products": [
+      "Лораген"
+    ]
+  },
+  {
+    "region": "Самарқанд",
+    "district": "Samarqand shahri",
+    "name": "Sam Mehribon Pharm",
+    "address": "Xo'ja Ahror Valiy ko'chasi, 24",
+    "landmark": "Reabilitatsiya shifoxonasi yonida",
+    "hours": "08:00–21:00",
+    "phone": "+998883253651",
+    "lat": 39.6415625,
+    "lon": 66.9677344,
+    "updated": "2026-12-07",
+    "products": [
+      "Лораген"
+    ]
+  },
+  {
+    "region": "Самарқанд",
+    "district": "Toyloq tumani",
+    "name": "Farog'at Farm Ziyosi",
+    "address": "Beruniy ko'chasi, 30",
+    "landmark": "Toyloq dexqon bozori qarshisida, musiqa maktabi yonida",
+    "hours": "09:00–23:59",
+    "phone": "+998996260604",
+    "lat": 39.6038125,
+    "lon": 67.0915156,
+    "updated": "2026-12-07",
+    "products": [
+      "Дермисофт"
+    ]
+  },
+  {
+    "region": "Бухоро",
+    "district": "Buxoro shahri",
+    "name": "Medteka Pharmacy №8",
+    "address": "S.Murodov ko'chasi, 94",
+    "landmark": "\"Meridian\" mehmonxonasi",
+    "hours": "09:00–23:59",
+    "phone": "+998884578899",
+    "lat": 39.7838648,
+    "lon": 64.4193441,
+    "updated": "2026-12-07",
+    "products": [
+      "Аксон Энерджи"
+    ]
+  },
+  {
+    "region": "Бухоро",
+    "district": "Buxoro shahri",
+    "name": "Arzon Dorixona Buxoro №2",
+    "address": "Sharq yulduzi MFY, Kogon shox ko‘chasi, 10",
+    "landmark": "Aisha Halal, \"Feruzka\" shop",
+    "hours": "00:00–23:59",
+    "phone": "+998975388899",
+    "lat": 39.7635945,
+    "lon": 64.4518002,
+    "updated": "2026-12-07",
+    "products": [
+      "Аксон Энерджи"
+    ]
+  },
+  {
+    "region": "Бухоро",
+    "district": "Buxoro shahri",
+    "name": "Medteka Pharmacy №1",
+    "address": "Ibroxim Mo'minov ko'chasi, 359",
+    "landmark": "\"Buxoro\" savdo majmuasi, Avtoturargoh ro'parasida, \"Osman\" kiyim do'koni",
+    "hours": "00:00–23:59",
+    "phone": "+998870638899",
+    "lat": 39.766058,
+    "lon": 64.4325684,
+    "updated": "2026-12-07",
+    "products": [
+      "Аксон Энерджи"
+    ]
+  },
+  {
+    "region": "Фарғона",
+    "district": "Marg'ilon shahri",
+    "name": "Shams Dorixona №63",
+    "address": "B. Marg'iloniy ko'chasi, 21",
+    "landmark": "Kambinat bozor, Korzinka",
+    "hours": "08:30–22:30",
+    "phone": "+998792000001",
+    "lat": 40.4737125,
+    "lon": 71.7513281,
+    "updated": "2026-12-04",
+    "products": [
+      "Бондекс"
+    ]
+  },
+  {
+    "region": "Бухоро",
+    "district": "Peshku tumani",
+    "name": "Pharm Abdulaziz Umid №2",
+    "address": "Quchoq QFY, 388",
+    "landmark": "33-oilaviy poliklinika qarshisida",
+    "hours": "08:00–22:00",
+    "phone": "+998996863356",
+    "lat": 40.0577625,
+    "lon": 64.2961094,
+    "updated": "2026-12-07",
+    "products": [
+      "Бондекс"
+    ]
+  },
+  {
+    "region": "Жиззах",
+    "district": "Do'stlik tumani",
+    "name": "Jamol-Akmalbek Farm №3",
+    "address": "Chinobod MFY, Shifokorlar ko'chasi, 22",
+    "landmark": "Tuman Markaziy shifoxonasi ro'parasida",
+    "hours": "08:00–20:00",
+    "phone": "+998911980705",
+    "lat": 40.5207006,
+    "lon": 68.0278953,
+    "updated": "2026-12-07",
+    "products": [
+      "Бондекс"
+    ]
+  },
+  {
+    "region": "Бухоро",
+    "district": "G'ijduvon tumani",
+    "name": "Xadija Med Farm",
+    "address": "Zarafshon MFY, Sharqiy Yangirabot ko'chasi, 32",
+    "landmark": "\"Samirbek\" kafesi yonida",
+    "hours": "08:00–23:00",
+    "phone": "+998919255559",
+    "lat": 40.056967,
+    "lon": 64.6363355,
+    "updated": "2026-12-07",
+    "products": [
+      "Бондекс"
+    ]
+  },
+  {
+    "region": "Андижон",
+    "district": "Buloqboshi tumani",
+    "name": "Aziza №3",
+    "address": "Navqiron ko’chasi, 39",
+    "landmark": "Internat, Shoshilinch tez yordam shifoxonasi",
+    "hours": "00:00–23:59",
+    "phone": "+998911612167",
+    "lat": 40.63932,
+    "lon": 72.5304,
+    "updated": "2026-12-07",
+    "products": [
+      "Аксалор спрей"
+    ]
+  },
+  {
+    "region": "Андижон",
+    "district": "Xo'jaobod tumani",
+    "name": "Vita Farm",
+    "address": "A.Navoiy ko'chasi, 45",
+    "landmark": "Dexqon bozori yonida",
+    "hours": "07:00–23:00",
+    "phone": "+998907581100",
+    "lat": 40.6687125,
+    "lon": 72.5611719,
+    "updated": "2026-12-07",
+    "products": [
+      "Аксалор спрей"
+    ]
+  },
+  {
+    "region": "Қашқадарё",
+    "district": "Kitob tumani",
+    "name": "Kitob Ilhom Farm",
+    "address": "Katta Yo'l ko'chasi, 135",
+    "landmark": "2 sonli oilaviy polikninika yonida",
+    "hours": "00:00–23:59",
+    "phone": "+998975870741",
+    "lat": 39.1178375,
+    "lon": 66.8831094,
+    "updated": "2026-12-07",
+    "products": [
+      "Аксалор спрей"
+    ]
+  },
+  {
+    "region": "Бухоро",
+    "district": "Vobkent tumani",
+    "name": "Zinnur Elnur Farm",
+    "address": "Charmgaron MFY, Ziyo koʻchasi, 7/1",
+    "landmark": "23-maktabdan o'tib, 1-sonli bog'cha burilishida",
+    "hours": "08:00–22:00",
+    "phone": "+998919227773",
+    "lat": 40.0220061,
+    "lon": 64.5255492,
+    "updated": "2026-12-07",
+    "products": [
+      "Аксалор спрей"
+    ]
+  },
+  {
+    "region": "Қашқадарё",
+    "district": "Shahrisabz shahri",
+    "name": "Arzon Dorixona",
+    "address": "Ipak yo'li ko'chasi, 100",
+    "landmark": "Kesh bozori ro'parasida",
+    "hours": "00:00–23:59",
+    "phone": "+998872565577",
+    "lat": 39.0778917784593,
+    "lon": 66.8375138418539,
+    "updated": "2026-12-07",
+    "products": [
+      "Аксалор спрей"
+    ]
+  },
+  {
+    "region": "Андижон",
+    "district": "Qo'rg'ontepa tumani",
+    "name": "Grand Pharm (Qurg'ontepa 60008 )",
+    "address": "Ustoz MFY, Ibn Sino ko'chasi, 1A",
+    "landmark": "Tuman Markaziy shifoxonasi yonida",
+    "hours": "08:00–22:00",
+    "phone": "+998771880003",
+    "lat": 40.7153875,
+    "lon": 72.7617031,
+    "updated": "2026-12-07",
+    "products": [
+      "Аксалор спрей"
+    ]
+  },
+  {
+    "region": "Андижон",
+    "district": "Qo'rg'ontepa tumani",
+    "name": "Grand Pharm Andijon (60060) Qo'rg'ontepa Eco",
+    "address": "Yangihayot MFY",
+    "landmark": "Eko bozor",
+    "hours": "08:00–22:00",
+    "phone": "+998952040303",
+    "lat": 40.7271875,
+    "lon": 72.7488906,
+    "updated": "2026-12-07",
+    "products": [
+      "Аксалор спрей"
+    ]
+  },
+  {
+    "region": "Наманган",
+    "district": "Yangiqo'rg'on tumani",
+    "name": "Dorixona Pikovit",
+    "address": "Yuksalish MFY, Temur ko'chasi, 182",
+    "landmark": "\"Murod shifo\" klinika ro'parasida",
+    "hours": "00:00–23:59",
+    "phone": "+998953271111",
+    "lat": 41.191281,
+    "lon": 71.729493,
+    "updated": "2026-12-07",
+    "products": [
+      "Аксалор спрей"
+    ]
+  },
+  {
+    "region": "Наманган",
+    "district": "Namangan shahri",
+    "name": "Grand Pharm Namangan (50007) Go'zal",
+    "address": "Go'zal MFY, Go'zal ko'chasi, 49",
+    "landmark": "\"Fayzli gril\" kafesi yonida",
+    "hours": "09:00–18:00",
+    "phone": "+998917570330",
+    "lat": 41.021329,
+    "lon": 71.65991,
+    "updated": "2026-12-07",
+    "products": [
+      "Аксалор спрей"
+    ]
+  },
+  {
+    "region": "Наманган",
+    "district": "Namangan shahri",
+    "name": "Grand Pharm Namangan (50011) Nabirjniy",
+    "address": "Nurafshon MFY, Sanoat ko'chasi, 13",
+    "landmark": "Nanay pitak yonida",
+    "hours": "09:00–18:00",
+    "phone": "+998772710300",
+    "lat": 41.009373,
+    "lon": 71.677481,
+    "updated": "2026-12-07",
+    "products": [
+      "Аксалор спрей"
+    ]
+  },
+  {
+    "region": "Наманган",
+    "district": "Namangan shahri",
+    "name": "Grand Pharm Namangan (50008) Oromgoh",
+    "address": "Mingchinor MFY, Oromgoh ko'chasi, 35B",
+    "landmark": "Oromgoh mahallasida",
+    "hours": "09:00–18:00",
+    "phone": "+998773160300",
+    "lat": 41.006132,
+    "lon": 71.796554,
+    "updated": "2026-12-07",
+    "products": [
+      "Аксалор спрей"
+    ]
+  },
+  {
+    "region": "Жиззах",
+    "district": "Jizzax shahri",
+    "name": "Mubina Med Farm",
+    "address": "Yugay ko'chasi",
+    "landmark": "Bolalar shifohonasi kirish joyi",
+    "hours": "07:00–22:00",
+    "phone": "+998985617101",
+    "lat": 40.1152625,
+    "lon": 67.8477031,
+    "updated": "2026-12-07",
+    "products": [
+      "Аксалор спрей"
+    ]
+  },
+  {
+    "region": "Наманган",
+    "district": "Namangan tumani",
+    "name": "Shaxnoza Bonu Dorixona",
+    "address": "Toshbuloq shaharchasi, Bozorboshi MFY, Bozorboshi ko'chasi, 14C",
+    "landmark": "Tuman markaziy shifoxonasi yonida",
+    "hours": "08:00–20:00",
+    "phone": "+998942797171",
+    "lat": 40.929579,
+    "lon": 71.584589,
+    "updated": "2026-12-07",
+    "products": [
+      "Аксалор спрей"
+    ]
+  },
+  {
+    "region": "Самарқанд",
+    "district": "Samarqand shahri",
+    "name": "Cardinal Pharm №5",
+    "address": "Ko'ksaroy MFY, Mustafo Kamol Otaturk ko'chasi, 13",
+    "landmark": "Bulvar oldi, \"Mandarin\" supermarketi oldida",
+    "hours": "08:00–23:00",
+    "phone": "+998701164679",
+    "lat": 39.6517375,
+    "lon": 66.9615156,
+    "updated": "2026-12-07",
+    "products": [
+      "Аксалор спрей"
+    ]
+  },
+  {
+    "region": "Бухоро",
+    "district": "Buxoro shahri",
+    "name": "Bukhara Diyor Farm",
+    "address": "Amir Temur ko‘chasi, 7",
+    "landmark": "\"Uzum\" market yonida",
+    "hours": "08:00–22:00",
+    "phone": "+998998824797",
+    "lat": 39.7425375,
+    "lon": 64.4046406,
+    "updated": "2026-12-07",
+    "products": [
+      "Аксалор спрей"
+    ]
+  },
+  {
+    "region": "Навоий",
+    "district": "Navoiy shahri",
+    "name": "Dorixona 36.6",
+    "address": "A.Navoiy ko'chasi, 1D",
+    "landmark": "Ko'p tarmoqli tibbiyot markazi yonida joylashgan 36.6 dorixonasi",
+    "hours": "07:00–23:59",
+    "phone": "+998777280003",
+    "lat": 40.082961,
+    "lon": 65.373853,
+    "updated": "2026-12-07",
+    "products": [
+      "Аксалор спрей"
+    ]
+  },
+  {
+    "region": "Наманган",
+    "district": "Chust tumani",
+    "name": "Immunal Farm Servis Asosiy",
+    "address": "Sabzazor MFY, Yangiyer ko‘chasi, 54",
+    "landmark": "Bog‘ishamol tez tibbiy yordam orqa darvozasi yonida",
+    "hours": "00:00–23:59",
+    "phone": "+998336776777",
+    "lat": 41.0168625,
+    "lon": 71.2055781,
+    "updated": "2026-12-07",
+    "products": [
+      "Аксалор спрей"
+    ]
+  },
+  {
+    "region": "Наманган",
+    "district": "Namangan shahri",
+    "name": "Vodiy Shifo Servise",
+    "address": "Abu Rayxon Beruniy MFY, Do'stlik ko'chasi, 17A",
+    "landmark": "SQB bank yonida, Teri kasalliklari shifoxonasi",
+    "hours": "00:00–23:59",
+    "phone": "+998552550606",
+    "lat": 41.0063510663222,
+    "lon": 71.6363398153442,
+    "updated": "2026-12-06",
+    "products": [
+      "Аксалор спрей"
+    ]
+  },
+  {
+    "region": "Бухоро",
+    "district": "Kogon shahri",
+    "name": "Kogon Dilnura Farm",
+    "address": "Birdamlik ko‘chasi, 21",
+    "landmark": "8-maktab oldida",
+    "hours": "08:00–18:00",
+    "phone": "+998997002962",
+    "lat": 39.7250293,
+    "lon": 64.5250939,
+    "updated": "2026-12-07",
+    "products": [
+      "Аксалор спрей"
+    ]
+  },
+  {
+    "region": "Қорақалпоғистон",
+    "district": "To'rtko'l tumani",
+    "name": "Muslima Farm 27",
+    "address": "Paxtachi MFY, Tinch makon ko'chasi, 28",
+    "landmark": "Bozordan kelishda, temir yo'l qismidan o'tganda, 1-dorixona",
+    "hours": "08:00–22:00",
+    "phone": "+998990298388",
+    "lat": 41.5668882,
+    "lon": 61.0350585,
+    "updated": "2026-12-07",
+    "products": [
+      "Аксалор спрей"
+    ]
+  },
+  {
+    "region": "Самарқанд",
+    "district": "Urgut tumani",
+    "name": "Garmoniya Diagnostic Clinic",
+    "address": "Navoiy shohko'chasi, 4",
+    "landmark": "Yuqumli kasalliklar shifoxonasi yonida",
+    "hours": "08:00–20:00",
+    "phone": "+998333338272",
+    "lat": 39.432407,
+    "lon": 67.232497,
+    "updated": "2026-12-07",
+    "products": [
+      "Аксалор спрей"
+    ]
+  },
+  {
+    "region": "Навоий",
+    "district": "Uchquduq tuman",
+    "name": "Shams Dorixona №13",
+    "address": "A.Temur ko'chasi, 17",
+    "landmark": "Telegraph Pochta;",
+    "hours": "08:00–20:00",
+    "phone": "+998792000001",
+    "lat": 42.156366,
+    "lon": 63.560214,
+    "updated": "2026-12-04",
+    "products": [
+      "Аксалор спрей"
+    ]
+  },
+  {
+    "region": "Қашқадарё",
+    "district": "Qarshi shahri",
+    "name": "Shams Dorixona №91",
+    "address": "Otchopar MFY, K.Rustamov ko'chasi, 60",
+    "landmark": "Viloyat ko’p tarmoqli bolalar shifoxonasi, Harbiy gospital ro’parasi",
+    "hours": "08:00–22:00",
+    "phone": "+998792000001",
+    "lat": 38.8488875,
+    "lon": 65.8351094,
+    "updated": "2026-12-04",
+    "products": [
+      "Аксалор спрей"
+    ]
+  },
+  {
+    "region": "Жиззах",
+    "district": "Jizzax tumani",
+    "name": "Shams Dorixona №126",
+    "address": "Uchtepa QFY, Sh. Nazarov ko‘chasi",
+    "landmark": "Uchtepa shifoxonasi, Eski UZI",
+    "hours": "08:00–23:59",
+    "phone": "+998792000001",
+    "lat": 40.2197125,
+    "lon": 67.9054844,
+    "updated": "2026-12-04",
+    "products": [
+      "Аксалор спрей"
+    ]
+  },
+  {
+    "region": "Наманган",
+    "district": "Namangan shahri",
+    "name": "Shams Dorixona №167",
+    "address": "Obi-hayot MFY, Mashrab ko'chasi, 32",
+    "landmark": "Baxt uyi, Sweet home",
+    "hours": "08:00–21:00",
+    "phone": "+998792000001",
+    "lat": 41.0016625,
+    "lon": 71.6661406,
+    "updated": "2026-12-04",
+    "products": [
+      "Аксалор спрей"
+    ]
+  },
+  {
+    "region": "Қорақалпоғистон",
+    "district": "Nukus shahri",
+    "name": "Shams Dorixona №197",
+    "address": "Allayar Do'snazarov ko'chasi",
+    "landmark": "Respulika shifoxonasi",
+    "hours": "08:00–20:00",
+    "phone": "+998792000001",
+    "lat": 42.4738625,
+    "lon": 59.6173281,
+    "updated": "2026-12-04",
+    "products": [
+      "Аксалор спрей"
+    ]
+  },
+  {
+    "region": "Самарқанд",
+    "district": "Paxtachi tumani",
+    "name": "Shams Dorixona №181",
+    "address": "Ipak yo‘li ko‘chasi, 144",
+    "landmark": "O'zbekiston shifoxonasi yonida",
+    "hours": "08:00–20:00",
+    "phone": "+998792000001",
+    "lat": 40.0464375,
+    "lon": 65.6668594,
+    "updated": "2026-12-04",
+    "products": [
+      "Аксалор спрей"
+    ]
+  },
+  {
+    "region": "Фарғона",
+    "district": "Qo'shtepa tumani",
+    "name": "Oyshahonim Prestige №2",
+    "address": "Qorajiyda ko'chasi, 185",
+    "landmark": "\"Irodaxon\" klinikasi",
+    "hours": "08:00–23:59",
+    "phone": "+998777914787",
+    "lat": 40.4946125,
+    "lon": 71.5932656,
+    "updated": "2026-12-07",
+    "products": [
+      "Эларгин"
+    ]
+  },
+  {
+    "region": "Фарғона",
+    "district": "Farg’ona shahri",
+    "name": "Far Flebos Servis (Apteka №16)",
+    "address": "Oybek ko’chasi, 16",
+    "landmark": "Shahar tug’ruqxona va bolalar mehribonlik uyi qarshisida",
+    "hours": "09:00–22:00",
+    "phone": "+998771520200",
+    "lat": 40.3685875,
+    "lon": 71.7905781,
+    "updated": "2026-12-07",
+    "products": [
+      "Эларгин"
+    ]
+  },
+  {
+    "region": "Фарғона",
+    "district": "O'zbekiston tumani",
+    "name": "Malxam Diabetik",
+    "address": "Qulibek MFY, Konizar ko'chasi, 47A",
+    "landmark": "Qabulxona to'g'risida",
+    "hours": "08:00–23:00",
+    "phone": "+998946647464",
+    "lat": 40.3733375,
+    "lon": 70.8352344,
+    "updated": "2026-12-05",
+    "products": [
+      "Экстра спрей"
+    ]
+  },
+  {
+    "region": "Андижон",
+    "district": "Shahrixon tumani",
+    "name": "Grand Pharm Andijon (Shaxrixon besh yulduz 60006)",
+    "address": "Taraqqiyot MFY, Yodgorov ko'chasi",
+    "landmark": "Tuman markaziy shifohonasi yonida",
+    "hours": "08:00–23:59",
+    "phone": "+998774970003",
+    "lat": 40.6937625,
+    "lon": 72.0639219,
+    "updated": "2026-12-07",
+    "products": [
+      "Экстра спрей"
+    ]
+  },
+  {
+    "region": "Андижон",
+    "district": "Andijon shahar",
+    "name": "Grand Pharm Andijon (Gorbolnitsa 60002)",
+    "address": "Yu. Otabekov ko'chasi, 1D",
+    "landmark": "Andijon shahar markaziy shifoxonasi",
+    "hours": "08:00–22:00",
+    "phone": "+998770920003",
+    "lat": 40.8120375,
+    "lon": 72.3141094,
+    "updated": "2026-12-07",
+    "products": [
+      "Экстра спрей"
+    ]
+  },
+  {
+    "region": "Андижон",
+    "district": "Andijon shahri",
+    "name": "Grand Pharm (Yangi bozor 60030)",
+    "address": "Mangulik ko‘chasi, 22Б",
+    "landmark": "Dori bozor ko'chasi",
+    "hours": "08:00–22:00",
+    "phone": "+998770680003",
+    "lat": 40.7568375,
+    "lon": 72.3559844,
+    "updated": "2026-12-07",
+    "products": [
+      "Экстра спрей"
+    ]
+  },
+  {
+    "region": "Андижон",
+    "district": "Marhamat tumani",
+    "name": "Pharm Market (Marhamat)",
+    "address": "O'zbekiston MFY, Mustaqillik ko'chasi",
+    "landmark": "\"Ali baraka\" supermarketi yonida",
+    "hours": "07:00–22:00",
+    "phone": "+998332100303",
+    "lat": 40.5031375,
+    "lon": 72.3328281,
+    "updated": "2026-12-07",
+    "products": [
+      "Экстра спрей"
+    ]
+  },
+  {
+    "region": "Тошкент шаҳри",
+    "district": "Chilonzor t-n",
+    "name": "JASPHARM №1",
+    "address": "Kichik halqa yoʻli .Naqqoshlik 1.",
+    "landmark": "Art Palace; \"Chilonzor\" metro bekatidan 390 m",
+    "hours": "08:00–23:59",
+    "phone": "+998934032225",
+    "lat": 41.271803,
+    "lon": 69.208086,
+    "updated": "2026-12-07",
+    "products": [
+      "Экстра спрей"
+    ]
+  },
+  {
+    "region": "Самарқанд",
+    "district": "Paxtachi tumani",
+    "name": "Amirxon Farm-Shifo",
+    "address": "Ziyovuddin shaharchasi, Mirzo Ulug‘bek MFI, Mirzo Ulug‘bek ko‘chasi, 8-uy.",
+    "landmark": "21-maktab qarshisida",
+    "hours": "09:00–19:00",
+    "phone": "+998995938718",
+    "lat": 40.022247,
+    "lon": 65.667562,
+    "updated": "2026-12-07",
+    "products": [
+      "Цинк-Аксон"
+    ]
+  },
+  {
+    "region": "Андижон",
+    "district": "Andijon shahri",
+    "name": "Gulnora Pharm №13",
+    "address": "Mirpo'stin ko'chasi, 62",
+    "landmark": "\"Megapolis\" marketi qatorida",
+    "hours": "08:00–23:59",
+    "phone": "+998785553000",
+    "lat": 40.754351,
+    "lon": 72.375643,
+    "updated": "2026-12-07",
+    "products": [
+      "Цинк-Аксон"
+    ]
+  },
+  {
+    "region": "Навоий",
+    "district": "Uchquduq tumani",
+    "name": "Shams Dorixona №26",
+    "address": "Dehqon bozor",
+    "landmark": "Dehqon bozor",
+    "hours": "08:00–21:00",
+    "phone": "+998792000001",
+    "lat": 42.154922,
+    "lon": 63.562592,
+    "updated": "2026-12-04",
+    "products": [
+      "Цинк-Аксон"
+    ]
+  },
+  {
+    "region": "Қашқадарё",
+    "district": "Qarshi shahri",
+    "name": "Shams Dorixona №41",
+    "address": "Qarshi shahri",
+    "landmark": "\"Arel\" magazini",
+    "hours": "08:00–22:00",
+    "phone": "+998792000001",
+    "lat": 38.8715375,
+    "lon": 65.8055469,
+    "updated": "2026-12-04",
+    "products": [
+      "Цинк-Аксон"
+    ]
+  },
+  {
+    "region": "Самарқанд",
+    "district": "Narpay tumani",
+    "name": "Shohjaxon Farm Shifo",
+    "address": "Oqtosh shaharchasi, Zirabuloq ko‘chasi, 2A",
+    "landmark": "Oqtosh bozori qarshisida",
+    "hours": "08:00–20:00",
+    "phone": "+998979104357",
+    "lat": 39.922164,
+    "lon": 65.925428,
+    "updated": "2026-12-07",
+    "products": [
+      "Цинк-Аксон"
+    ]
+  },
+  {
+    "region": "Самарқанд",
+    "district": "Narpay tumani",
+    "name": "Shohjaxon Farm Shifo №1",
+    "address": "Oqtosh shaharchasi, Imom Al Buhoriy ko‘chasi, 12 A",
+    "landmark": "Oqtosh bozori yonida",
+    "hours": "08:00–18:00",
+    "phone": "+998974056168",
+    "lat": 39.920727,
+    "lon": 65.925781,
+    "updated": "2026-12-07",
+    "products": [
+      "Цинк-Аксон"
+    ]
+  },
+  {
+    "region": "Қорақалпоғистон",
+    "district": "Amudaryo tumani",
+    "name": "Shams Dorixona №195",
+    "address": "Navoiy MFY",
+    "landmark": "\"Akfa\" eshiklari marketi",
+    "hours": "08:00–20:00",
+    "phone": "+998792000001",
+    "lat": 42.1141125,
+    "lon": 60.0563594,
+    "updated": "2026-12-04",
+    "products": [
+      "Цинк-Аксон"
+    ]
+  },
+  {
+    "region": "Наманган",
+    "district": "Yangiqo'rg'on tumani",
+    "name": "Osiyo Farm Lyuks",
+    "address": "Yuksalish MFY, Yuksalish ko'chasi, 13",
+    "landmark": "Tuman Markaziy shifoxonasi yonida",
+    "hours": "00:00–23:59",
+    "phone": "+998942860600",
+    "lat": 41.193408,
+    "lon": 71.729945,
+    "updated": "2026-12-07",
+    "products": [
+      "Цинк-Аксон"
+    ]
+  },
+  {
+    "region": "Андижон",
+    "district": "Andijon shahar",
+    "name": "Grand Pharm (Furqat 60001)",
+    "address": "Furqat ko'chasi, 5",
+    "landmark": "Furqat shifoxonasi",
+    "hours": "08:00–22:00",
+    "phone": "+998774990003",
+    "lat": 40.7441875,
+    "lon": 72.3338594,
+    "updated": "2026-12-07",
+    "products": [
+      "Цинк-Аксон"
+    ]
+  },
+  {
+    "region": "Наманган",
+    "district": "Yangiqo'rg'on tumani",
+    "name": "Shohabbos Farm",
+    "address": "Yuksalish MFY, A. Qo'chqorov ko'chasi, 27",
+    "landmark": "tuman tibbiyot birlashmasi yonida",
+    "hours": "00:00–23:59",
+    "phone": "+998339200005",
+    "lat": 41.193501,
+    "lon": 71.729692,
+    "updated": "2026-12-07",
+    "products": [
+      "Цинк-Аксон"
+    ]
+  },
+  {
+    "region": "Фарғона",
+    "district": "Farg'ona shahri",
+    "name": "Ogox Zafar №3",
+    "address": "Guliston, 11A",
+    "landmark": "Teri kasalliklari shifoxonasi",
+    "hours": "08:00–17:00",
+    "phone": "+998999961631",
+    "lat": 40.3545875,
+    "lon": 71.8292344,
+    "updated": "2026-12-07",
+    "products": [
+      "Цинк-Аксон"
+    ]
+  }
+]

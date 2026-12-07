@@ -152,7 +152,7 @@ export function page({ lang, title, description, alternates, active = '', main, 
 <html lang="${LANGS[lang].html}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(title)}</title><meta name="description" content="${esc(description)}">
 <script>try{document.documentElement.dataset.theme=localStorage.getItem("akson-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){}</script>
-<link rel="preload" href="/assets/fonts/${lang === 'uz' ? 'manrope-latin' : 'manrope-cyrillic'}.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/${lang === 'uz' ? 'golos-latin' : 'golos-cyrillic'}.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/site.css">
 ${noindex ? '<meta name="robots" content="noindex">' : `<link rel="canonical" href="${url}"><meta name="robots" content="index,follow">${links}`}
 <meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(description)}"><meta property="og:url" content="${url}"><meta property="og:type" content="${ogType}"><meta property="og:image" content="${esc(image)}"><meta property="og:site_name" content="Akson Megavit"><meta property="og:locale" content="${LANGS[lang].og}"><meta name="twitter:card" content="summary_large_image">

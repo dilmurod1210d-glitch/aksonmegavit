@@ -1,0 +1,52 @@
+# Бот матнида харита ҳаволаси қирқилган дорихоналарнинг нуқталари.
+# Фойдаланувчи ботдан алоҳида юборган (07.12.2026).
+Dori nomi: Цинк-Аксон
+Dorixona: Xusni Yusuf
+Manzil: Marg'ilon shahri, Usta Olim ko'chasi, 50B
+maps?q=40.4640625,71.7185625
+Dori nomi: Тотем сироп
+Dorixona: Charos Farm
+Manzil: Urgut tumani, Navoiy shoxko'chasi, 34A
+maps?q=39.429655,67.233478
+Dori nomi: Седаксон
+Dorixona: Tohirbek-2001 №2
+Manzil: Farg'ona shahri, Besh bola MFY, Quva ko'chasi, 102A
+maps?q=40.3988875,71.8117344
+Dori nomi: Орвинол
+Dorixona: Modern Med Pharm 777
+Manzil: Buvayda tumani, Ibrat shaharchasi, Obod hayot ko'chasi, 553
+maps?q=40.5569375,71.1427344
+Dorixona: Shamshodbek Nur Farm
+Manzil: Nurota tumani, Mustaqillik MFY, Mustaqillik ko'chasi, 9
+maps?q=40.57963,65.699917
+Dori nomi: Оптизрения
+Dorixona: Sof Dori Farm
+Manzil: Navoiy shahri, I.Karimov ko'chasi, 86/34
+maps?q=40.104834,65.383077
+Dori nomi: Нефраксон
+Dorixona: Farmapro №1
+Manzil: Jizzax shahri, Mikrorayon, 3/1
+maps?q=40.1140625,67.8627031
+Dori nomi: МедикоВит
+Dorixona: Suprima №1
+Manzil: Davlatobod tumani, Irvadon MFY, Ahsi ko'chasi, 1
+maps?q=40.9803375,71.6204531
+Dori nomi: Гелмаксон
+Dorixona: O'ktam Nur
+Manzil: Shahrisabz shahri, Chilonzor ko‘chasi, 1b
+maps?q=39.042742,66.824382
+Dori nomi: Фераксон
+Dorixona: Shams Dorixona №132
+Manzil: Paxtakor tumani, Do'stlik MFY, Tadbirkorlar ko'chasi, 2
+maps?q=40.3143125,67.9646719
+Dori nomi: Тотем сироп
+Dorixona: Grand Pharm (Semаshkо 60034)
+Manzil: Andijon shahar, Toshkent ko'chasi, 43
+maps?q=40.7505875,72.3704531
+Dorixona: Diana Klinikasi
+Manzil: To'rtko'l tumani, Nukus ko'chasi, 38F
+maps?q=41.5460625,60.9896719
+Dori nomi: Нефраксон
+Dorixona: Farmapro  №2
+Manzil: Jizzax shahri, Ittifoq MFY, Ittifoq ko'chasi, 65A
+maps?q=40.1148125,67.8655469
