@@ -29,6 +29,16 @@ function noListSection(lang) {
     + `</div></section>`;
 }
 
+// Тугма фақат геолокацияни биладиган браузерда кўринади (where.js).
+function nearBox(t) {
+  return `<div class="where-near" hidden data-km="${t('км', 'км')}" data-m="${t('м', 'м')}"`
+    + ` data-wait="${t('Жойлашувингиз аниқланмоқда…', 'Определяем ваше местоположение…')}"`
+    + ` data-done="${t('Сизга энг яқинлари (тўғри чизиқ бўйича):', 'Ближайшие к вам (по прямой):')}"`
+    + ` data-denied="${t('Жойлашувга рухсат берилмади. Рўйхатдан вилоятингизни танланг.', 'Доступ к местоположению запрещён. Выберите свой регион в списке.')}"`
+    + ` data-fail="${t('Жойлашувни аниқлаб бўлмади. Рўйхатдан вилоятингизни танланг.', 'Не удалось определить местоположение. Выберите свой регион в списке.')}">`
+    + `<button type="button">${t('Менга яқин дорихона', 'Ближайшая аптека')}</button>`
+    + `<p class="where-near-status" role="status"></p><ul class="where-near-list"></ul></div>`;
+}
 function whereSection(lang, p) {
   if (!p.where || !p.where.length) return noListSection(lang);
   const t = L(lang), d = s => esc(lang === 'uz' ? dataText('uz', s || '') : s || '');
@@ -36,7 +46,7 @@ function whereSection(lang, p) {
   for (const ph of p.where) { const r = ph.region || t('Бошқа', 'Другие'); if (!groups.has(r)) groups.set(r, []); groups.get(r).push(ph); }
   const rank = r => { const i = REGION_ORDER.indexOf(r); return i < 0 ? 99 : i; };
   const regions = [...groups.keys()].sort((a, b) => rank(a) - rank(b));
-  const item = ph => `<li><strong>${d(ph.name)}</strong>${ph.district ? `<span class="where-district">${d(ph.district)}</span>` : ''}`
+  const item = ph => `<li${ph.lat != null ? ` data-geo="${ph.lat},${ph.lon}"` : ''}><strong>${d(ph.name)}</strong>${ph.district ? `<span class="where-district">${d(ph.district)}</span>` : ''}`
     + `${ph.address ? `<p>${d(ph.address)}${ph.landmark ? ` · <span>${t('Мўлжал', 'Ориентир')}: ${d(ph.landmark)}</span>` : ''}</p>` : ''}`
     + `<div class="where-meta">${ph.hours ? `<span>${esc(ph.hours)}</span>` : ''}${ph.phone ? `<a href="${telHref(ph.phone)}">${ICON.phone}${esc(ph.phone)}</a>` : ''}`
     + `${mapUrl(ph) ? `<a href="${esc(mapUrl(ph))}" target="_blank" rel="noopener">${t('Харитада', 'На карте')} ↗</a>` : ''}</div></li>`;
@@ -44,6 +54,7 @@ function whereSection(lang, p) {
   const asOf = latest ? latest.split('-').reverse().join('.') : '';
   return `<section class="product-where"><h2>${t('Қаерда сотиб олиш мумкин', 'Где купить')}</h2>`
     + `<p>${t(`${p.where.length} та дорихонада бор${asOf ? ` (${asOf} ҳолатига)` : ''}. Боришдан олдин қўнғироқ қилиб, борлигини аниқлаштиринг.`, `Есть в ${p.where.length} аптеках${asOf ? ` (на ${asOf})` : ''}. Перед визитом уточните наличие по телефону.`)}</p>`
+    + nearBox(t)
     + regions.map((r, i) => `<details class="where-region"${i === 0 ? ' open' : ''}><summary>${d(r)} <span>${groups.get(r).length}</span></summary><ul>${groups.get(r).map(item).join('')}</ul></details>`).join('')
     + `</section>`;
 }
@@ -137,5 +148,5 @@ ${related.length ? `<section class="product-related"><div class="section-head"><
 </div>`;
 
   const alternates = Object.fromEntries(LANG_ORDER.map(l => [l, productPath(l, p.slug)]));
-  return page({ lang, title, description: metaDescription, alternates, active: 'catalog', main, categories, ld, ogType: 'product', ogImage: abs(p.share || p.image) });
+  return page({ lang, title, description: metaDescription, alternates, active: 'catalog', main, categories, ld, ogType: 'product', ogImage: abs(p.share || p.image), scripts: p.where && p.where.length ? ['/where.js'] : [] });
 }
